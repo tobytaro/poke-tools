@@ -108,20 +108,20 @@ class Handler(SimpleHTTPRequestHandler):
                 self.send_json({"status": "duplicate"}, 409)
                 return
 
-            info = get_gen_info(nat_dex)
-            if not info:
+            gen_info = get_gen_info(nat_dex)
+            if not gen_info:
                 self.send_json({"error": "Invalid dex number"}, 400)
                 return
 
-            info = get_pokemon_info(nat_dex)
+            poke_info = get_pokemon_info(nat_dex)
 
             entry = {
                 "nat_dex": nat_dex,
-                "name_zh": info["name_zh"],
-                "name_en": info["name_en"],
-                "generation": info["name"],
-                "region": info["region"],
-                "gen_number": info["gen_number"],
+                "name_zh": poke_info["name_zh"],
+                "name_en": poke_info["name_en"],
+                "generation": gen_info["name"],
+                "region": gen_info["region"],
+                "gen_number": gen_info["gen_number"],
                 "note": body.get("note", "Web添加"),
             }
             collection.append(entry)
