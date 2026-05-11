@@ -337,11 +337,19 @@
   .gen-row.expanded .arrow { transform: rotate(90deg); }
   .expand-content { display: none; }
   .expand-content.show { display: block; }
+  .uncollected-header {
+    padding: 10px 12px 4px;
+    font-size: 11px;
+    font-weight: 700;
+    color: #FF6B6B;
+    letter-spacing: 1px;
+    opacity: 0.8;
+  }
   .uncollected-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
     gap: 8px;
-    padding: 12px;
+    padding: 8px 12px 12px;
   }
   .uncollected-item {
     background: rgba(0,0,0,0.2);
@@ -350,9 +358,13 @@
     font-size: 13px;
     cursor: pointer;
     transition: all 0.15s;
+    border-left: 3px solid rgba(255,255,255,0.1);
   }
   .uncollected-item:hover { background: rgba(255,255,255,0.1); }
-  .uncollected-item .dex { color: var(--poke-gray); opacity: 0.6; font-family: monospace; font-size: 11px; }
+  .uncollected-item .dex { color: var(--poke-yellow); font-family: monospace; font-size: 14px; font-weight: 700; }
+  .uncollected-item .name-zh { font-size: 14px; margin: 2px 0; }
+  .uncollected-item .name-en { font-size: 11px; color: rgba(255,255,255,0.4); }
+  .uncollected-item .meta { font-size: 10px; color: rgba(255,255,255,0.3); margin-top: 4px; }
 
   .mode-toggle {
     display: flex;
@@ -868,22 +880,25 @@ async function toggleGen(start, end) {
     const nameMap = {};
     for (const n of names) nameMap[n.nat_dex] = n;
 
-    let html = '';
+    let html = `<div class="uncollected-header">未收藏 (${uncollected.length})</div>`;
     for (const id of uncollected) {
-      const info = nameMap[id] || { name_zh: `宝可梦#${id}`, name_en: `Pokemon#${id}` };
+      const info = nameMap[id] || { name_zh: `宝可梦#${id}`, name_en: `Pokemon#${id}`, generation: '', region: '', gen_number: null };
       html += `<div class="uncollected-item" onclick="quickLookup(${id})">
         <span class="dex">#${pad(id)}</span>
-        <div>${info.name_zh}</div>
+        <div class="name-zh">${info.name_zh}</div>
+        <div class="name-en">${info.name_en}</div>
+        <div class="meta">${info.generation || ''} ${info.region || ''}${info.gen_number ? ' · 第' + info.gen_number + '号' : ''}</div>
       </div>`;
     }
     grid.innerHTML = html;
   } catch(e) {
     // Fallback: show numbers only
-    let html = '';
+    let html = `<div class="uncollected-header">未收藏 (${uncollected.length})</div>`;
     for (const id of uncollected) {
       html += `<div class="uncollected-item" onclick="quickLookup(${id})">
         <span class="dex">#${pad(id)}</span>
-        <div>宝可梦 #${id}</div>
+        <div class="name-zh">宝可梦 #${id}</div>
+        <div class="name-en">Pokemon #${id}</div>
       </div>`;
     }
     grid.innerHTML = html;
