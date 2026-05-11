@@ -69,14 +69,14 @@
   .container {
     max-width: 800px;
     margin: 0 auto;
-    padding: 20px 16px;
+    padding: 12px 16px;
   }
 
   .search-card {
     background: var(--poke-gray);
-    border-radius: 16px;
-    padding: 24px;
-    margin-bottom: 20px;
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.2);
   }
 
@@ -193,7 +193,7 @@
     flex-wrap: wrap;
   }
 
-  .results { min-height: 100px; }
+  .results { min-height: 0; margin-bottom: 12px; }
 
   .result-card {
     background: var(--poke-gray);
@@ -290,8 +290,8 @@
 
   .table-card {
     background: var(--poke-gray);
-    border-radius: 16px;
-    padding: 24px;
+    border-radius: 12px;
+    padding: 16px 20px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.2);
     display: none;
   }
@@ -299,8 +299,8 @@
   .table-card.show { display: block; }
 
   .table-card h3 {
-    font-size: 18px;
-    margin-bottom: 16px;
+    font-size: 16px;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
     gap: 8px;
@@ -311,18 +311,18 @@
   .mode-toggle {
     display: flex;
     gap: 0;
-    margin-bottom: 16px;
+    margin-bottom: 12px;
     background: rgba(0,0,0,0.2);
-    border-radius: 10px;
-    padding: 3px;
+    border-radius: 8px;
+    padding: 2px;
   }
 
   .mode-btn {
     flex: 1;
-    padding: 10px;
+    padding: 8px 4px;
     border: none;
-    border-radius: 8px;
-    font-size: 14px;
+    border-radius: 6px;
+    font-size: 13px;
     font-weight: 600;
     cursor: pointer;
     background: transparent;
@@ -366,15 +366,15 @@
   /* Collection table styles */
   .collection-card {
     background: var(--poke-gray);
-    border-radius: 16px;
-    padding: 24px;
+    border-radius: 12px;
+    padding: 16px 20px;
     box-shadow: 0 4px 16px rgba(0,0,0,0.2);
-    margin-top: 20px;
+    margin-top: 12px;
   }
 
   .collection-card h3 {
-    font-size: 18px;
-    margin-bottom: 16px;
+    font-size: 16px;
+    margin-bottom: 10px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -388,8 +388,8 @@
 
   .collection-filter {
     display: flex;
-    gap: 8px;
-    margin-bottom: 16px;
+    gap: 6px;
+    margin-bottom: 10px;
     flex-wrap: wrap;
   }
 
@@ -412,20 +412,20 @@
 
   .collection-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-    gap: 8px;
-    max-height: 600px;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 6px;
+    max-height: 70vh;
     overflow-y: auto;
-    padding-right: 8px;
+    padding-right: 6px;
   }
 
   .collection-item {
     display: flex;
     align-items: center;
-    gap: 10px;
-    padding: 8px 12px;
+    gap: 8px;
+    padding: 6px 10px;
     background: rgba(255,255,255,0.04);
-    border-radius: 10px;
+    border-radius: 8px;
     cursor: pointer;
     transition: all 0.15s;
   }
@@ -812,6 +812,7 @@ function setMode(mode) {
   document.getElementById('collection-card').classList.toggle('show', mode === 'collection');
   document.getElementById('recent-card').classList.toggle('show', mode === 'recent');
   document.getElementById('results').innerHTML = '';
+  document.getElementById('results').style.display = (mode === 'single' || mode === 'batch') ? 'block' : 'none';
 
   if (mode === 'table') {
     renderTable();
