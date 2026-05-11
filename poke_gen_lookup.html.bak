@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pokédex Generation Lookup</title>
+<style>
+  :root {
+    --poke-red: #E3350C;
+    --poke-blue: #3B5CA8;
+    --poke-yellow: #FFCB05;
+    --poke-dark: #1A1A2E;
+    --poke-gray: #2D2D44;
+    --poke-light: #F0F0F5;
+    --gen1: #FF5959; --gen2: #F5AC78; --gen3: #FAE078;
+    --gen4: #A9DB58; --gen5: #32A5C8; --gen6: #81D7FA;
+    --gen7: #C980F0; --gen8: #F0D190; --gen9: #FF6B6B;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: var(--poke-dark);
+    color: var(--poke-light);
+    min-height: 100vh;
+  }
+
+  .header {
+    background: linear-gradient(135deg, var(--poke-red) 0%, #B82D0A 100%);
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .header::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, rgba(255,255,255,0.3), transparent 60%);
+    border: 4px solid rgba(255,255,255,0.2);
+  }
+
+  .header h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .header h1 span { color: var(--poke-yellow); }
+
+  .header p {
+    font-size: 13px;
+    opacity: 0.85;
+    margin-top: 4px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px 16px;
+  }
+
+  .search-card {
+    background: var(--poke-gray);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  }
+
+  .input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .input-group input {
+    flex: 1;
+    padding: 14px 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 16px;
+    transition: all 0.2s;
+  }
+
+  .input-wrapper {
+    flex: 1;
+    position: relative;
+    display: flex;
+  }
+
+  .input-wrapper input {
+    flex: 1;
+    padding: 14px 18px;
+    padding-right: 40px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 16px;
+    transition: all 0.2s;
+  }
+
+  .btn-clear {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.15);
+    border: none;
+    border-radius: 50%;
+    width: 28px;
+    height: 28px;
+    color: rgba(255,255,255,0.5);
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1;
+    display: none;
+    transition: all 0.15s;
+  }
+
+  .btn-clear:hover {
+    background: rgba(255,255,255,0.25);
+    color: white;
+  }
+
+  .btn-clear.show { display: block; }
+
+  .input-group input:focus {
+    outline: none;
+    border-color: var(--poke-yellow);
+    background: rgba(255,255,255,0.12);
+  }
+
+  .input-group input::placeholder { color: rgba(255,255,255,0.35); }
+
+  .btn {
+    padding: 14px 24px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .btn:active { transform: scale(0.96); }
+
+  .btn-primary {
+    background: var(--poke-yellow);
+    color: var(--poke-dark);
+  }
+
+  .btn-primary:hover { background: #FFD633; }
+
+  .btn-secondary {
+    background: rgba(255,255,255,0.1);
+    color: var(--poke-light);
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+
+  .btn-secondary:hover { background: rgba(255,255,255,0.18); }
+
+  .btn-add {
+    background: #4CAF50;
+    color: white;
+    font-size: 13px;
+    padding: 8px 16px;
+    margin-top: 8px;
+  }
+
+  .btn-add:hover { background: #66BB6A; }
+  .btn-add:disabled { opacity: 0.5; cursor: not-allowed; }
+
+  .quick-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .results { min-height: 100px; }
+
+  .result-card {
+    background: var(--poke-gray);
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    animation: slideIn 0.25s ease-out;
+    border-left: 5px solid transparent;
+  }
+
+  @keyframes slideIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .result-dex {
+    font-size: 42px;
+    font-weight: 900;
+    min-width: 100px;
+    text-align: center;
+    line-height: 1;
+  }
+
+  .result-dex .num { font-size: 42px; }
+  .result-dex .hash { font-size: 24px; opacity: 0.5; vertical-align: top; }
+
+  .result-info { flex: 1; }
+  .result-info .gen { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  .result-info .region { font-size: 14px; opacity: 0.6; margin-bottom: 8px; }
+
+  .meta-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .meta-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.1);
+  }
+
+  .badge-collected {
+    background: rgba(76, 175, 80, 0.25);
+    color: #81C784;
+  }
+
+  .badge-not-collected {
+    background: rgba(255, 152, 0, 0.25);
+    color: #FFB74D;
+  }
+
+  .pokemon-names {
+    font-size: 16px;
+    margin-bottom: 6px;
+  }
+
+  .pokemon-names .zh { font-weight: 700; }
+  .pokemon-names .en { font-size: 13px; opacity: 0.5; margin-left: 8px; }
+
+  .error-card {
+    background: rgba(227, 53, 12, 0.15);
+    border: 1px solid rgba(227, 53, 12, 0.3);
+    border-radius: 12px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    animation: slideIn 0.25s ease-out;
+  }
+
+  .error-card .code { font-weight: 700; color: #FF6B6B; }
+
+  .table-card {
+    background: var(--poke-gray);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    display: none;
+  }
+
+  .table-card.show { display: block; }
+
+  .table-card h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  th {
+    text-align: left;
+    padding: 10px 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.5;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+
+  td {
+    padding: 12px;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+  }
+
+  tr:last-child td { border-bottom: none; }
+
+  .gen-dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 8px;
+    vertical-align: middle;
+  }
+
+  .total-row td {
+    font-weight: 700;
+    border-top: 2px solid rgba(255,255,255,0.15);
+    padding-top: 14px;
+  }
+
+  .clickable { cursor: pointer; transition: all 0.15s; }
+  .clickable:hover { opacity: 0.8; }
+
+  .mode-toggle {
+    display: flex;
+    gap: 0;
+    margin-bottom: 16px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+    padding: 3px;
+  }
+
+  .mode-btn {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    background: transparent;
+    color: rgba(255,255,255,0.5);
+    transition: all 0.2s;
+  }
+
+  .mode-btn.active {
+    background: var(--poke-yellow);
+    color: var(--poke-dark);
+  }
+
+  .batch-area {
+    display: none;
+    margin-bottom: 12px;
+  }
+
+  .batch-area.show { display: block; }
+
+  .batch-area textarea {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    font-size: 14px;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    resize: vertical;
+    min-height: 80px;
+    transition: all 0.2s;
+  }
+
+  .batch-area textarea:focus {
+    outline: none;
+    border-color: var(--poke-yellow);
+  }
+
+  .batch-area textarea::placeholder { color: rgba(255,255,255,0.35); }
+
+  /* Collection table styles */
+  .collection-card {
+    background: var(--poke-gray);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+    margin-top: 20px;
+  }
+
+  .collection-card h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .collection-stats {
+    font-size: 13px;
+    opacity: 0.6;
+    font-weight: 400;
+  }
+
+  .collection-filter {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+
+  .filter-btn {
+    padding: 6px 14px;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 20px;
+    background: transparent;
+    color: rgba(255,255,255,0.6);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .filter-btn.active {
+    background: var(--poke-yellow);
+    color: var(--poke-dark);
+    border-color: var(--poke-yellow);
+  }
+
+  .collection-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 8px;
+    max-height: 600px;
+    overflow-y: auto;
+    padding-right: 8px;
+  }
+
+  .collection-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    background: rgba(255,255,255,0.04);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+
+  .collection-item:hover {
+    background: rgba(255,255,255,0.08);
+  }
+
+  .collection-item .dex-num {
+    font-size: 14px;
+    font-weight: 700;
+    opacity: 0.4;
+    min-width: 40px;
+    font-family: monospace;
+  }
+
+  .collection-item .name-zh {
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  .collection-item .name-en {
+    font-size: 11px;
+    opacity: 0.4;
+    margin-left: 4px;
+  }
+
+  .collection-item .gen-tag {
+    margin-left: auto;
+    font-size: 10px;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+
+  .loading {
+    text-align: center;
+    padding: 20px;
+    opacity: 0.5;
+  }
+
+  @media (max-width: 500px) {
+    .result-card { flex-direction: column; text-align: center; }
+    .meta-row { justify-content: center; }
+    .input-group { flex-direction: column; }
+    .collection-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>Poké<span>Gen</span> Lookup</h1>
+  <p>全国编号 → 世代查询工具 | 收藏管理</p>
+</div>
+
+<div class="container">
+  <div class="search-card">
+    <div class="mode-toggle">
+      <button class="mode-btn active" onclick="setMode('single')">单个查询</button>
+      <button class="mode-btn" onclick="setMode('batch')">批量查询</button>
+      <button class="mode-btn" onclick="setMode('table')">世代总览</button>
+      <button class="mode-btn" onclick="setMode('collection')">收藏列表</button>
+    </div>
+
+    <div id="single-mode">
+      <div class="input-group">
+        <div class="input-wrapper">
+          <input type="number" id="single-input" placeholder="输入全国编号 (1-1025)" min="1" max="1025"
+                 onkeydown="if(event.key==='Enter')lookupSingle()"
+                 oninput="toggleClearBtn()">
+          <button class="btn-clear" id="clear-btn" onclick="clearInput()">×</button>
+        </div>
+        <button class="btn btn-primary" onclick="lookupSingle()">查询</button>
+      </div>
+    </div>
+
+    <div id="batch-mode" class="batch-area">
+      <textarea id="batch-input" placeholder="每行一个编号，如：&#10;1&#10;25&#10;151&#10;906"></textarea>
+      <div style="margin-top:10px; display:flex; gap:8px;">
+        <button class="btn btn-primary" onclick="lookupBatch()">批量查询</button>
+        <button class="btn btn-secondary" onclick="fillBatch('1,151,152,251,252,386,493,649,721,809,905,1025')">随机示例</button>
+      </div>
+    </div>
+
+    <div class="quick-actions" style="margin-top:14px;">
+      <span style="font-size:12px; opacity:0.5; line-height:32px;">快速跳转:</span>
+      <button class="btn btn-secondary" onclick="quickLookup(1)">妙蛙种子</button>
+      <button class="btn btn-secondary" onclick="quickLookup(25)">皮卡丘</button>
+      <button class="btn btn-secondary" onclick="quickLookup(151)">梦幻</button>
+      <button class="btn btn-secondary" onclick="quickLookup(493)">阿尔宙斯</button>
+      <button class="btn btn-secondary" onclick="quickLookup(906)">新叶喵</button>
+    </div>
+  </div>
+
+  <div class="results" id="results"></div>
+
+  <div class="table-card" id="table-card">
+    <h3>世代总览</h3>
+    <table>
+      <thead><tr><th>世代</th><th>地区</th><th>编号范围</th><th>数量</th></tr></thead>
+      <tbody id="table-body"></tbody>
+    </table>
+  </div>
+
+  <div class="table-card" id="collection-card">
+    <h3>
+      <span>已收录 Pokémon</span>
+      <span class="collection-stats" id="collection-stats"></span>
+    </h3>
+    <div class="collection-filter" id="collection-filter"></div>
+    <div class="collection-grid" id="collection-grid">
+      <div class="loading">加载中...</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const GENS = [
+  {start:1, end:151, name:"Gen 1", region:"Kanto", color:"var(--gen1)"},
+  {start:152, end:251, name:"Gen 2", region:"Johto", color:"var(--gen2)"},
+  {start:252, end:386, name:"Gen 3", region:"Hoenn", color:"var(--gen3)"},
+  {start:387, end:493, name:"Gen 4", region:"Sinnoh", color:"var(--gen4)"},
+  {start:494, end:649, name:"Gen 5", region:"Unova", color:"var(--gen5)"},
+  {start:650, end:721, name:"Gen 6", region:"Kalos", color:"var(--gen6)"},
+  {start:722, end:809, name:"Gen 7", region:"Alola", color:"var(--gen7)"},
+  {start:810, end:905, name:"Gen 8", region:"Galar", color:"var(--gen8)"},
+  {start:906, end:1025, name:"Gen 9", region:"Paldea", color:"var(--gen9)"},
+];
+
+let collectionData = [];
+let collectedSet = new Set();
+
+// Load collection on startup
+async function loadCollection() {
+  try {
+    const resp = await fetch('/api/collection');
+    collectionData = await resp.json();
+    collectedSet = new Set(collectionData.map(c => c.nat_dex));
+    renderCollectionFilter();
+    renderCollectionGrid();
+  } catch(e) {
+    console.error('Failed to load collection:', e);
+  }
+}
+
+function lookup(n) {
+  for (const g of GENS) {
+    if (n >= g.start && n <= g.end) {
+      return {...g, genNumber: n - g.start + 1};
+    }
+  }
+  return null;
+}
+
+function pad(n) { return String(n).padStart(3, '0'); }
+
+function toggleClearBtn() {
+  const input = document.getElementById('single-input');
+  const btn = document.getElementById('clear-btn');
+  btn.classList.toggle('show', input.value.length > 0);
+}
+
+function clearInput() {
+  const input = document.getElementById('single-input');
+  input.value = '';
+  input.focus();
+  toggleClearBtn();
+}
+
+function renderResult(info, nameZh, nameEn, isCollected) {
+  const statusBadge = isCollected
+    ? '<span class="meta-badge badge-collected">✓ 已收藏</span>'
+    : '<span class="meta-badge badge-not-collected">✗ 未收藏</span>';
+
+  const names = nameZh
+    ? `<div class="pokemon-names"><span class="zh">${nameZh}</span><span class="en">${nameEn || ''}</span></div>`
+    : '';
+
+  const addBtn = isCollected
+    ? ''
+    : `<button class="btn btn-add" id="add-btn-${info.start}" onclick="addToCollection(${info.start})">+ 加入收藏</button>`;
+
+  return `
+    <div class="result-card" style="border-left-color: ${info.color}">
+      <div class="result-dex">
+        <span class="hash">#</span><span class="num">${pad(info.genNumber)}</span>
+      </div>
+      <div class="result-info">
+        <div class="gen" style="color:${info.color}">${info.name}</div>
+        <div class="region">${info.region}</div>
+        ${names}
+        <div class="meta-row">
+          <span class="meta-badge">全国 #${info.start}</span>
+          <span class="meta-badge">世代第 ${info.genNumber} 位</span>
+          ${statusBadge}
+        </div>
+        ${addBtn}
+      </div>
+    </div>`;
+}
+
+function renderError(n, msg) {
+  return `<div class="error-card"><span class="code">#${n}</span> — ${msg}</div>`;
+}
+
+async function lookupSingle() {
+  const input = document.getElementById('single-input');
+  const n = parseInt(input.value);
+  if (!n) return;
+
+  const info = lookup(n);
+  const results = document.getElementById('results');
+
+  if (!info) {
+    const msg = n < 1 ? '编号无效（最小为 #1）' : `超出当前范围（最大 #1025，Gen 9）`;
+    results.innerHTML = renderError(n, msg);
+    document.getElementById('table-card').classList.remove('show');
+    document.getElementById('collection-card').classList.remove('show');
+    return;
+  }
+
+  const isCollected = collectedSet.has(n);
+
+  if (isCollected) {
+    const entry = collectionData.find(c => c.nat_dex === n);
+    results.innerHTML = renderResult(info, entry?.name_zh, entry?.name_en, true);
+  } else {
+    // Fetch name from API
+    try {
+      const resp = await fetch(`/api/name/${n}`);
+      const data = await resp.json();
+      results.innerHTML = renderResult(info, data.name_zh, data.name_en, false);
+    } catch(e) {
+      results.innerHTML = renderResult(info, '', '', false);
+    }
+  }
+
+  // Do NOT clear the input
+  document.getElementById('table-card').classList.remove('show');
+  document.getElementById('collection-card').classList.remove('show');
+}
+
+async function addToCollection(natDex) {
+  const btn = document.getElementById(`add-btn-${natDex}`);
+  if (btn) {
+    btn.disabled = true;
+    btn.textContent = '添加中...';
+  }
+
+  try {
+    const resp = await fetch('/api/add', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({nat_dex: natDex, note: 'Web添加'})
+    });
+
+    const data = await resp.json();
+
+    if (data.status === 'ok') {
+      // Update local collection
+      collectionData.push(data.entry);
+      collectionData.sort((a, b) => a.nat_dex - b.nat_dex);
+      collectedSet.add(natDex);
+
+      // Update the result card
+      const info = lookup(natDex);
+      const results = document.getElementById('results');
+      results.innerHTML = renderResult(info, data.entry.name_zh, data.entry.name_en, true);
+
+      // Refresh collection grid if visible
+      renderCollectionFilter();
+      renderCollectionGrid();
+    } else {
+      if (btn) {
+        btn.textContent = '已存在';
+        btn.disabled = true;
+      }
+    }
+  } catch(e) {
+    if (btn) {
+      btn.disabled = false;
+      btn.textContent = '+ 加入收藏';
+    }
+    alert('添加失败: ' + e.message);
+  }
+}
+
+function lookupBatch() {
+  const raw = document.getElementById('batch-input').value;
+  const nums = raw.split(/[\n,，\s]+/).map(s => parseInt(s.trim())).filter(n => !isNaN(n));
+  if (!nums.length) return;
+
+  let html = '';
+  const seen = new Set();
+  for (const n of nums) {
+    if (seen.has(n)) continue;
+    seen.add(n);
+    const info = lookup(n);
+    if (info) {
+      const isCollected = collectedSet.has(n);
+      const entry = collectionData.find(c => c.nat_dex === n);
+      html += renderResult(info, entry?.name_zh || '', entry?.name_en || '', isCollected);
+    } else {
+      html += renderError(n, '无效或超出范围');
+    }
+  }
+  document.getElementById('results').innerHTML = html;
+  document.getElementById('table-card').classList.remove('show');
+  document.getElementById('collection-card').classList.remove('show');
+}
+
+function quickLookup(n) {
+  document.getElementById('single-input').value = n;
+  lookupSingle();
+}
+
+function setMode(mode) {
+  const idx = {single: 0, batch: 1, table: 2, collection: 3}[mode] ?? 0;
+
+  document.querySelectorAll('.mode-btn').forEach((b, i) => {
+    b.classList.toggle('active', i === idx);
+  });
+
+  document.getElementById('single-mode').style.display = mode === 'single' ? 'block' : 'none';
+  document.getElementById('batch-mode').classList.toggle('show', mode === 'batch');
+  document.getElementById('table-card').classList.toggle('show', mode === 'table');
+  document.getElementById('collection-card').classList.toggle('show', mode === 'collection');
+
+  if (mode === 'collection') {
+    loadCollection();
+  }
+}
+
+function toggleTable() {
+  const card = document.getElementById('table-card');
+  const isVisible = card.classList.toggle('show');
+
+  document.querySelectorAll('.mode-btn').forEach((b, i) => {
+    b.classList.toggle('active', i === 2 && isVisible);
+  });
+
+  if (isVisible) {
+    let html = '';
+    let total = 0;
+    for (const g of GENS) {
+      const count = g.end - g.start + 1;
+      const collected = collectionData.filter(c => c.nat_dex >= g.start && c.nat_dex <= g.end).length;
+      total += count;
+      html += `<tr class="clickable" onclick="quickLookup(${g.start})">
+        <td><span class="gen-dot" style="background:${g.color}"></span>${g.name}</td>
+        <td>${g.region}</td>
+        <td style="font-family:monospace">#${pad(g.start)} — #${String(g.end).padStart(4,'0')}</td>
+        <td>${count} (已收${collected})</td>
+      </tr>`;
+    }
+    html += `<tr class="total-row">
+      <td colspan="3">合计</td>
+      <td>${total}</td>
+    </tr>`;
+    document.getElementById('table-body').innerHTML = html;
+    document.getElementById('results').innerHTML = '';
+  }
+}
+
+function fillBatch(vals) {
+  document.getElementById('batch-input').value = vals;
+}
+
+function renderCollectionFilter() {
+  const filter = document.getElementById('collection-filter');
+  let html = `<button class="filter-btn active" onclick="filterCollection('all', this)">全部 (${collectionData.length})</button>`;
+  for (const g of GENS) {
+    const count = collectionData.filter(c => c.nat_dex >= g.start && c.nat_dex <= g.end).length;
+    if (count > 0) {
+      html += `<button class="filter-btn" onclick="filterCollection('${g.name}', this)">${g.name} (${count})</button>`;
+    }
+  }
+  filter.innerHTML = html;
+}
+
+function filterCollection(gen, btn) {
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  renderCollectionGrid(gen === 'all' ? null : gen);
+}
+
+function renderCollectionGrid(genFilter) {
+  const grid = document.getElementById('collection-grid');
+  const stats = document.getElementById('collection-stats');
+
+  let filtered = collectionData;
+  if (genFilter) {
+    const gen = GENS.find(g => g.name === genFilter);
+    if (gen) {
+      filtered = collectionData.filter(c => c.nat_dex >= gen.start && c.nat_dex <= gen.end);
+    }
+  }
+
+  stats.textContent = `共 ${filtered.length} 只`;
+
+  if (!filtered.length) {
+    grid.innerHTML = '<div class="loading">暂无数据</div>';
+    return;
+  }
+
+  let html = '';
+  for (const c of filtered) {
+    const gen = GENS.find(g => c.nat_dex >= g.start && c.nat_dex <= g.end);
+    const color = gen ? gen.color : 'var(--poke-light)';
+    html += `
+      <div class="collection-item" onclick="quickLookup(${c.nat_dex})">
+        <span class="dex-num">#${String(c.nat_dex).padStart(3,'0')}</span>
+        <span class="name-zh">${c.name_zh}</span>
+        <span class="name-en">${c.name_en || ''}</span>
+        <span class="gen-tag" style="background:${color}; color: var(--poke-dark)">${c.generation || ''}</span>
+      </div>`;
+  }
+  grid.innerHTML = html;
+}
+
+// Override quickLookup to also switch to single mode
+const _quickLookup = quickLookup;
+quickLookup = function(n) {
+  document.getElementById('single-input').value = n;
+  setMode('single');
+  lookupSingle();
+};
+
+// Load collection on page load
+loadCollection();
+</script>
+</body>
+</html>
