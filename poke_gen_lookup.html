@@ -331,6 +331,29 @@
   .clickable { cursor: pointer; transition: all 0.15s; }
   .clickable:hover { opacity: 0.8; }
 
+  .gen-row { cursor: pointer; transition: all 0.15s; }
+  .gen-row:hover { background: rgba(255,255,255,0.05); }
+  .gen-row .arrow { display: inline-block; transition: transform 0.2s; margin-right: 4px; font-size: 12px; }
+  .gen-row.expanded .arrow { transform: rotate(90deg); }
+  .expand-content { display: none; }
+  .expand-content.show { display: block; }
+  .uncollected-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 8px;
+    padding: 12px;
+  }
+  .uncollected-item {
+    background: rgba(0,0,0,0.2);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .uncollected-item:hover { background: rgba(255,255,255,0.1); }
+  .uncollected-item .dex { color: var(--poke-gray); opacity: 0.6; font-family: monospace; font-size: 11px; }
+
   .mode-toggle {
     display: flex;
     gap: 0;
@@ -784,11 +807,19 @@ function renderTable() {
     const count = g.end - g.start + 1;
     const collected = collectionData.filter(c => c.nat_dex >= g.start && c.nat_dex <= g.end).length;
     total += count;
-    html += `<tr>
-      <td><span class="gen-dot" style="background:${g.color}"></span>${g.name}</td>
+    const uncollectedCount = count - collected;
+    html += `<tr class="gen-row" onclick="toggleGen(${g.start}, ${g.end})">
+      <td><span class="arrow">▶</span><span class="gen-dot" style="background:${g.color}"></span>${g.name}</td>
       <td>${g.region}</td>
       <td style="font-family:monospace">#${pad(g.start)} — #${String(g.end).padStart(4,'0')}</td>
-      <td>${count} (已收${collected})</td>
+      <td>${count} (已收${collected}, 未收${uncollectedCount})</td>
+    </tr>
+    <tr class="expand-content" id="expand-gen-${g.start}">
+      <td colspan="4">
+        <div class="uncollected-grid" id="grid-gen-${g.start}">
+          <div style="opacity:0.5; padding:8px;">加载中...</div>
+        </div>
+      </td>
     </tr>`;
   }
   html += `<tr class="total-row">
@@ -797,6 +828,67 @@ function renderTable() {
   </tr>`;
   document.getElementById('table-body').innerHTML = html;
   document.getElementById('results').innerHTML = '';
+}
+
+async function toggleGen(start, end) {
+  const content = document.getElementById(`expand-gen-${start}`);
+  const row = content.previousElementSibling;
+  const isExpanded = content.classList.contains('show');
+
+  if (isExpanded) {
+    content.classList.remove('show');
+    row.classList.remove('expanded');
+    return;
+  }
+
+  content.classList.add('show');
+  row.classList.add('expanded');
+
+  // Load uncollected if not already loaded
+  const grid = document.getElementById(`grid-gen-${start}`);
+  if (grid.dataset.loaded) return;
+
+  // Find uncollected nat_dex numbers
+  const collectedSet = new Set(collectionData.map(c => c.nat_dex));
+  const uncollected = [];
+  for (let i = start; i <= end; i++) {
+    if (!collectedSet.has(i)) uncollected.push(i);
+  }
+
+  if (uncollected.length === 0) {
+    grid.innerHTML = '<div style="opacity:0.5; padding:8px;">已全部收集 🎉</div>';
+    grid.dataset.loaded = '1';
+    return;
+  }
+
+  // Fetch names from batch API
+  try {
+    const resp = await fetch(`/api/batch-names?ids=${uncollected.join(',')}`);
+    const names = await resp.json();
+    const nameMap = {};
+    for (const n of names) nameMap[n.nat_dex] = n;
+
+    let html = '';
+    for (const id of uncollected) {
+      const info = nameMap[id] || { name_zh: `宝可梦#${id}`, name_en: `Pokemon#${id}` };
+      html += `<div class="uncollected-item" onclick="quickLookup(${id})">
+        <span class="dex">#${pad(id)}</span>
+        <div>${info.name_zh}</div>
+      </div>`;
+    }
+    grid.innerHTML = html;
+  } catch(e) {
+    // Fallback: show numbers only
+    let html = '';
+    for (const id of uncollected) {
+      html += `<div class="uncollected-item" onclick="quickLookup(${id})">
+        <span class="dex">#${pad(id)}</span>
+        <div>宝可梦 #${id}</div>
+      </div>`;
+    }
+    grid.innerHTML = html;
+  }
+  grid.dataset.loaded = '1';
 }
 
 function toggleTable() {

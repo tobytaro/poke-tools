@@ -45,10 +45,35 @@ class Handler(SimpleHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
             self.path = "/poke_gen_lookup.html"
-        
+
         if self.path == "/api/collection":
             data = load_collection()
             self.send_json(data)
+        elif self.path.startswith("/api/batch-names"):
+            from urllib.parse import urlparse, parse_qs
+            qs = parse_qs(urlparse(self.path).query)
+            ids = [int(x) for x in qs.get("ids", [])[0].split(",")]
+            results = []
+            for nat_dex in ids:
+                try:
+                    resp = requests.get(
+                        f"https://pokeapi.co/api/v2/pokemon-species/{nat_dex}/",
+                        headers={"Accept-Language": "zh-CN"},
+                        timeout=10
+                    )
+                    species = resp.json()
+                    name_zh = name_en = species["name"]
+                    for n in species.get("names", []):
+                        lang = n["language"]["name"]
+                        if lang == "zh-hans":
+                            name_zh = n["name"]
+                        if lang == "en":
+                            name_en = n["name"]
+                    results.append({"nat_dex": nat_dex, "name_zh": name_zh, "name_en": name_en})
+                    import time; time.sleep(0.15)
+                except:
+                    results.append({"nat_dex": nat_dex, "name_zh": f"宝可梦#{nat_dex}", "name_en": f"Pokemon#{nat_dex}"})
+            self.send_json(results)
         elif self.path.startswith("/api/name/"):
             nat_dex = int(self.path.split("/")[3])
             try:
