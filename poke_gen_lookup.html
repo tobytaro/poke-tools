@@ -346,24 +346,27 @@
     opacity: 0.8;
   }
   .uncollected-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
     gap: 6px;
     padding: 6px 12px 12px;
   }
   .uncollected-item {
     background: rgba(0,0,0,0.2);
     border-radius: 6px;
-    padding: 6px 10px;
+    padding: 5px 8px;
     font-size: 12px;
     cursor: pointer;
     transition: all 0.15s;
     border-left: 3px solid rgba(255,255,255,0.1);
+    min-width: 110px;
+    flex: 1 1 110px;
+    max-width: 200px;
   }
   .uncollected-item:hover { background: rgba(255,255,255,0.1); }
-  .uncollected-item .dex { color: var(--poke-yellow); font-family: monospace; font-size: 13px; font-weight: 700; }
-  .uncollected-item .name-zh { font-size: 13px; margin: 1px 0; line-height: 1.2; }
-  .uncollected-item .name-en { font-size: 10px; color: rgba(255,255,255,0.35); }
+  .uncollected-item .dex { color: var(--poke-yellow); font-family: monospace; font-size: 12px; font-weight: 700; }
+  .uncollected-item .name-zh { font-size: 12px; margin: 1px 0; line-height: 1.2; }
+  .uncollected-item .name-en { font-size: 9px; color: rgba(255,255,255,0.35); }
   .uncollected-item .meta { font-size: 9px; color: rgba(255,255,255,0.25); margin-top: 2px; }
 
   .mode-toggle {
