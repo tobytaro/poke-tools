@@ -687,7 +687,8 @@ async function lookupSingle() {
     }
   }
 
-  // Do NOT clear the input
+  document.getElementById('single-input').value = '';
+  document.getElementById('clear-btn').style.display = 'none';
   document.getElementById('table-card').classList.remove('show');
   document.getElementById('collection-card').classList.remove('show');
 }
