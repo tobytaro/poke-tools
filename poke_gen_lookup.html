@@ -811,6 +811,7 @@ function setMode(mode) {
   document.getElementById('table-card').classList.toggle('show', mode === 'table');
   document.getElementById('collection-card').classList.toggle('show', mode === 'collection');
   document.getElementById('recent-card').classList.toggle('show', mode === 'recent');
+  document.getElementById('results').innerHTML = '';
 
   if (mode === 'table') {
     renderTable();
