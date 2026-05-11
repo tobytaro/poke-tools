@@ -1,0 +1,8202 @@
+{
+  "1": {
+    "nat_dex": 1,
+    "name_zh": "妙蛙种子",
+    "name_en": "Bulbasaur",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 1
+  },
+  "2": {
+    "nat_dex": 2,
+    "name_zh": "妙蛙草",
+    "name_en": "Ivysaur",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 2
+  },
+  "3": {
+    "nat_dex": 3,
+    "name_zh": "妙蛙花",
+    "name_en": "Venusaur",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 3
+  },
+  "4": {
+    "nat_dex": 4,
+    "name_zh": "小火龙",
+    "name_en": "Charmander",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 4
+  },
+  "5": {
+    "nat_dex": 5,
+    "name_zh": "火恐龙",
+    "name_en": "Charmeleon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 5
+  },
+  "6": {
+    "nat_dex": 6,
+    "name_zh": "喷火龙",
+    "name_en": "Charizard",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 6
+  },
+  "7": {
+    "nat_dex": 7,
+    "name_zh": "杰尼龟",
+    "name_en": "Squirtle",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 7
+  },
+  "8": {
+    "nat_dex": 8,
+    "name_zh": "卡咪龟",
+    "name_en": "Wartortle",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 8
+  },
+  "9": {
+    "nat_dex": 9,
+    "name_zh": "水箭龟",
+    "name_en": "Blastoise",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 9
+  },
+  "10": {
+    "nat_dex": 10,
+    "name_zh": "绿毛虫",
+    "name_en": "Caterpie",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 10
+  },
+  "11": {
+    "nat_dex": 11,
+    "name_zh": "铁甲蛹",
+    "name_en": "Metapod",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 11
+  },
+  "12": {
+    "nat_dex": 12,
+    "name_zh": "巴大蝶",
+    "name_en": "Butterfree",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 12
+  },
+  "13": {
+    "nat_dex": 13,
+    "name_zh": "独角虫",
+    "name_en": "Weedle",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 13
+  },
+  "14": {
+    "nat_dex": 14,
+    "name_zh": "铁壳蛹",
+    "name_en": "Kakuna",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 14
+  },
+  "15": {
+    "nat_dex": 15,
+    "name_zh": "大针蜂",
+    "name_en": "Beedrill",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 15
+  },
+  "16": {
+    "nat_dex": 16,
+    "name_zh": "波波",
+    "name_en": "Pidgey",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 16
+  },
+  "17": {
+    "nat_dex": 17,
+    "name_zh": "比比鸟",
+    "name_en": "Pidgeotto",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 17
+  },
+  "18": {
+    "nat_dex": 18,
+    "name_zh": "大比鸟",
+    "name_en": "Pidgeot",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 18
+  },
+  "19": {
+    "nat_dex": 19,
+    "name_zh": "小拉达",
+    "name_en": "Rattata",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 19
+  },
+  "20": {
+    "nat_dex": 20,
+    "name_zh": "拉达",
+    "name_en": "Raticate",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 20
+  },
+  "21": {
+    "nat_dex": 21,
+    "name_zh": "烈雀",
+    "name_en": "Spearow",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 21
+  },
+  "22": {
+    "nat_dex": 22,
+    "name_zh": "大嘴雀",
+    "name_en": "Fearow",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 22
+  },
+  "23": {
+    "nat_dex": 23,
+    "name_zh": "阿柏蛇",
+    "name_en": "Ekans",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 23
+  },
+  "24": {
+    "nat_dex": 24,
+    "name_zh": "阿柏怪",
+    "name_en": "Arbok",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 24
+  },
+  "25": {
+    "nat_dex": 25,
+    "name_zh": "皮卡丘",
+    "name_en": "Pikachu",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 25
+  },
+  "26": {
+    "nat_dex": 26,
+    "name_zh": "雷丘",
+    "name_en": "Raichu",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 26
+  },
+  "27": {
+    "nat_dex": 27,
+    "name_zh": "穿山鼠",
+    "name_en": "Sandshrew",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 27
+  },
+  "28": {
+    "nat_dex": 28,
+    "name_zh": "穿山王",
+    "name_en": "Sandslash",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 28
+  },
+  "29": {
+    "nat_dex": 29,
+    "name_zh": "尼多兰",
+    "name_en": "Nidoran♀",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 29
+  },
+  "30": {
+    "nat_dex": 30,
+    "name_zh": "尼多娜",
+    "name_en": "Nidorina",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 30
+  },
+  "31": {
+    "nat_dex": 31,
+    "name_zh": "尼多后",
+    "name_en": "Nidoqueen",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 31
+  },
+  "32": {
+    "nat_dex": 32,
+    "name_zh": "尼多朗",
+    "name_en": "Nidoran♂",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 32
+  },
+  "33": {
+    "nat_dex": 33,
+    "name_zh": "尼多力诺",
+    "name_en": "Nidorino",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 33
+  },
+  "34": {
+    "nat_dex": 34,
+    "name_zh": "尼多王",
+    "name_en": "Nidoking",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 34
+  },
+  "35": {
+    "nat_dex": 35,
+    "name_zh": "皮皮",
+    "name_en": "Clefairy",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 35
+  },
+  "36": {
+    "nat_dex": 36,
+    "name_zh": "皮可西",
+    "name_en": "Clefable",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 36
+  },
+  "37": {
+    "nat_dex": 37,
+    "name_zh": "六尾",
+    "name_en": "Vulpix",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 37
+  },
+  "38": {
+    "nat_dex": 38,
+    "name_zh": "九尾",
+    "name_en": "Ninetales",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 38
+  },
+  "39": {
+    "nat_dex": 39,
+    "name_zh": "胖丁",
+    "name_en": "Jigglypuff",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 39
+  },
+  "40": {
+    "nat_dex": 40,
+    "name_zh": "胖可丁",
+    "name_en": "Wigglytuff",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 40
+  },
+  "41": {
+    "nat_dex": 41,
+    "name_zh": "超音蝠",
+    "name_en": "Zubat",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 41
+  },
+  "42": {
+    "nat_dex": 42,
+    "name_zh": "大嘴蝠",
+    "name_en": "Golbat",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 42
+  },
+  "43": {
+    "nat_dex": 43,
+    "name_zh": "走路草",
+    "name_en": "Oddish",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 43
+  },
+  "44": {
+    "nat_dex": 44,
+    "name_zh": "臭臭花",
+    "name_en": "Gloom",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 44
+  },
+  "45": {
+    "nat_dex": 45,
+    "name_zh": "霸王花",
+    "name_en": "Vileplume",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 45
+  },
+  "46": {
+    "nat_dex": 46,
+    "name_zh": "派拉斯",
+    "name_en": "Paras",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 46
+  },
+  "47": {
+    "nat_dex": 47,
+    "name_zh": "派拉斯特",
+    "name_en": "Parasect",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 47
+  },
+  "48": {
+    "nat_dex": 48,
+    "name_zh": "毛球",
+    "name_en": "Venonat",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 48
+  },
+  "49": {
+    "nat_dex": 49,
+    "name_zh": "摩鲁蛾",
+    "name_en": "Venomoth",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 49
+  },
+  "50": {
+    "nat_dex": 50,
+    "name_zh": "地鼠",
+    "name_en": "Diglett",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 50
+  },
+  "51": {
+    "nat_dex": 51,
+    "name_zh": "三地鼠",
+    "name_en": "Dugtrio",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 51
+  },
+  "52": {
+    "nat_dex": 52,
+    "name_zh": "喵喵",
+    "name_en": "Meowth",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 52
+  },
+  "53": {
+    "nat_dex": 53,
+    "name_zh": "猫老大",
+    "name_en": "Persian",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 53
+  },
+  "54": {
+    "nat_dex": 54,
+    "name_zh": "可达鸭",
+    "name_en": "Psyduck",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 54
+  },
+  "55": {
+    "nat_dex": 55,
+    "name_zh": "哥达鸭",
+    "name_en": "Golduck",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 55
+  },
+  "56": {
+    "nat_dex": 56,
+    "name_zh": "猴怪",
+    "name_en": "Mankey",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 56
+  },
+  "57": {
+    "nat_dex": 57,
+    "name_zh": "火暴猴",
+    "name_en": "Primeape",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 57
+  },
+  "58": {
+    "nat_dex": 58,
+    "name_zh": "卡蒂狗",
+    "name_en": "Growlithe",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 58
+  },
+  "59": {
+    "nat_dex": 59,
+    "name_zh": "风速狗",
+    "name_en": "Arcanine",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 59
+  },
+  "60": {
+    "nat_dex": 60,
+    "name_zh": "蚊香蝌蚪",
+    "name_en": "Poliwag",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 60
+  },
+  "61": {
+    "nat_dex": 61,
+    "name_zh": "蚊香君",
+    "name_en": "Poliwhirl",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 61
+  },
+  "62": {
+    "nat_dex": 62,
+    "name_zh": "蚊香泳士",
+    "name_en": "Poliwrath",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 62
+  },
+  "63": {
+    "nat_dex": 63,
+    "name_zh": "凯西",
+    "name_en": "Abra",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 63
+  },
+  "64": {
+    "nat_dex": 64,
+    "name_zh": "勇基拉",
+    "name_en": "Kadabra",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 64
+  },
+  "65": {
+    "nat_dex": 65,
+    "name_zh": "胡地",
+    "name_en": "Alakazam",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 65
+  },
+  "66": {
+    "nat_dex": 66,
+    "name_zh": "腕力",
+    "name_en": "Machop",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 66
+  },
+  "67": {
+    "nat_dex": 67,
+    "name_zh": "豪力",
+    "name_en": "Machoke",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 67
+  },
+  "68": {
+    "nat_dex": 68,
+    "name_zh": "怪力",
+    "name_en": "Machamp",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 68
+  },
+  "69": {
+    "nat_dex": 69,
+    "name_zh": "喇叭芽",
+    "name_en": "Bellsprout",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 69
+  },
+  "70": {
+    "nat_dex": 70,
+    "name_zh": "口呆花",
+    "name_en": "Weepinbell",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 70
+  },
+  "71": {
+    "nat_dex": 71,
+    "name_zh": "大食花",
+    "name_en": "Victreebel",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 71
+  },
+  "72": {
+    "nat_dex": 72,
+    "name_zh": "玛瑙水母",
+    "name_en": "Tentacool",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 72
+  },
+  "73": {
+    "nat_dex": 73,
+    "name_zh": "毒刺水母",
+    "name_en": "Tentacruel",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 73
+  },
+  "74": {
+    "nat_dex": 74,
+    "name_zh": "小拳石",
+    "name_en": "Geodude",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 74
+  },
+  "75": {
+    "nat_dex": 75,
+    "name_zh": "隆隆石",
+    "name_en": "Graveler",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 75
+  },
+  "76": {
+    "nat_dex": 76,
+    "name_zh": "隆隆岩",
+    "name_en": "Golem",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 76
+  },
+  "77": {
+    "nat_dex": 77,
+    "name_zh": "小火马",
+    "name_en": "Ponyta",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 77
+  },
+  "78": {
+    "nat_dex": 78,
+    "name_zh": "烈焰马",
+    "name_en": "Rapidash",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 78
+  },
+  "79": {
+    "nat_dex": 79,
+    "name_zh": "呆呆兽",
+    "name_en": "Slowpoke",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 79
+  },
+  "80": {
+    "nat_dex": 80,
+    "name_zh": "呆壳兽",
+    "name_en": "Slowbro",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 80
+  },
+  "81": {
+    "nat_dex": 81,
+    "name_zh": "小磁怪",
+    "name_en": "Magnemite",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 81
+  },
+  "82": {
+    "nat_dex": 82,
+    "name_zh": "三合一磁怪",
+    "name_en": "Magneton",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 82
+  },
+  "83": {
+    "nat_dex": 83,
+    "name_zh": "大葱鸭",
+    "name_en": "Farfetch’d",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 83
+  },
+  "84": {
+    "nat_dex": 84,
+    "name_zh": "嘟嘟",
+    "name_en": "Doduo",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 84
+  },
+  "85": {
+    "nat_dex": 85,
+    "name_zh": "嘟嘟利",
+    "name_en": "Dodrio",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 85
+  },
+  "86": {
+    "nat_dex": 86,
+    "name_zh": "小海狮",
+    "name_en": "Seel",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 86
+  },
+  "87": {
+    "nat_dex": 87,
+    "name_zh": "白海狮",
+    "name_en": "Dewgong",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 87
+  },
+  "88": {
+    "nat_dex": 88,
+    "name_zh": "臭泥",
+    "name_en": "Grimer",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 88
+  },
+  "89": {
+    "nat_dex": 89,
+    "name_zh": "臭臭泥",
+    "name_en": "Muk",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 89
+  },
+  "90": {
+    "nat_dex": 90,
+    "name_zh": "大舌贝",
+    "name_en": "Shellder",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 90
+  },
+  "91": {
+    "nat_dex": 91,
+    "name_zh": "刺甲贝",
+    "name_en": "Cloyster",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 91
+  },
+  "92": {
+    "nat_dex": 92,
+    "name_zh": "鬼斯",
+    "name_en": "Gastly",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 92
+  },
+  "93": {
+    "nat_dex": 93,
+    "name_zh": "鬼斯通",
+    "name_en": "Haunter",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 93
+  },
+  "94": {
+    "nat_dex": 94,
+    "name_zh": "耿鬼",
+    "name_en": "Gengar",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 94
+  },
+  "95": {
+    "nat_dex": 95,
+    "name_zh": "大岩蛇",
+    "name_en": "Onix",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 95
+  },
+  "96": {
+    "nat_dex": 96,
+    "name_zh": "催眠貘",
+    "name_en": "Drowzee",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 96
+  },
+  "97": {
+    "nat_dex": 97,
+    "name_zh": "引梦貘人",
+    "name_en": "Hypno",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 97
+  },
+  "98": {
+    "nat_dex": 98,
+    "name_zh": "大钳蟹",
+    "name_en": "Krabby",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 98
+  },
+  "99": {
+    "nat_dex": 99,
+    "name_zh": "巨钳蟹",
+    "name_en": "Kingler",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 99
+  },
+  "100": {
+    "nat_dex": 100,
+    "name_zh": "霹雳电球",
+    "name_en": "Voltorb",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 100
+  },
+  "101": {
+    "nat_dex": 101,
+    "name_zh": "顽皮雷弹",
+    "name_en": "Electrode",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 101
+  },
+  "102": {
+    "nat_dex": 102,
+    "name_zh": "蛋蛋",
+    "name_en": "Exeggcute",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 102
+  },
+  "103": {
+    "nat_dex": 103,
+    "name_zh": "椰蛋树",
+    "name_en": "Exeggutor",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 103
+  },
+  "104": {
+    "nat_dex": 104,
+    "name_zh": "卡拉卡拉",
+    "name_en": "Cubone",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 104
+  },
+  "105": {
+    "nat_dex": 105,
+    "name_zh": "嘎啦嘎啦",
+    "name_en": "Marowak",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 105
+  },
+  "106": {
+    "nat_dex": 106,
+    "name_zh": "飞腿郎",
+    "name_en": "Hitmonlee",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 106
+  },
+  "107": {
+    "nat_dex": 107,
+    "name_zh": "快拳郎",
+    "name_en": "Hitmonchan",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 107
+  },
+  "108": {
+    "nat_dex": 108,
+    "name_zh": "大舌头",
+    "name_en": "Lickitung",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 108
+  },
+  "109": {
+    "nat_dex": 109,
+    "name_zh": "瓦斯弹",
+    "name_en": "Koffing",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 109
+  },
+  "110": {
+    "nat_dex": 110,
+    "name_zh": "双弹瓦斯",
+    "name_en": "Weezing",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 110
+  },
+  "111": {
+    "nat_dex": 111,
+    "name_zh": "独角犀牛",
+    "name_en": "Rhyhorn",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 111
+  },
+  "112": {
+    "nat_dex": 112,
+    "name_zh": "钻角犀兽",
+    "name_en": "Rhydon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 112
+  },
+  "113": {
+    "nat_dex": 113,
+    "name_zh": "吉利蛋",
+    "name_en": "Chansey",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 113
+  },
+  "114": {
+    "nat_dex": 114,
+    "name_zh": "蔓藤怪",
+    "name_en": "Tangela",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 114
+  },
+  "115": {
+    "nat_dex": 115,
+    "name_zh": "袋兽",
+    "name_en": "Kangaskhan",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 115
+  },
+  "116": {
+    "nat_dex": 116,
+    "name_zh": "墨海马",
+    "name_en": "Horsea",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 116
+  },
+  "117": {
+    "nat_dex": 117,
+    "name_zh": "海刺龙",
+    "name_en": "Seadra",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 117
+  },
+  "118": {
+    "nat_dex": 118,
+    "name_zh": "角金鱼",
+    "name_en": "Goldeen",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 118
+  },
+  "119": {
+    "nat_dex": 119,
+    "name_zh": "金鱼王",
+    "name_en": "Seaking",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 119
+  },
+  "120": {
+    "nat_dex": 120,
+    "name_zh": "海星星",
+    "name_en": "Staryu",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 120
+  },
+  "121": {
+    "nat_dex": 121,
+    "name_zh": "宝石海星",
+    "name_en": "Starmie",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 121
+  },
+  "122": {
+    "nat_dex": 122,
+    "name_zh": "魔墙人偶",
+    "name_en": "Mr. Mime",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 122
+  },
+  "123": {
+    "nat_dex": 123,
+    "name_zh": "飞天螳螂",
+    "name_en": "Scyther",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 123
+  },
+  "124": {
+    "nat_dex": 124,
+    "name_zh": "迷唇姐",
+    "name_en": "Jynx",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 124
+  },
+  "125": {
+    "nat_dex": 125,
+    "name_zh": "电击兽",
+    "name_en": "Electabuzz",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 125
+  },
+  "126": {
+    "nat_dex": 126,
+    "name_zh": "鸭嘴火兽",
+    "name_en": "Magmar",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 126
+  },
+  "127": {
+    "nat_dex": 127,
+    "name_zh": "凯罗斯",
+    "name_en": "Pinsir",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 127
+  },
+  "128": {
+    "nat_dex": 128,
+    "name_zh": "肯泰罗",
+    "name_en": "Tauros",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 128
+  },
+  "129": {
+    "nat_dex": 129,
+    "name_zh": "鲤鱼王",
+    "name_en": "Magikarp",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 129
+  },
+  "130": {
+    "nat_dex": 130,
+    "name_zh": "暴鲤龙",
+    "name_en": "Gyarados",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 130
+  },
+  "131": {
+    "nat_dex": 131,
+    "name_zh": "拉普拉斯",
+    "name_en": "Lapras",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 131
+  },
+  "132": {
+    "nat_dex": 132,
+    "name_zh": "百变怪",
+    "name_en": "Ditto",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 132
+  },
+  "133": {
+    "nat_dex": 133,
+    "name_zh": "伊布",
+    "name_en": "Eevee",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 133
+  },
+  "134": {
+    "nat_dex": 134,
+    "name_zh": "水伊布",
+    "name_en": "Vaporeon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 134
+  },
+  "135": {
+    "nat_dex": 135,
+    "name_zh": "雷伊布",
+    "name_en": "Jolteon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 135
+  },
+  "136": {
+    "nat_dex": 136,
+    "name_zh": "火伊布",
+    "name_en": "Flareon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 136
+  },
+  "137": {
+    "nat_dex": 137,
+    "name_zh": "多边兽",
+    "name_en": "Porygon",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 137
+  },
+  "138": {
+    "nat_dex": 138,
+    "name_zh": "菊石兽",
+    "name_en": "Omanyte",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 138
+  },
+  "139": {
+    "nat_dex": 139,
+    "name_zh": "多刺菊石兽",
+    "name_en": "Omastar",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 139
+  },
+  "140": {
+    "nat_dex": 140,
+    "name_zh": "化石盔",
+    "name_en": "Kabuto",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 140
+  },
+  "141": {
+    "nat_dex": 141,
+    "name_zh": "镰刀盔",
+    "name_en": "Kabutops",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 141
+  },
+  "142": {
+    "nat_dex": 142,
+    "name_zh": "化石翼龙",
+    "name_en": "Aerodactyl",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 142
+  },
+  "143": {
+    "nat_dex": 143,
+    "name_zh": "卡比兽",
+    "name_en": "Snorlax",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 143
+  },
+  "144": {
+    "nat_dex": 144,
+    "name_zh": "急冻鸟",
+    "name_en": "Articuno",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 144
+  },
+  "145": {
+    "nat_dex": 145,
+    "name_zh": "闪电鸟",
+    "name_en": "Zapdos",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 145
+  },
+  "146": {
+    "nat_dex": 146,
+    "name_zh": "火焰鸟",
+    "name_en": "Moltres",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 146
+  },
+  "147": {
+    "nat_dex": 147,
+    "name_zh": "迷你龙",
+    "name_en": "Dratini",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 147
+  },
+  "148": {
+    "nat_dex": 148,
+    "name_zh": "哈克龙",
+    "name_en": "Dragonair",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 148
+  },
+  "149": {
+    "nat_dex": 149,
+    "name_zh": "快龙",
+    "name_en": "Dragonite",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 149
+  },
+  "150": {
+    "nat_dex": 150,
+    "name_zh": "超梦",
+    "name_en": "Mewtwo",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 150
+  },
+  "151": {
+    "nat_dex": 151,
+    "name_zh": "梦幻",
+    "name_en": "Mew",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 151
+  },
+  "152": {
+    "nat_dex": 152,
+    "name_zh": "菊草叶",
+    "name_en": "Chikorita",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 1
+  },
+  "153": {
+    "nat_dex": 153,
+    "name_zh": "月桂叶",
+    "name_en": "Bayleef",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 2
+  },
+  "154": {
+    "nat_dex": 154,
+    "name_zh": "大竺葵",
+    "name_en": "Meganium",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 3
+  },
+  "155": {
+    "nat_dex": 155,
+    "name_zh": "火球鼠",
+    "name_en": "Cyndaquil",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 4
+  },
+  "156": {
+    "nat_dex": 156,
+    "name_zh": "火岩鼠",
+    "name_en": "Quilava",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 5
+  },
+  "157": {
+    "nat_dex": 157,
+    "name_zh": "火暴兽",
+    "name_en": "Typhlosion",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 6
+  },
+  "158": {
+    "nat_dex": 158,
+    "name_zh": "小锯鳄",
+    "name_en": "Totodile",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 7
+  },
+  "159": {
+    "nat_dex": 159,
+    "name_zh": "蓝鳄",
+    "name_en": "Croconaw",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 8
+  },
+  "160": {
+    "nat_dex": 160,
+    "name_zh": "大力鳄",
+    "name_en": "Feraligatr",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 9
+  },
+  "161": {
+    "nat_dex": 161,
+    "name_zh": "尾立",
+    "name_en": "Sentret",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 10
+  },
+  "162": {
+    "nat_dex": 162,
+    "name_zh": "大尾立",
+    "name_en": "Furret",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 11
+  },
+  "163": {
+    "nat_dex": 163,
+    "name_zh": "咕咕",
+    "name_en": "Hoothoot",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 12
+  },
+  "164": {
+    "nat_dex": 164,
+    "name_zh": "猫头夜鹰",
+    "name_en": "Noctowl",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 13
+  },
+  "165": {
+    "nat_dex": 165,
+    "name_zh": "芭瓢虫",
+    "name_en": "Ledyba",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 14
+  },
+  "166": {
+    "nat_dex": 166,
+    "name_zh": "安瓢虫",
+    "name_en": "Ledian",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 15
+  },
+  "167": {
+    "nat_dex": 167,
+    "name_zh": "圆丝蛛",
+    "name_en": "Spinarak",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 16
+  },
+  "168": {
+    "nat_dex": 168,
+    "name_zh": "阿利多斯",
+    "name_en": "Ariados",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 17
+  },
+  "169": {
+    "nat_dex": 169,
+    "name_zh": "叉字蝠",
+    "name_en": "Crobat",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 18
+  },
+  "170": {
+    "nat_dex": 170,
+    "name_zh": "灯笼鱼",
+    "name_en": "Chinchou",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 19
+  },
+  "171": {
+    "nat_dex": 171,
+    "name_zh": "电灯怪",
+    "name_en": "Lanturn",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 20
+  },
+  "172": {
+    "nat_dex": 172,
+    "name_zh": "皮丘",
+    "name_en": "Pichu",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 21
+  },
+  "173": {
+    "nat_dex": 173,
+    "name_zh": "皮宝宝",
+    "name_en": "Cleffa",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 22
+  },
+  "174": {
+    "nat_dex": 174,
+    "name_zh": "宝宝丁",
+    "name_en": "Igglybuff",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 23
+  },
+  "175": {
+    "nat_dex": 175,
+    "name_zh": "波克比",
+    "name_en": "Togepi",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 24
+  },
+  "176": {
+    "nat_dex": 176,
+    "name_zh": "波克基古",
+    "name_en": "Togetic",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 25
+  },
+  "177": {
+    "nat_dex": 177,
+    "name_zh": "天然雀",
+    "name_en": "Natu",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 26
+  },
+  "178": {
+    "nat_dex": 178,
+    "name_zh": "天然鸟",
+    "name_en": "Xatu",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 27
+  },
+  "179": {
+    "nat_dex": 179,
+    "name_zh": "咩利羊",
+    "name_en": "Mareep",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 28
+  },
+  "180": {
+    "nat_dex": 180,
+    "name_zh": "茸茸羊",
+    "name_en": "Flaaffy",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 29
+  },
+  "181": {
+    "nat_dex": 181,
+    "name_zh": "电龙",
+    "name_en": "Ampharos",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 30
+  },
+  "182": {
+    "nat_dex": 182,
+    "name_zh": "美丽花",
+    "name_en": "Bellossom",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 31
+  },
+  "183": {
+    "nat_dex": 183,
+    "name_zh": "玛力露",
+    "name_en": "Marill",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 32
+  },
+  "184": {
+    "nat_dex": 184,
+    "name_zh": "玛力露丽",
+    "name_en": "Azumarill",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 33
+  },
+  "185": {
+    "nat_dex": 185,
+    "name_zh": "树才怪",
+    "name_en": "Sudowoodo",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 34
+  },
+  "186": {
+    "nat_dex": 186,
+    "name_zh": "蚊香蛙皇",
+    "name_en": "Politoed",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 35
+  },
+  "187": {
+    "nat_dex": 187,
+    "name_zh": "毽子草",
+    "name_en": "Hoppip",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 36
+  },
+  "188": {
+    "nat_dex": 188,
+    "name_zh": "毽子花",
+    "name_en": "Skiploom",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 37
+  },
+  "189": {
+    "nat_dex": 189,
+    "name_zh": "毽子棉",
+    "name_en": "Jumpluff",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 38
+  },
+  "190": {
+    "nat_dex": 190,
+    "name_zh": "长尾怪手",
+    "name_en": "Aipom",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 39
+  },
+  "191": {
+    "nat_dex": 191,
+    "name_zh": "向日种子",
+    "name_en": "Sunkern",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 40
+  },
+  "192": {
+    "nat_dex": 192,
+    "name_zh": "向日花怪",
+    "name_en": "Sunflora",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 41
+  },
+  "193": {
+    "nat_dex": 193,
+    "name_zh": "蜻蜻蜓",
+    "name_en": "Yanma",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 42
+  },
+  "194": {
+    "nat_dex": 194,
+    "name_zh": "乌波",
+    "name_en": "Wooper",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 43
+  },
+  "195": {
+    "nat_dex": 195,
+    "name_zh": "沼王",
+    "name_en": "Quagsire",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 44
+  },
+  "196": {
+    "nat_dex": 196,
+    "name_zh": "太阳伊布",
+    "name_en": "Espeon",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 45
+  },
+  "197": {
+    "nat_dex": 197,
+    "name_zh": "月亮伊布",
+    "name_en": "Umbreon",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 46
+  },
+  "198": {
+    "nat_dex": 198,
+    "name_zh": "黑暗鸦",
+    "name_en": "Murkrow",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 47
+  },
+  "199": {
+    "nat_dex": 199,
+    "name_zh": "呆呆王",
+    "name_en": "Slowking",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 48
+  },
+  "200": {
+    "nat_dex": 200,
+    "name_zh": "梦妖",
+    "name_en": "Misdreavus",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 49
+  },
+  "201": {
+    "nat_dex": 201,
+    "name_zh": "未知图腾",
+    "name_en": "Unown",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 50
+  },
+  "202": {
+    "nat_dex": 202,
+    "name_zh": "果然翁",
+    "name_en": "Wobbuffet",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 51
+  },
+  "203": {
+    "nat_dex": 203,
+    "name_zh": "麒麟奇",
+    "name_en": "Girafarig",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 52
+  },
+  "204": {
+    "nat_dex": 204,
+    "name_zh": "榛果球",
+    "name_en": "Pineco",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 53
+  },
+  "205": {
+    "nat_dex": 205,
+    "name_zh": "佛烈托斯",
+    "name_en": "Forretress",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 54
+  },
+  "206": {
+    "nat_dex": 206,
+    "name_zh": "土龙弟弟",
+    "name_en": "Dunsparce",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 55
+  },
+  "207": {
+    "nat_dex": 207,
+    "name_zh": "天蝎",
+    "name_en": "Gligar",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 56
+  },
+  "208": {
+    "nat_dex": 208,
+    "name_zh": "大钢蛇",
+    "name_en": "Steelix",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 57
+  },
+  "209": {
+    "nat_dex": 209,
+    "name_zh": "布鲁",
+    "name_en": "Snubbull",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 58
+  },
+  "210": {
+    "nat_dex": 210,
+    "name_zh": "布鲁皇",
+    "name_en": "Granbull",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 59
+  },
+  "211": {
+    "nat_dex": 211,
+    "name_zh": "千针鱼",
+    "name_en": "Qwilfish",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 60
+  },
+  "212": {
+    "nat_dex": 212,
+    "name_zh": "巨钳螳螂",
+    "name_en": "Scizor",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 61
+  },
+  "213": {
+    "nat_dex": 213,
+    "name_zh": "壶壶",
+    "name_en": "Shuckle",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 62
+  },
+  "214": {
+    "nat_dex": 214,
+    "name_zh": "赫拉克罗斯",
+    "name_en": "Heracross",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 63
+  },
+  "215": {
+    "nat_dex": 215,
+    "name_zh": "狃拉",
+    "name_en": "Sneasel",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 64
+  },
+  "216": {
+    "nat_dex": 216,
+    "name_zh": "熊宝宝",
+    "name_en": "Teddiursa",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 65
+  },
+  "217": {
+    "nat_dex": 217,
+    "name_zh": "圈圈熊",
+    "name_en": "Ursaring",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 66
+  },
+  "218": {
+    "nat_dex": 218,
+    "name_zh": "熔岩虫",
+    "name_en": "Slugma",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 67
+  },
+  "219": {
+    "nat_dex": 219,
+    "name_zh": "熔岩蜗牛",
+    "name_en": "Magcargo",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 68
+  },
+  "220": {
+    "nat_dex": 220,
+    "name_zh": "小山猪",
+    "name_en": "Swinub",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 69
+  },
+  "221": {
+    "nat_dex": 221,
+    "name_zh": "长毛猪",
+    "name_en": "Piloswine",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 70
+  },
+  "222": {
+    "nat_dex": 222,
+    "name_zh": "太阳珊瑚",
+    "name_en": "Corsola",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 71
+  },
+  "223": {
+    "nat_dex": 223,
+    "name_zh": "铁炮鱼",
+    "name_en": "Remoraid",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 72
+  },
+  "224": {
+    "nat_dex": 224,
+    "name_zh": "章鱼桶",
+    "name_en": "Octillery",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 73
+  },
+  "225": {
+    "nat_dex": 225,
+    "name_zh": "信使鸟",
+    "name_en": "Delibird",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 74
+  },
+  "226": {
+    "nat_dex": 226,
+    "name_zh": "巨翅飞鱼",
+    "name_en": "Mantine",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 75
+  },
+  "227": {
+    "nat_dex": 227,
+    "name_zh": "盔甲鸟",
+    "name_en": "Skarmory",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 76
+  },
+  "228": {
+    "nat_dex": 228,
+    "name_zh": "戴鲁比",
+    "name_en": "Houndour",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 77
+  },
+  "229": {
+    "nat_dex": 229,
+    "name_zh": "黑鲁加",
+    "name_en": "Houndoom",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 78
+  },
+  "230": {
+    "nat_dex": 230,
+    "name_zh": "刺龙王",
+    "name_en": "Kingdra",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 79
+  },
+  "231": {
+    "nat_dex": 231,
+    "name_zh": "小小象",
+    "name_en": "Phanpy",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 80
+  },
+  "232": {
+    "nat_dex": 232,
+    "name_zh": "顿甲",
+    "name_en": "Donphan",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 81
+  },
+  "233": {
+    "nat_dex": 233,
+    "name_zh": "多边兽２型",
+    "name_en": "Porygon2",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 82
+  },
+  "234": {
+    "nat_dex": 234,
+    "name_zh": "惊角鹿",
+    "name_en": "Stantler",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 83
+  },
+  "235": {
+    "nat_dex": 235,
+    "name_zh": "图图犬",
+    "name_en": "Smeargle",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 84
+  },
+  "236": {
+    "nat_dex": 236,
+    "name_zh": "无畏小子",
+    "name_en": "Tyrogue",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 85
+  },
+  "237": {
+    "nat_dex": 237,
+    "name_zh": "战舞郎",
+    "name_en": "Hitmontop",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 86
+  },
+  "238": {
+    "nat_dex": 238,
+    "name_zh": "迷唇娃",
+    "name_en": "Smoochum",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 87
+  },
+  "239": {
+    "nat_dex": 239,
+    "name_zh": "电击怪",
+    "name_en": "Elekid",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 88
+  },
+  "240": {
+    "nat_dex": 240,
+    "name_zh": "鸭嘴宝宝",
+    "name_en": "Magby",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 89
+  },
+  "241": {
+    "nat_dex": 241,
+    "name_zh": "大奶罐",
+    "name_en": "Miltank",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 90
+  },
+  "242": {
+    "nat_dex": 242,
+    "name_zh": "幸福蛋",
+    "name_en": "Blissey",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 91
+  },
+  "243": {
+    "nat_dex": 243,
+    "name_zh": "雷公",
+    "name_en": "Raikou",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 92
+  },
+  "244": {
+    "nat_dex": 244,
+    "name_zh": "炎帝",
+    "name_en": "Entei",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 93
+  },
+  "245": {
+    "nat_dex": 245,
+    "name_zh": "水君",
+    "name_en": "Suicune",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 94
+  },
+  "246": {
+    "nat_dex": 246,
+    "name_zh": "幼基拉斯",
+    "name_en": "Larvitar",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 95
+  },
+  "247": {
+    "nat_dex": 247,
+    "name_zh": "沙基拉斯",
+    "name_en": "Pupitar",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 96
+  },
+  "248": {
+    "nat_dex": 248,
+    "name_zh": "班基拉斯",
+    "name_en": "Tyranitar",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 97
+  },
+  "249": {
+    "nat_dex": 249,
+    "name_zh": "洛奇亚",
+    "name_en": "Lugia",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 98
+  },
+  "250": {
+    "nat_dex": 250,
+    "name_zh": "凤王",
+    "name_en": "Ho-Oh",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 99
+  },
+  "251": {
+    "nat_dex": 251,
+    "name_zh": "时拉比",
+    "name_en": "Celebi",
+    "generation": "Gen 2",
+    "region": "Johto",
+    "gen_number": 100
+  },
+  "252": {
+    "nat_dex": 252,
+    "name_zh": "木守宫",
+    "name_en": "Treecko",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 1
+  },
+  "253": {
+    "nat_dex": 253,
+    "name_zh": "森林蜥蜴",
+    "name_en": "Grovyle",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 2
+  },
+  "254": {
+    "nat_dex": 254,
+    "name_zh": "蜥蜴王",
+    "name_en": "Sceptile",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 3
+  },
+  "255": {
+    "nat_dex": 255,
+    "name_zh": "火稚鸡",
+    "name_en": "Torchic",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 4
+  },
+  "256": {
+    "nat_dex": 256,
+    "name_zh": "力壮鸡",
+    "name_en": "Combusken",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 5
+  },
+  "257": {
+    "nat_dex": 257,
+    "name_zh": "火焰鸡",
+    "name_en": "Blaziken",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 6
+  },
+  "258": {
+    "nat_dex": 258,
+    "name_zh": "水跃鱼",
+    "name_en": "Mudkip",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 7
+  },
+  "259": {
+    "nat_dex": 259,
+    "name_zh": "沼跃鱼",
+    "name_en": "Marshtomp",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 8
+  },
+  "260": {
+    "nat_dex": 260,
+    "name_zh": "巨沼怪",
+    "name_en": "Swampert",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 9
+  },
+  "261": {
+    "nat_dex": 261,
+    "name_zh": "土狼犬",
+    "name_en": "Poochyena",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 10
+  },
+  "262": {
+    "nat_dex": 262,
+    "name_zh": "大狼犬",
+    "name_en": "Mightyena",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 11
+  },
+  "263": {
+    "nat_dex": 263,
+    "name_zh": "蛇纹熊",
+    "name_en": "Zigzagoon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 12
+  },
+  "264": {
+    "nat_dex": 264,
+    "name_zh": "直冲熊",
+    "name_en": "Linoone",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 13
+  },
+  "265": {
+    "nat_dex": 265,
+    "name_zh": "刺尾虫",
+    "name_en": "Wurmple",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 14
+  },
+  "266": {
+    "nat_dex": 266,
+    "name_zh": "甲壳茧",
+    "name_en": "Silcoon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 15
+  },
+  "267": {
+    "nat_dex": 267,
+    "name_zh": "狩猎凤蝶",
+    "name_en": "Beautifly",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 16
+  },
+  "268": {
+    "nat_dex": 268,
+    "name_zh": "盾甲茧",
+    "name_en": "Cascoon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 17
+  },
+  "269": {
+    "nat_dex": 269,
+    "name_zh": "毒粉蛾",
+    "name_en": "Dustox",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 18
+  },
+  "270": {
+    "nat_dex": 270,
+    "name_zh": "莲叶童子",
+    "name_en": "Lotad",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 19
+  },
+  "271": {
+    "nat_dex": 271,
+    "name_zh": "莲帽小童",
+    "name_en": "Lombre",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 20
+  },
+  "272": {
+    "nat_dex": 272,
+    "name_zh": "乐天河童",
+    "name_en": "Ludicolo",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 21
+  },
+  "273": {
+    "nat_dex": 273,
+    "name_zh": "橡实果",
+    "name_en": "Seedot",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 22
+  },
+  "274": {
+    "nat_dex": 274,
+    "name_zh": "长鼻叶",
+    "name_en": "Nuzleaf",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 23
+  },
+  "275": {
+    "nat_dex": 275,
+    "name_zh": "狡猾天狗",
+    "name_en": "Shiftry",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 24
+  },
+  "276": {
+    "nat_dex": 276,
+    "name_zh": "傲骨燕",
+    "name_en": "Taillow",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 25
+  },
+  "277": {
+    "nat_dex": 277,
+    "name_zh": "大王燕",
+    "name_en": "Swellow",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 26
+  },
+  "278": {
+    "nat_dex": 278,
+    "name_zh": "长翅鸥",
+    "name_en": "Wingull",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 27
+  },
+  "279": {
+    "nat_dex": 279,
+    "name_zh": "大嘴鸥",
+    "name_en": "Pelipper",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 28
+  },
+  "280": {
+    "nat_dex": 280,
+    "name_zh": "拉鲁拉丝",
+    "name_en": "Ralts",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 29
+  },
+  "281": {
+    "nat_dex": 281,
+    "name_zh": "奇鲁莉安",
+    "name_en": "Kirlia",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 30
+  },
+  "282": {
+    "nat_dex": 282,
+    "name_zh": "沙奈朵",
+    "name_en": "Gardevoir",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 31
+  },
+  "283": {
+    "nat_dex": 283,
+    "name_zh": "溜溜糖球",
+    "name_en": "Surskit",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 32
+  },
+  "284": {
+    "nat_dex": 284,
+    "name_zh": "雨翅蛾",
+    "name_en": "Masquerain",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 33
+  },
+  "285": {
+    "nat_dex": 285,
+    "name_zh": "蘑蘑菇",
+    "name_en": "Shroomish",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 34
+  },
+  "286": {
+    "nat_dex": 286,
+    "name_zh": "斗笠菇",
+    "name_en": "Breloom",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 35
+  },
+  "287": {
+    "nat_dex": 287,
+    "name_zh": "懒人獭",
+    "name_en": "Slakoth",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 36
+  },
+  "288": {
+    "nat_dex": 288,
+    "name_zh": "过动猿",
+    "name_en": "Vigoroth",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 37
+  },
+  "289": {
+    "nat_dex": 289,
+    "name_zh": "请假王",
+    "name_en": "Slaking",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 38
+  },
+  "290": {
+    "nat_dex": 290,
+    "name_zh": "土居忍士",
+    "name_en": "Nincada",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 39
+  },
+  "291": {
+    "nat_dex": 291,
+    "name_zh": "铁面忍者",
+    "name_en": "Ninjask",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 40
+  },
+  "292": {
+    "nat_dex": 292,
+    "name_zh": "脱壳忍者",
+    "name_en": "Shedinja",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 41
+  },
+  "293": {
+    "nat_dex": 293,
+    "name_zh": "咕妞妞",
+    "name_en": "Whismur",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 42
+  },
+  "294": {
+    "nat_dex": 294,
+    "name_zh": "吼爆弹",
+    "name_en": "Loudred",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 43
+  },
+  "295": {
+    "nat_dex": 295,
+    "name_zh": "爆音怪",
+    "name_en": "Exploud",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 44
+  },
+  "296": {
+    "nat_dex": 296,
+    "name_zh": "幕下力士",
+    "name_en": "Makuhita",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 45
+  },
+  "297": {
+    "nat_dex": 297,
+    "name_zh": "铁掌力士",
+    "name_en": "Hariyama",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 46
+  },
+  "298": {
+    "nat_dex": 298,
+    "name_zh": "露力丽",
+    "name_en": "Azurill",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 47
+  },
+  "299": {
+    "nat_dex": 299,
+    "name_zh": "朝北鼻",
+    "name_en": "Nosepass",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 48
+  },
+  "300": {
+    "nat_dex": 300,
+    "name_zh": "向尾喵",
+    "name_en": "Skitty",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 49
+  },
+  "301": {
+    "nat_dex": 301,
+    "name_zh": "优雅猫",
+    "name_en": "Delcatty",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 50
+  },
+  "302": {
+    "nat_dex": 302,
+    "name_zh": "勾魂眼",
+    "name_en": "Sableye",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 51
+  },
+  "303": {
+    "nat_dex": 303,
+    "name_zh": "大嘴娃",
+    "name_en": "Mawile",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 52
+  },
+  "304": {
+    "nat_dex": 304,
+    "name_zh": "可可多拉",
+    "name_en": "Aron",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 53
+  },
+  "305": {
+    "nat_dex": 305,
+    "name_zh": "可多拉",
+    "name_en": "Lairon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 54
+  },
+  "306": {
+    "nat_dex": 306,
+    "name_zh": "波士可多拉",
+    "name_en": "Aggron",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 55
+  },
+  "307": {
+    "nat_dex": 307,
+    "name_zh": "玛沙那",
+    "name_en": "Meditite",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 56
+  },
+  "308": {
+    "nat_dex": 308,
+    "name_zh": "恰雷姆",
+    "name_en": "Medicham",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 57
+  },
+  "309": {
+    "nat_dex": 309,
+    "name_zh": "落雷兽",
+    "name_en": "Electrike",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 58
+  },
+  "310": {
+    "nat_dex": 310,
+    "name_zh": "雷电兽",
+    "name_en": "Manectric",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 59
+  },
+  "311": {
+    "nat_dex": 311,
+    "name_zh": "正电拍拍",
+    "name_en": "Plusle",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 60
+  },
+  "312": {
+    "nat_dex": 312,
+    "name_zh": "負电拍拍",
+    "name_en": "Minun",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 61
+  },
+  "313": {
+    "nat_dex": 313,
+    "name_zh": "电萤虫",
+    "name_en": "Volbeat",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 62
+  },
+  "314": {
+    "nat_dex": 314,
+    "name_zh": "甜甜萤",
+    "name_en": "Illumise",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 63
+  },
+  "315": {
+    "nat_dex": 315,
+    "name_zh": "毒蔷薇",
+    "name_en": "Roselia",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 64
+  },
+  "316": {
+    "nat_dex": 316,
+    "name_zh": "溶食兽",
+    "name_en": "Gulpin",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 65
+  },
+  "317": {
+    "nat_dex": 317,
+    "name_zh": "吞食兽",
+    "name_en": "Swalot",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 66
+  },
+  "318": {
+    "nat_dex": 318,
+    "name_zh": "利牙鱼",
+    "name_en": "Carvanha",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 67
+  },
+  "319": {
+    "nat_dex": 319,
+    "name_zh": "巨牙鲨",
+    "name_en": "Sharpedo",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 68
+  },
+  "320": {
+    "nat_dex": 320,
+    "name_zh": "吼吼鲸",
+    "name_en": "Wailmer",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 69
+  },
+  "321": {
+    "nat_dex": 321,
+    "name_zh": "吼鲸王",
+    "name_en": "Wailord",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 70
+  },
+  "322": {
+    "nat_dex": 322,
+    "name_zh": "呆火驼",
+    "name_en": "Numel",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 71
+  },
+  "323": {
+    "nat_dex": 323,
+    "name_zh": "喷火驼",
+    "name_en": "Camerupt",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 72
+  },
+  "324": {
+    "nat_dex": 324,
+    "name_zh": "煤炭龟",
+    "name_en": "Torkoal",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 73
+  },
+  "325": {
+    "nat_dex": 325,
+    "name_zh": "跳跳猪",
+    "name_en": "Spoink",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 74
+  },
+  "326": {
+    "nat_dex": 326,
+    "name_zh": "噗噗猪",
+    "name_en": "Grumpig",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 75
+  },
+  "327": {
+    "nat_dex": 327,
+    "name_zh": "晃晃斑",
+    "name_en": "Spinda",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 76
+  },
+  "328": {
+    "nat_dex": 328,
+    "name_zh": "大颚蚁",
+    "name_en": "Trapinch",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 77
+  },
+  "329": {
+    "nat_dex": 329,
+    "name_zh": "超音波幼虫",
+    "name_en": "Vibrava",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 78
+  },
+  "330": {
+    "nat_dex": 330,
+    "name_zh": "沙漠蜻蜓",
+    "name_en": "Flygon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 79
+  },
+  "331": {
+    "nat_dex": 331,
+    "name_zh": "刺球仙人掌",
+    "name_en": "Cacnea",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 80
+  },
+  "332": {
+    "nat_dex": 332,
+    "name_zh": "梦歌仙人掌",
+    "name_en": "Cacturne",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 81
+  },
+  "333": {
+    "nat_dex": 333,
+    "name_zh": "青绵鸟",
+    "name_en": "Swablu",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 82
+  },
+  "334": {
+    "nat_dex": 334,
+    "name_zh": "七夕青鸟",
+    "name_en": "Altaria",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 83
+  },
+  "335": {
+    "nat_dex": 335,
+    "name_zh": "猫鼬斩",
+    "name_en": "Zangoose",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 84
+  },
+  "336": {
+    "nat_dex": 336,
+    "name_zh": "饭匙蛇",
+    "name_en": "Seviper",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 85
+  },
+  "337": {
+    "nat_dex": 337,
+    "name_zh": "月石",
+    "name_en": "Lunatone",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 86
+  },
+  "338": {
+    "nat_dex": 338,
+    "name_zh": "太阳岩",
+    "name_en": "Solrock",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 87
+  },
+  "339": {
+    "nat_dex": 339,
+    "name_zh": "泥泥鳅",
+    "name_en": "Barboach",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 88
+  },
+  "340": {
+    "nat_dex": 340,
+    "name_zh": "鲶鱼王",
+    "name_en": "Whiscash",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 89
+  },
+  "341": {
+    "nat_dex": 341,
+    "name_zh": "龙虾小兵",
+    "name_en": "Corphish",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 90
+  },
+  "342": {
+    "nat_dex": 342,
+    "name_zh": "铁螯龙虾",
+    "name_en": "Crawdaunt",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 91
+  },
+  "343": {
+    "nat_dex": 343,
+    "name_zh": "天秤偶",
+    "name_en": "Baltoy",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 92
+  },
+  "344": {
+    "nat_dex": 344,
+    "name_zh": "念力土偶",
+    "name_en": "Claydol",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 93
+  },
+  "345": {
+    "nat_dex": 345,
+    "name_zh": "触手百合",
+    "name_en": "Lileep",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 94
+  },
+  "346": {
+    "nat_dex": 346,
+    "name_zh": "摇篮百合",
+    "name_en": "Cradily",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 95
+  },
+  "347": {
+    "nat_dex": 347,
+    "name_zh": "太古羽虫",
+    "name_en": "Anorith",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 96
+  },
+  "348": {
+    "nat_dex": 348,
+    "name_zh": "太古盔甲",
+    "name_en": "Armaldo",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 97
+  },
+  "349": {
+    "nat_dex": 349,
+    "name_zh": "丑丑鱼",
+    "name_en": "Feebas",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 98
+  },
+  "350": {
+    "nat_dex": 350,
+    "name_zh": "美纳斯",
+    "name_en": "Milotic",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 99
+  },
+  "351": {
+    "nat_dex": 351,
+    "name_zh": "飘浮泡泡",
+    "name_en": "Castform",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 100
+  },
+  "352": {
+    "nat_dex": 352,
+    "name_zh": "变隐龙",
+    "name_en": "Kecleon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 101
+  },
+  "353": {
+    "nat_dex": 353,
+    "name_zh": "怨影娃娃",
+    "name_en": "Shuppet",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 102
+  },
+  "354": {
+    "nat_dex": 354,
+    "name_zh": "诅咒娃娃",
+    "name_en": "Banette",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 103
+  },
+  "355": {
+    "nat_dex": 355,
+    "name_zh": "夜巡灵",
+    "name_en": "Duskull",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 104
+  },
+  "356": {
+    "nat_dex": 356,
+    "name_zh": "彷徨夜灵",
+    "name_en": "Dusclops",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 105
+  },
+  "357": {
+    "nat_dex": 357,
+    "name_zh": "热带龙",
+    "name_en": "Tropius",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 106
+  },
+  "358": {
+    "nat_dex": 358,
+    "name_zh": "风铃铃",
+    "name_en": "Chimecho",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 107
+  },
+  "359": {
+    "nat_dex": 359,
+    "name_zh": "阿勃梭鲁",
+    "name_en": "Absol",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 108
+  },
+  "360": {
+    "nat_dex": 360,
+    "name_zh": "小果然",
+    "name_en": "Wynaut",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 109
+  },
+  "361": {
+    "nat_dex": 361,
+    "name_zh": "雪童子",
+    "name_en": "Snorunt",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 110
+  },
+  "362": {
+    "nat_dex": 362,
+    "name_zh": "冰鬼护",
+    "name_en": "Glalie",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 111
+  },
+  "363": {
+    "nat_dex": 363,
+    "name_zh": "海豹球",
+    "name_en": "Spheal",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 112
+  },
+  "364": {
+    "nat_dex": 364,
+    "name_zh": "海魔狮",
+    "name_en": "Sealeo",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 113
+  },
+  "365": {
+    "nat_dex": 365,
+    "name_zh": "帝牙海狮",
+    "name_en": "Walrein",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 114
+  },
+  "366": {
+    "nat_dex": 366,
+    "name_zh": "珍珠贝",
+    "name_en": "Clamperl",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 115
+  },
+  "367": {
+    "nat_dex": 367,
+    "name_zh": "猎斑鱼",
+    "name_en": "Huntail",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 116
+  },
+  "368": {
+    "nat_dex": 368,
+    "name_zh": "樱花鱼",
+    "name_en": "Gorebyss",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 117
+  },
+  "369": {
+    "nat_dex": 369,
+    "name_zh": "古空棘鱼",
+    "name_en": "Relicanth",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 118
+  },
+  "370": {
+    "nat_dex": 370,
+    "name_zh": "爱心鱼",
+    "name_en": "Luvdisc",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 119
+  },
+  "371": {
+    "nat_dex": 371,
+    "name_zh": "宝贝龙",
+    "name_en": "Bagon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 120
+  },
+  "372": {
+    "nat_dex": 372,
+    "name_zh": "甲壳龙",
+    "name_en": "Shelgon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 121
+  },
+  "373": {
+    "nat_dex": 373,
+    "name_zh": "暴飞龙",
+    "name_en": "Salamence",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 122
+  },
+  "374": {
+    "nat_dex": 374,
+    "name_zh": "铁哑铃",
+    "name_en": "Beldum",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 123
+  },
+  "375": {
+    "nat_dex": 375,
+    "name_zh": "金属怪",
+    "name_en": "Metang",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 124
+  },
+  "376": {
+    "nat_dex": 376,
+    "name_zh": "巨金怪",
+    "name_en": "Metagross",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 125
+  },
+  "377": {
+    "nat_dex": 377,
+    "name_zh": "雷吉洛克",
+    "name_en": "Regirock",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 126
+  },
+  "378": {
+    "nat_dex": 378,
+    "name_zh": "雷吉艾斯",
+    "name_en": "Regice",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 127
+  },
+  "379": {
+    "nat_dex": 379,
+    "name_zh": "雷吉斯奇鲁",
+    "name_en": "Registeel",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 128
+  },
+  "380": {
+    "nat_dex": 380,
+    "name_zh": "拉帝亚斯",
+    "name_en": "Latias",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 129
+  },
+  "381": {
+    "nat_dex": 381,
+    "name_zh": "拉帝欧斯",
+    "name_en": "Latios",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 130
+  },
+  "382": {
+    "nat_dex": 382,
+    "name_zh": "盖欧卡",
+    "name_en": "Kyogre",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 131
+  },
+  "383": {
+    "nat_dex": 383,
+    "name_zh": "固拉多",
+    "name_en": "Groudon",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 132
+  },
+  "384": {
+    "nat_dex": 384,
+    "name_zh": "烈空坐",
+    "name_en": "Rayquaza",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 133
+  },
+  "385": {
+    "nat_dex": 385,
+    "name_zh": "基拉祈",
+    "name_en": "Jirachi",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 134
+  },
+  "386": {
+    "nat_dex": 386,
+    "name_zh": "代欧奇希斯",
+    "name_en": "Deoxys",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 135
+  },
+  "387": {
+    "nat_dex": 387,
+    "name_zh": "草苗龟",
+    "name_en": "Turtwig",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 1
+  },
+  "388": {
+    "nat_dex": 388,
+    "name_zh": "树林龟",
+    "name_en": "Grotle",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 2
+  },
+  "389": {
+    "nat_dex": 389,
+    "name_zh": "土台龟",
+    "name_en": "Torterra",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 3
+  },
+  "390": {
+    "nat_dex": 390,
+    "name_zh": "小火焰猴",
+    "name_en": "Chimchar",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 4
+  },
+  "391": {
+    "nat_dex": 391,
+    "name_zh": "猛火猴",
+    "name_en": "Monferno",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 5
+  },
+  "392": {
+    "nat_dex": 392,
+    "name_zh": "烈焰猴",
+    "name_en": "Infernape",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 6
+  },
+  "393": {
+    "nat_dex": 393,
+    "name_zh": "波加曼",
+    "name_en": "Piplup",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 7
+  },
+  "394": {
+    "nat_dex": 394,
+    "name_zh": "波皇子",
+    "name_en": "Prinplup",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 8
+  },
+  "395": {
+    "nat_dex": 395,
+    "name_zh": "帝王拿波",
+    "name_en": "Empoleon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 9
+  },
+  "396": {
+    "nat_dex": 396,
+    "name_zh": "姆克儿",
+    "name_en": "Starly",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 10
+  },
+  "397": {
+    "nat_dex": 397,
+    "name_zh": "姆克鸟",
+    "name_en": "Staravia",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 11
+  },
+  "398": {
+    "nat_dex": 398,
+    "name_zh": "姆克鹰",
+    "name_en": "Staraptor",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 12
+  },
+  "399": {
+    "nat_dex": 399,
+    "name_zh": "大牙狸",
+    "name_en": "Bidoof",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 13
+  },
+  "400": {
+    "nat_dex": 400,
+    "name_zh": "大尾狸",
+    "name_en": "Bibarel",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 14
+  },
+  "401": {
+    "nat_dex": 401,
+    "name_zh": "圆法师",
+    "name_en": "Kricketot",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 15
+  },
+  "402": {
+    "nat_dex": 402,
+    "name_zh": "音箱蟀",
+    "name_en": "Kricketune",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 16
+  },
+  "403": {
+    "nat_dex": 403,
+    "name_zh": "小猫怪",
+    "name_en": "Shinx",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 17
+  },
+  "404": {
+    "nat_dex": 404,
+    "name_zh": "勒克猫",
+    "name_en": "Luxio",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 18
+  },
+  "405": {
+    "nat_dex": 405,
+    "name_zh": "伦琴猫",
+    "name_en": "Luxray",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 19
+  },
+  "406": {
+    "nat_dex": 406,
+    "name_zh": "含羞苞",
+    "name_en": "Budew",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 20
+  },
+  "407": {
+    "nat_dex": 407,
+    "name_zh": "罗丝雷朵",
+    "name_en": "Roserade",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 21
+  },
+  "408": {
+    "nat_dex": 408,
+    "name_zh": "头盖龙",
+    "name_en": "Cranidos",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 22
+  },
+  "409": {
+    "nat_dex": 409,
+    "name_zh": "战槌龙",
+    "name_en": "Rampardos",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 23
+  },
+  "410": {
+    "nat_dex": 410,
+    "name_zh": "盾甲龙",
+    "name_en": "Shieldon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 24
+  },
+  "411": {
+    "nat_dex": 411,
+    "name_zh": "护城龙",
+    "name_en": "Bastiodon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 25
+  },
+  "412": {
+    "nat_dex": 412,
+    "name_zh": "结草儿",
+    "name_en": "Burmy",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 26
+  },
+  "413": {
+    "nat_dex": 413,
+    "name_zh": "结草贵妇",
+    "name_en": "Wormadam",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 27
+  },
+  "414": {
+    "nat_dex": 414,
+    "name_zh": "绅士蛾",
+    "name_en": "Mothim",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 28
+  },
+  "415": {
+    "nat_dex": 415,
+    "name_zh": "三蜜蜂",
+    "name_en": "Combee",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 29
+  },
+  "416": {
+    "nat_dex": 416,
+    "name_zh": "蜂女王",
+    "name_en": "Vespiquen",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 30
+  },
+  "417": {
+    "nat_dex": 417,
+    "name_zh": "帕奇利兹",
+    "name_en": "Pachirisu",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 31
+  },
+  "418": {
+    "nat_dex": 418,
+    "name_zh": "泳圈鼬",
+    "name_en": "Buizel",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 32
+  },
+  "419": {
+    "nat_dex": 419,
+    "name_zh": "浮潜鼬",
+    "name_en": "Floatzel",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 33
+  },
+  "420": {
+    "nat_dex": 420,
+    "name_zh": "樱花宝",
+    "name_en": "Cherubi",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 34
+  },
+  "421": {
+    "nat_dex": 421,
+    "name_zh": "樱花儿",
+    "name_en": "Cherrim",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 35
+  },
+  "422": {
+    "nat_dex": 422,
+    "name_zh": "无壳海兔",
+    "name_en": "Shellos",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 36
+  },
+  "423": {
+    "nat_dex": 423,
+    "name_zh": "海兔兽",
+    "name_en": "Gastrodon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 37
+  },
+  "424": {
+    "nat_dex": 424,
+    "name_zh": "双尾怪手",
+    "name_en": "Ambipom",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 38
+  },
+  "425": {
+    "nat_dex": 425,
+    "name_zh": "飘飘球",
+    "name_en": "Drifloon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 39
+  },
+  "426": {
+    "nat_dex": 426,
+    "name_zh": "随风球",
+    "name_en": "Drifblim",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 40
+  },
+  "427": {
+    "nat_dex": 427,
+    "name_zh": "卷卷耳",
+    "name_en": "Buneary",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 41
+  },
+  "428": {
+    "nat_dex": 428,
+    "name_zh": "长耳兔",
+    "name_en": "Lopunny",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 42
+  },
+  "429": {
+    "nat_dex": 429,
+    "name_zh": "梦妖魔",
+    "name_en": "Mismagius",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 43
+  },
+  "430": {
+    "nat_dex": 430,
+    "name_zh": "乌鸦头头",
+    "name_en": "Honchkrow",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 44
+  },
+  "431": {
+    "nat_dex": 431,
+    "name_zh": "魅力喵",
+    "name_en": "Glameow",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 45
+  },
+  "432": {
+    "nat_dex": 432,
+    "name_zh": "东施喵",
+    "name_en": "Purugly",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 46
+  },
+  "433": {
+    "nat_dex": 433,
+    "name_zh": "铃铛响",
+    "name_en": "Chingling",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 47
+  },
+  "434": {
+    "nat_dex": 434,
+    "name_zh": "臭鼬噗",
+    "name_en": "Stunky",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 48
+  },
+  "435": {
+    "nat_dex": 435,
+    "name_zh": "坦克臭鼬",
+    "name_en": "Skuntank",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 49
+  },
+  "436": {
+    "nat_dex": 436,
+    "name_zh": "铜镜怪",
+    "name_en": "Bronzor",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 50
+  },
+  "437": {
+    "nat_dex": 437,
+    "name_zh": "青铜钟",
+    "name_en": "Bronzong",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 51
+  },
+  "438": {
+    "nat_dex": 438,
+    "name_zh": "盆才怪",
+    "name_en": "Bonsly",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 52
+  },
+  "439": {
+    "nat_dex": 439,
+    "name_zh": "魔尼尼",
+    "name_en": "Mime Jr.",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 53
+  },
+  "440": {
+    "nat_dex": 440,
+    "name_zh": "小福蛋",
+    "name_en": "Happiny",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 54
+  },
+  "441": {
+    "nat_dex": 441,
+    "name_zh": "聒噪鸟",
+    "name_en": "Chatot",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 55
+  },
+  "442": {
+    "nat_dex": 442,
+    "name_zh": "花岩怪",
+    "name_en": "Spiritomb",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 56
+  },
+  "443": {
+    "nat_dex": 443,
+    "name_zh": "圆陆鲨",
+    "name_en": "Gible",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 57
+  },
+  "444": {
+    "nat_dex": 444,
+    "name_zh": "尖牙陆鲨",
+    "name_en": "Gabite",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 58
+  },
+  "445": {
+    "nat_dex": 445,
+    "name_zh": "烈咬陆鲨",
+    "name_en": "Garchomp",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 59
+  },
+  "446": {
+    "nat_dex": 446,
+    "name_zh": "小卡比兽",
+    "name_en": "Munchlax",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 60
+  },
+  "447": {
+    "nat_dex": 447,
+    "name_zh": "利欧路",
+    "name_en": "Riolu",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 61
+  },
+  "448": {
+    "nat_dex": 448,
+    "name_zh": "路卡利欧",
+    "name_en": "Lucario",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 62
+  },
+  "449": {
+    "nat_dex": 449,
+    "name_zh": "沙河马",
+    "name_en": "Hippopotas",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 63
+  },
+  "450": {
+    "nat_dex": 450,
+    "name_zh": "河马兽",
+    "name_en": "Hippowdon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 64
+  },
+  "451": {
+    "nat_dex": 451,
+    "name_zh": "钳尾蝎",
+    "name_en": "Skorupi",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 65
+  },
+  "452": {
+    "nat_dex": 452,
+    "name_zh": "龙王蝎",
+    "name_en": "Drapion",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 66
+  },
+  "453": {
+    "nat_dex": 453,
+    "name_zh": "不良蛙",
+    "name_en": "Croagunk",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 67
+  },
+  "454": {
+    "nat_dex": 454,
+    "name_zh": "毒骷蛙",
+    "name_en": "Toxicroak",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 68
+  },
+  "455": {
+    "nat_dex": 455,
+    "name_zh": "尖牙笼",
+    "name_en": "Carnivine",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 69
+  },
+  "456": {
+    "nat_dex": 456,
+    "name_zh": "荧光鱼",
+    "name_en": "Finneon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 70
+  },
+  "457": {
+    "nat_dex": 457,
+    "name_zh": "霓虹鱼",
+    "name_en": "Lumineon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 71
+  },
+  "458": {
+    "nat_dex": 458,
+    "name_zh": "小球飞鱼",
+    "name_en": "Mantyke",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 72
+  },
+  "459": {
+    "nat_dex": 459,
+    "name_zh": "雪笠怪",
+    "name_en": "Snover",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 73
+  },
+  "460": {
+    "nat_dex": 460,
+    "name_zh": "暴雪王",
+    "name_en": "Abomasnow",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 74
+  },
+  "461": {
+    "nat_dex": 461,
+    "name_zh": "玛狃拉",
+    "name_en": "Weavile",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 75
+  },
+  "462": {
+    "nat_dex": 462,
+    "name_zh": "自爆磁怪",
+    "name_en": "Magnezone",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 76
+  },
+  "463": {
+    "nat_dex": 463,
+    "name_zh": "大舌舔",
+    "name_en": "Lickilicky",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 77
+  },
+  "464": {
+    "nat_dex": 464,
+    "name_zh": "超甲狂犀",
+    "name_en": "Rhyperior",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 78
+  },
+  "465": {
+    "nat_dex": 465,
+    "name_zh": "巨蔓藤",
+    "name_en": "Tangrowth",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 79
+  },
+  "466": {
+    "nat_dex": 466,
+    "name_zh": "电击魔兽",
+    "name_en": "Electivire",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 80
+  },
+  "467": {
+    "nat_dex": 467,
+    "name_zh": "鸭嘴炎兽",
+    "name_en": "Magmortar",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 81
+  },
+  "468": {
+    "nat_dex": 468,
+    "name_zh": "波克基斯",
+    "name_en": "Togekiss",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 82
+  },
+  "469": {
+    "nat_dex": 469,
+    "name_zh": "远古巨蜓",
+    "name_en": "Yanmega",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 83
+  },
+  "470": {
+    "nat_dex": 470,
+    "name_zh": "叶伊布",
+    "name_en": "Leafeon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 84
+  },
+  "471": {
+    "nat_dex": 471,
+    "name_zh": "冰伊布",
+    "name_en": "Glaceon",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 85
+  },
+  "472": {
+    "nat_dex": 472,
+    "name_zh": "天蝎王",
+    "name_en": "Gliscor",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 86
+  },
+  "473": {
+    "nat_dex": 473,
+    "name_zh": "象牙猪",
+    "name_en": "Mamoswine",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 87
+  },
+  "474": {
+    "nat_dex": 474,
+    "name_zh": "多边兽乙型",
+    "name_en": "Porygon-Z",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 88
+  },
+  "475": {
+    "nat_dex": 475,
+    "name_zh": "艾路雷朵",
+    "name_en": "Gallade",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 89
+  },
+  "476": {
+    "nat_dex": 476,
+    "name_zh": "大朝北鼻",
+    "name_en": "Probopass",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 90
+  },
+  "477": {
+    "nat_dex": 477,
+    "name_zh": "黑夜魔灵",
+    "name_en": "Dusknoir",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 91
+  },
+  "478": {
+    "nat_dex": 478,
+    "name_zh": "雪妖女",
+    "name_en": "Froslass",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 92
+  },
+  "479": {
+    "nat_dex": 479,
+    "name_zh": "洛托姆",
+    "name_en": "Rotom",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 93
+  },
+  "480": {
+    "nat_dex": 480,
+    "name_zh": "由克希",
+    "name_en": "Uxie",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 94
+  },
+  "481": {
+    "nat_dex": 481,
+    "name_zh": "艾姆利多",
+    "name_en": "Mesprit",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 95
+  },
+  "482": {
+    "nat_dex": 482,
+    "name_zh": "亚克诺姆",
+    "name_en": "Azelf",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 96
+  },
+  "483": {
+    "nat_dex": 483,
+    "name_zh": "帝牙卢卡",
+    "name_en": "Dialga",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 97
+  },
+  "484": {
+    "nat_dex": 484,
+    "name_zh": "帕路奇亚",
+    "name_en": "Palkia",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 98
+  },
+  "485": {
+    "nat_dex": 485,
+    "name_zh": "席多蓝恩",
+    "name_en": "Heatran",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 99
+  },
+  "486": {
+    "nat_dex": 486,
+    "name_zh": "雷吉奇卡斯",
+    "name_en": "Regigigas",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 100
+  },
+  "487": {
+    "nat_dex": 487,
+    "name_zh": "骑拉帝纳",
+    "name_en": "Giratina",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 101
+  },
+  "488": {
+    "nat_dex": 488,
+    "name_zh": "克雷色利亚",
+    "name_en": "Cresselia",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 102
+  },
+  "489": {
+    "nat_dex": 489,
+    "name_zh": "霏欧纳",
+    "name_en": "Phione",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 103
+  },
+  "490": {
+    "nat_dex": 490,
+    "name_zh": "玛纳霏",
+    "name_en": "Manaphy",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 104
+  },
+  "491": {
+    "nat_dex": 491,
+    "name_zh": "达克莱伊",
+    "name_en": "Darkrai",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 105
+  },
+  "492": {
+    "nat_dex": 492,
+    "name_zh": "谢米",
+    "name_en": "Shaymin",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 106
+  },
+  "493": {
+    "nat_dex": 493,
+    "name_zh": "阿尔宙斯",
+    "name_en": "Arceus",
+    "generation": "Gen 4",
+    "region": "Sinnoh",
+    "gen_number": 107
+  },
+  "494": {
+    "nat_dex": 494,
+    "name_zh": "比克提尼",
+    "name_en": "Victini",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 1
+  },
+  "495": {
+    "nat_dex": 495,
+    "name_zh": "藤藤蛇",
+    "name_en": "Snivy",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 2
+  },
+  "496": {
+    "nat_dex": 496,
+    "name_zh": "青藤蛇",
+    "name_en": "Servine",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 3
+  },
+  "497": {
+    "nat_dex": 497,
+    "name_zh": "君主蛇",
+    "name_en": "Serperior",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 4
+  },
+  "498": {
+    "nat_dex": 498,
+    "name_zh": "暖暖猪",
+    "name_en": "Tepig",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 5
+  },
+  "499": {
+    "nat_dex": 499,
+    "name_zh": "炒炒猪",
+    "name_en": "Pignite",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 6
+  },
+  "500": {
+    "nat_dex": 500,
+    "name_zh": "炎武王",
+    "name_en": "Emboar",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 7
+  },
+  "501": {
+    "nat_dex": 501,
+    "name_zh": "水水獭",
+    "name_en": "Oshawott",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 8
+  },
+  "502": {
+    "nat_dex": 502,
+    "name_zh": "双刃丸",
+    "name_en": "Dewott",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 9
+  },
+  "503": {
+    "nat_dex": 503,
+    "name_zh": "大剑鬼",
+    "name_en": "Samurott",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 10
+  },
+  "504": {
+    "nat_dex": 504,
+    "name_zh": "探探鼠",
+    "name_en": "Patrat",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 11
+  },
+  "505": {
+    "nat_dex": 505,
+    "name_zh": "步哨鼠",
+    "name_en": "Watchog",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 12
+  },
+  "506": {
+    "nat_dex": 506,
+    "name_zh": "小约克",
+    "name_en": "Lillipup",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 13
+  },
+  "507": {
+    "nat_dex": 507,
+    "name_zh": "哈约克",
+    "name_en": "Herdier",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 14
+  },
+  "508": {
+    "nat_dex": 508,
+    "name_zh": "长毛狗",
+    "name_en": "Stoutland",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 15
+  },
+  "509": {
+    "nat_dex": 509,
+    "name_zh": "扒手猫",
+    "name_en": "Purrloin",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 16
+  },
+  "510": {
+    "nat_dex": 510,
+    "name_zh": "酷豹",
+    "name_en": "Liepard",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 17
+  },
+  "511": {
+    "nat_dex": 511,
+    "name_zh": "花椰猴",
+    "name_en": "Pansage",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 18
+  },
+  "512": {
+    "nat_dex": 512,
+    "name_zh": "花椰猿",
+    "name_en": "Simisage",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 19
+  },
+  "513": {
+    "nat_dex": 513,
+    "name_zh": "爆香猴",
+    "name_en": "Pansear",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 20
+  },
+  "514": {
+    "nat_dex": 514,
+    "name_zh": "爆香猿",
+    "name_en": "Simisear",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 21
+  },
+  "515": {
+    "nat_dex": 515,
+    "name_zh": "冷水猴",
+    "name_en": "Panpour",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 22
+  },
+  "516": {
+    "nat_dex": 516,
+    "name_zh": "冷水猿",
+    "name_en": "Simipour",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 23
+  },
+  "517": {
+    "nat_dex": 517,
+    "name_zh": "食梦梦",
+    "name_en": "Munna",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 24
+  },
+  "518": {
+    "nat_dex": 518,
+    "name_zh": "梦梦蚀",
+    "name_en": "Musharna",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 25
+  },
+  "519": {
+    "nat_dex": 519,
+    "name_zh": "豆豆鸽",
+    "name_en": "Pidove",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 26
+  },
+  "520": {
+    "nat_dex": 520,
+    "name_zh": "咕咕鸽",
+    "name_en": "Tranquill",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 27
+  },
+  "521": {
+    "nat_dex": 521,
+    "name_zh": "高傲雉鸡",
+    "name_en": "Unfezant",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 28
+  },
+  "522": {
+    "nat_dex": 522,
+    "name_zh": "斑斑马",
+    "name_en": "Blitzle",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 29
+  },
+  "523": {
+    "nat_dex": 523,
+    "name_zh": "雷电斑马",
+    "name_en": "Zebstrika",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 30
+  },
+  "524": {
+    "nat_dex": 524,
+    "name_zh": "石丸子",
+    "name_en": "Roggenrola",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 31
+  },
+  "525": {
+    "nat_dex": 525,
+    "name_zh": "地幔岩",
+    "name_en": "Boldore",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 32
+  },
+  "526": {
+    "nat_dex": 526,
+    "name_zh": "庞岩怪",
+    "name_en": "Gigalith",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 33
+  },
+  "527": {
+    "nat_dex": 527,
+    "name_zh": "滚滚蝙蝠",
+    "name_en": "Woobat",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 34
+  },
+  "528": {
+    "nat_dex": 528,
+    "name_zh": "心蝙蝠",
+    "name_en": "Swoobat",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 35
+  },
+  "529": {
+    "nat_dex": 529,
+    "name_zh": "螺钉地鼠",
+    "name_en": "Drilbur",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 36
+  },
+  "530": {
+    "nat_dex": 530,
+    "name_zh": "龙头地鼠",
+    "name_en": "Excadrill",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 37
+  },
+  "531": {
+    "nat_dex": 531,
+    "name_zh": "差不多娃娃",
+    "name_en": "Audino",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 38
+  },
+  "532": {
+    "nat_dex": 532,
+    "name_zh": "搬运小匠",
+    "name_en": "Timburr",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 39
+  },
+  "533": {
+    "nat_dex": 533,
+    "name_zh": "铁骨土人",
+    "name_en": "Gurdurr",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 40
+  },
+  "534": {
+    "nat_dex": 534,
+    "name_zh": "修建老匠",
+    "name_en": "Conkeldurr",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 41
+  },
+  "535": {
+    "nat_dex": 535,
+    "name_zh": "圆蝌蚪",
+    "name_en": "Tympole",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 42
+  },
+  "536": {
+    "nat_dex": 536,
+    "name_zh": "蓝蟾蜍",
+    "name_en": "Palpitoad",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 43
+  },
+  "537": {
+    "nat_dex": 537,
+    "name_zh": "蟾蜍王",
+    "name_en": "Seismitoad",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 44
+  },
+  "538": {
+    "nat_dex": 538,
+    "name_zh": "投摔鬼",
+    "name_en": "Throh",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 45
+  },
+  "539": {
+    "nat_dex": 539,
+    "name_zh": "打击鬼",
+    "name_en": "Sawk",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 46
+  },
+  "540": {
+    "nat_dex": 540,
+    "name_zh": "虫宝包",
+    "name_en": "Sewaddle",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 47
+  },
+  "541": {
+    "nat_dex": 541,
+    "name_zh": "宝包茧",
+    "name_en": "Swadloon",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 48
+  },
+  "542": {
+    "nat_dex": 542,
+    "name_zh": "保姆虫",
+    "name_en": "Leavanny",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 49
+  },
+  "543": {
+    "nat_dex": 543,
+    "name_zh": "百足蜈蚣",
+    "name_en": "Venipede",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 50
+  },
+  "544": {
+    "nat_dex": 544,
+    "name_zh": "车轮球",
+    "name_en": "Whirlipede",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 51
+  },
+  "545": {
+    "nat_dex": 545,
+    "name_zh": "蜈蚣王",
+    "name_en": "Scolipede",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 52
+  },
+  "546": {
+    "nat_dex": 546,
+    "name_zh": "木棉球",
+    "name_en": "Cottonee",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 53
+  },
+  "547": {
+    "nat_dex": 547,
+    "name_zh": "风妖精",
+    "name_en": "Whimsicott",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 54
+  },
+  "548": {
+    "nat_dex": 548,
+    "name_zh": "百合根娃娃",
+    "name_en": "Petilil",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 55
+  },
+  "549": {
+    "nat_dex": 549,
+    "name_zh": "裙儿小姐",
+    "name_en": "Lilligant",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 56
+  },
+  "550": {
+    "nat_dex": 550,
+    "name_zh": "野蛮鲈鱼",
+    "name_en": "Basculin",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 57
+  },
+  "551": {
+    "nat_dex": 551,
+    "name_zh": "黑眼鳄",
+    "name_en": "Sandile",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 58
+  },
+  "552": {
+    "nat_dex": 552,
+    "name_zh": "混混鳄",
+    "name_en": "Krokorok",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 59
+  },
+  "553": {
+    "nat_dex": 553,
+    "name_zh": "流氓鳄",
+    "name_en": "Krookodile",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 60
+  },
+  "554": {
+    "nat_dex": 554,
+    "name_zh": "火红不倒翁",
+    "name_en": "Darumaka",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 61
+  },
+  "555": {
+    "nat_dex": 555,
+    "name_zh": "达摩狒狒",
+    "name_en": "Darmanitan",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 62
+  },
+  "556": {
+    "nat_dex": 556,
+    "name_zh": "沙铃仙人掌",
+    "name_en": "Maractus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 63
+  },
+  "557": {
+    "nat_dex": 557,
+    "name_zh": "石居蟹",
+    "name_en": "Dwebble",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 64
+  },
+  "558": {
+    "nat_dex": 558,
+    "name_zh": "岩殿居蟹",
+    "name_en": "Crustle",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 65
+  },
+  "559": {
+    "nat_dex": 559,
+    "name_zh": "滑滑小子",
+    "name_en": "Scraggy",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 66
+  },
+  "560": {
+    "nat_dex": 560,
+    "name_zh": "头巾混混",
+    "name_en": "Scrafty",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 67
+  },
+  "561": {
+    "nat_dex": 561,
+    "name_zh": "象征鸟",
+    "name_en": "Sigilyph",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 68
+  },
+  "562": {
+    "nat_dex": 562,
+    "name_zh": "哭哭面具",
+    "name_en": "Yamask",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 69
+  },
+  "563": {
+    "nat_dex": 563,
+    "name_zh": "迭失棺",
+    "name_en": "Cofagrigus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 70
+  },
+  "564": {
+    "nat_dex": 564,
+    "name_zh": "原盖海龟",
+    "name_en": "Tirtouga",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 71
+  },
+  "565": {
+    "nat_dex": 565,
+    "name_zh": "肋骨海龟",
+    "name_en": "Carracosta",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 72
+  },
+  "566": {
+    "nat_dex": 566,
+    "name_zh": "始祖小鸟",
+    "name_en": "Archen",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 73
+  },
+  "567": {
+    "nat_dex": 567,
+    "name_zh": "始祖大鸟",
+    "name_en": "Archeops",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 74
+  },
+  "568": {
+    "nat_dex": 568,
+    "name_zh": "破破袋",
+    "name_en": "Trubbish",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 75
+  },
+  "569": {
+    "nat_dex": 569,
+    "name_zh": "灰尘山",
+    "name_en": "Garbodor",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 76
+  },
+  "570": {
+    "nat_dex": 570,
+    "name_zh": "索罗亚",
+    "name_en": "Zorua",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 77
+  },
+  "571": {
+    "nat_dex": 571,
+    "name_zh": "索罗亚克",
+    "name_en": "Zoroark",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 78
+  },
+  "572": {
+    "nat_dex": 572,
+    "name_zh": "泡沫栗鼠",
+    "name_en": "Minccino",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 79
+  },
+  "573": {
+    "nat_dex": 573,
+    "name_zh": "奇诺栗鼠",
+    "name_en": "Cinccino",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 80
+  },
+  "574": {
+    "nat_dex": 574,
+    "name_zh": "哥德宝宝",
+    "name_en": "Gothita",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 81
+  },
+  "575": {
+    "nat_dex": 575,
+    "name_zh": "哥德小童",
+    "name_en": "Gothorita",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 82
+  },
+  "576": {
+    "nat_dex": 576,
+    "name_zh": "哥德小姐",
+    "name_en": "Gothitelle",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 83
+  },
+  "577": {
+    "nat_dex": 577,
+    "name_zh": "单卵细胞球",
+    "name_en": "Solosis",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 84
+  },
+  "578": {
+    "nat_dex": 578,
+    "name_zh": "双卵细胞球",
+    "name_en": "Duosion",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 85
+  },
+  "579": {
+    "nat_dex": 579,
+    "name_zh": "人造细胞卵",
+    "name_en": "Reuniclus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 86
+  },
+  "580": {
+    "nat_dex": 580,
+    "name_zh": "鸭宝宝",
+    "name_en": "Ducklett",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 87
+  },
+  "581": {
+    "nat_dex": 581,
+    "name_zh": "舞天鹅",
+    "name_en": "Swanna",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 88
+  },
+  "582": {
+    "nat_dex": 582,
+    "name_zh": "迷你冰",
+    "name_en": "Vanillite",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 89
+  },
+  "583": {
+    "nat_dex": 583,
+    "name_zh": "多多冰",
+    "name_en": "Vanillish",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 90
+  },
+  "584": {
+    "nat_dex": 584,
+    "name_zh": "双倍多多冰",
+    "name_en": "Vanilluxe",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 91
+  },
+  "585": {
+    "nat_dex": 585,
+    "name_zh": "四季鹿",
+    "name_en": "Deerling",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 92
+  },
+  "586": {
+    "nat_dex": 586,
+    "name_zh": "萌芽鹿",
+    "name_en": "Sawsbuck",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 93
+  },
+  "587": {
+    "nat_dex": 587,
+    "name_zh": "电飞鼠",
+    "name_en": "Emolga",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 94
+  },
+  "588": {
+    "nat_dex": 588,
+    "name_zh": "盖盖虫",
+    "name_en": "Karrablast",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 95
+  },
+  "589": {
+    "nat_dex": 589,
+    "name_zh": "骑士蜗牛",
+    "name_en": "Escavalier",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 96
+  },
+  "590": {
+    "nat_dex": 590,
+    "name_zh": "哎呀球菇",
+    "name_en": "Foongus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 97
+  },
+  "591": {
+    "nat_dex": 591,
+    "name_zh": "败露球菇",
+    "name_en": "Amoonguss",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 98
+  },
+  "592": {
+    "nat_dex": 592,
+    "name_zh": "轻飘飘",
+    "name_en": "Frillish",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 99
+  },
+  "593": {
+    "nat_dex": 593,
+    "name_zh": "胖嘟嘟",
+    "name_en": "Jellicent",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 100
+  },
+  "594": {
+    "nat_dex": 594,
+    "name_zh": "保姆曼波",
+    "name_en": "Alomomola",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 101
+  },
+  "595": {
+    "nat_dex": 595,
+    "name_zh": "电电虫",
+    "name_en": "Joltik",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 102
+  },
+  "596": {
+    "nat_dex": 596,
+    "name_zh": "电蜘蛛",
+    "name_en": "Galvantula",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 103
+  },
+  "597": {
+    "nat_dex": 597,
+    "name_zh": "种子铁球",
+    "name_en": "Ferroseed",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 104
+  },
+  "598": {
+    "nat_dex": 598,
+    "name_zh": "坚果哑铃",
+    "name_en": "Ferrothorn",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 105
+  },
+  "599": {
+    "nat_dex": 599,
+    "name_zh": "齿轮儿",
+    "name_en": "Klink",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 106
+  },
+  "600": {
+    "nat_dex": 600,
+    "name_zh": "齿轮组",
+    "name_en": "Klang",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 107
+  },
+  "601": {
+    "nat_dex": 601,
+    "name_zh": "齿轮怪",
+    "name_en": "Klinklang",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 108
+  },
+  "602": {
+    "nat_dex": 602,
+    "name_zh": "麻麻小鱼",
+    "name_en": "Tynamo",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 109
+  },
+  "603": {
+    "nat_dex": 603,
+    "name_zh": "麻麻鳗",
+    "name_en": "Eelektrik",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 110
+  },
+  "604": {
+    "nat_dex": 604,
+    "name_zh": "麻麻鳗鱼王",
+    "name_en": "Eelektross",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 111
+  },
+  "605": {
+    "nat_dex": 605,
+    "name_zh": "小灰怪",
+    "name_en": "Elgyem",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 112
+  },
+  "606": {
+    "nat_dex": 606,
+    "name_zh": "大宇怪",
+    "name_en": "Beheeyem",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 113
+  },
+  "607": {
+    "nat_dex": 607,
+    "name_zh": "烛光灵",
+    "name_en": "Litwick",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 114
+  },
+  "608": {
+    "nat_dex": 608,
+    "name_zh": "灯火幽灵",
+    "name_en": "Lampent",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 115
+  },
+  "609": {
+    "nat_dex": 609,
+    "name_zh": "水晶灯火灵",
+    "name_en": "Chandelure",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 116
+  },
+  "610": {
+    "nat_dex": 610,
+    "name_zh": "牙牙",
+    "name_en": "Axew",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 117
+  },
+  "611": {
+    "nat_dex": 611,
+    "name_zh": "斧牙龙",
+    "name_en": "Fraxure",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 118
+  },
+  "612": {
+    "nat_dex": 612,
+    "name_zh": "双斧战龙",
+    "name_en": "Haxorus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 119
+  },
+  "613": {
+    "nat_dex": 613,
+    "name_zh": "喷嚏熊",
+    "name_en": "Cubchoo",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 120
+  },
+  "614": {
+    "nat_dex": 614,
+    "name_zh": "冻原熊",
+    "name_en": "Beartic",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 121
+  },
+  "615": {
+    "nat_dex": 615,
+    "name_zh": "几何雪花",
+    "name_en": "Cryogonal",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 122
+  },
+  "616": {
+    "nat_dex": 616,
+    "name_zh": "小嘴蜗",
+    "name_en": "Shelmet",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 123
+  },
+  "617": {
+    "nat_dex": 617,
+    "name_zh": "敏捷虫",
+    "name_en": "Accelgor",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 124
+  },
+  "618": {
+    "nat_dex": 618,
+    "name_zh": "泥巴鱼",
+    "name_en": "Stunfisk",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 125
+  },
+  "619": {
+    "nat_dex": 619,
+    "name_zh": "功夫鼬",
+    "name_en": "Mienfoo",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 126
+  },
+  "620": {
+    "nat_dex": 620,
+    "name_zh": "师父鼬",
+    "name_en": "Mienshao",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 127
+  },
+  "621": {
+    "nat_dex": 621,
+    "name_zh": "赤面龙",
+    "name_en": "Druddigon",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 128
+  },
+  "622": {
+    "nat_dex": 622,
+    "name_zh": "泥偶小人",
+    "name_en": "Golett",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 129
+  },
+  "623": {
+    "nat_dex": 623,
+    "name_zh": "泥偶巨人",
+    "name_en": "Golurk",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 130
+  },
+  "624": {
+    "nat_dex": 624,
+    "name_zh": "驹刀小兵",
+    "name_en": "Pawniard",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 131
+  },
+  "625": {
+    "nat_dex": 625,
+    "name_zh": "劈斩司令",
+    "name_en": "Bisharp",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 132
+  },
+  "626": {
+    "nat_dex": 626,
+    "name_zh": "爆炸头水牛",
+    "name_en": "Bouffalant",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 133
+  },
+  "627": {
+    "nat_dex": 627,
+    "name_zh": "毛头小鹰",
+    "name_en": "Rufflet",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 134
+  },
+  "628": {
+    "nat_dex": 628,
+    "name_zh": "勇士雄鹰",
+    "name_en": "Braviary",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 135
+  },
+  "629": {
+    "nat_dex": 629,
+    "name_zh": "秃鹰丫头",
+    "name_en": "Vullaby",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 136
+  },
+  "630": {
+    "nat_dex": 630,
+    "name_zh": "秃鹰娜",
+    "name_en": "Mandibuzz",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 137
+  },
+  "631": {
+    "nat_dex": 631,
+    "name_zh": "熔蚁兽",
+    "name_en": "Heatmor",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 138
+  },
+  "632": {
+    "nat_dex": 632,
+    "name_zh": "铁蚁",
+    "name_en": "Durant",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 139
+  },
+  "633": {
+    "nat_dex": 633,
+    "name_zh": "单首龙",
+    "name_en": "Deino",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 140
+  },
+  "634": {
+    "nat_dex": 634,
+    "name_zh": "双首暴龙",
+    "name_en": "Zweilous",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 141
+  },
+  "635": {
+    "nat_dex": 635,
+    "name_zh": "三首恶龙",
+    "name_en": "Hydreigon",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 142
+  },
+  "636": {
+    "nat_dex": 636,
+    "name_zh": "燃烧虫",
+    "name_en": "Larvesta",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 143
+  },
+  "637": {
+    "nat_dex": 637,
+    "name_zh": "火神蛾",
+    "name_en": "Volcarona",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 144
+  },
+  "638": {
+    "nat_dex": 638,
+    "name_zh": "勾帕路翁",
+    "name_en": "Cobalion",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 145
+  },
+  "639": {
+    "nat_dex": 639,
+    "name_zh": "代拉基翁",
+    "name_en": "Terrakion",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 146
+  },
+  "640": {
+    "nat_dex": 640,
+    "name_zh": "毕力吉翁",
+    "name_en": "Virizion",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 147
+  },
+  "641": {
+    "nat_dex": 641,
+    "name_zh": "龙卷云",
+    "name_en": "Tornadus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 148
+  },
+  "642": {
+    "nat_dex": 642,
+    "name_zh": "雷电云",
+    "name_en": "Thundurus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 149
+  },
+  "643": {
+    "nat_dex": 643,
+    "name_zh": "莱希拉姆",
+    "name_en": "Reshiram",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 150
+  },
+  "644": {
+    "nat_dex": 644,
+    "name_zh": "捷克罗姆",
+    "name_en": "Zekrom",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 151
+  },
+  "645": {
+    "nat_dex": 645,
+    "name_zh": "土地云",
+    "name_en": "Landorus",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 152
+  },
+  "646": {
+    "nat_dex": 646,
+    "name_zh": "酋雷姆",
+    "name_en": "Kyurem",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 153
+  },
+  "647": {
+    "nat_dex": 647,
+    "name_zh": "凯路迪欧",
+    "name_en": "Keldeo",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 154
+  },
+  "648": {
+    "nat_dex": 648,
+    "name_zh": "美洛耶塔",
+    "name_en": "Meloetta",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 155
+  },
+  "649": {
+    "nat_dex": 649,
+    "name_zh": "盖诺赛克特",
+    "name_en": "Genesect",
+    "generation": "Gen 5",
+    "region": "Unova",
+    "gen_number": 156
+  },
+  "650": {
+    "nat_dex": 650,
+    "name_zh": "哈力栗",
+    "name_en": "Chespin",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 1
+  },
+  "651": {
+    "nat_dex": 651,
+    "name_zh": "胖胖哈力",
+    "name_en": "Quilladin",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 2
+  },
+  "652": {
+    "nat_dex": 652,
+    "name_zh": "布里卡隆",
+    "name_en": "Chesnaught",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 3
+  },
+  "653": {
+    "nat_dex": 653,
+    "name_zh": "火狐狸",
+    "name_en": "Fennekin",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 4
+  },
+  "654": {
+    "nat_dex": 654,
+    "name_zh": "长尾火狐",
+    "name_en": "Braixen",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 5
+  },
+  "655": {
+    "nat_dex": 655,
+    "name_zh": "妖火红狐",
+    "name_en": "Delphox",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 6
+  },
+  "656": {
+    "nat_dex": 656,
+    "name_zh": "呱呱泡蛙",
+    "name_en": "Froakie",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 7
+  },
+  "657": {
+    "nat_dex": 657,
+    "name_zh": "呱头蛙",
+    "name_en": "Frogadier",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 8
+  },
+  "658": {
+    "nat_dex": 658,
+    "name_zh": "甲贺忍蛙",
+    "name_en": "Greninja",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 9
+  },
+  "659": {
+    "nat_dex": 659,
+    "name_zh": "掘掘兔",
+    "name_en": "Bunnelby",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 10
+  },
+  "660": {
+    "nat_dex": 660,
+    "name_zh": "掘地兔",
+    "name_en": "Diggersby",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 11
+  },
+  "661": {
+    "nat_dex": 661,
+    "name_zh": "小箭雀",
+    "name_en": "Fletchling",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 12
+  },
+  "662": {
+    "nat_dex": 662,
+    "name_zh": "火箭雀",
+    "name_en": "Fletchinder",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 13
+  },
+  "663": {
+    "nat_dex": 663,
+    "name_zh": "烈箭鹰",
+    "name_en": "Talonflame",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 14
+  },
+  "664": {
+    "nat_dex": 664,
+    "name_zh": "粉蝶虫",
+    "name_en": "Scatterbug",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 15
+  },
+  "665": {
+    "nat_dex": 665,
+    "name_zh": "粉蝶蛹",
+    "name_en": "Spewpa",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 16
+  },
+  "666": {
+    "nat_dex": 666,
+    "name_zh": "彩粉蝶",
+    "name_en": "Vivillon",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 17
+  },
+  "667": {
+    "nat_dex": 667,
+    "name_zh": "小狮狮",
+    "name_en": "Litleo",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 18
+  },
+  "668": {
+    "nat_dex": 668,
+    "name_zh": "火炎狮",
+    "name_en": "Pyroar",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 19
+  },
+  "669": {
+    "nat_dex": 669,
+    "name_zh": "花蓓蓓",
+    "name_en": "Flabébé",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 20
+  },
+  "670": {
+    "nat_dex": 670,
+    "name_zh": "花叶蒂",
+    "name_en": "Floette",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 21
+  },
+  "671": {
+    "nat_dex": 671,
+    "name_zh": "花洁夫人",
+    "name_en": "Florges",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 22
+  },
+  "672": {
+    "nat_dex": 672,
+    "name_zh": "坐骑小羊",
+    "name_en": "Skiddo",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 23
+  },
+  "673": {
+    "nat_dex": 673,
+    "name_zh": "坐骑山羊",
+    "name_en": "Gogoat",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 24
+  },
+  "674": {
+    "nat_dex": 674,
+    "name_zh": "顽皮熊猫",
+    "name_en": "Pancham",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 25
+  },
+  "675": {
+    "nat_dex": 675,
+    "name_zh": "霸道熊猫",
+    "name_en": "Pangoro",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 26
+  },
+  "676": {
+    "nat_dex": 676,
+    "name_zh": "多丽米亚",
+    "name_en": "Furfrou",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 27
+  },
+  "677": {
+    "nat_dex": 677,
+    "name_zh": "妙喵",
+    "name_en": "Espurr",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 28
+  },
+  "678": {
+    "nat_dex": 678,
+    "name_zh": "超能妙喵",
+    "name_en": "Meowstic",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 29
+  },
+  "679": {
+    "nat_dex": 679,
+    "name_zh": "独剑鞘",
+    "name_en": "Honedge",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 30
+  },
+  "680": {
+    "nat_dex": 680,
+    "name_zh": "双剑鞘",
+    "name_en": "Doublade",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 31
+  },
+  "681": {
+    "nat_dex": 681,
+    "name_zh": "坚盾剑怪",
+    "name_en": "Aegislash",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 32
+  },
+  "682": {
+    "nat_dex": 682,
+    "name_zh": "粉香香",
+    "name_en": "Spritzee",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 33
+  },
+  "683": {
+    "nat_dex": 683,
+    "name_zh": "芳香精",
+    "name_en": "Aromatisse",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 34
+  },
+  "684": {
+    "nat_dex": 684,
+    "name_zh": "绵绵泡芙",
+    "name_en": "Swirlix",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 35
+  },
+  "685": {
+    "nat_dex": 685,
+    "name_zh": "胖甜妮",
+    "name_en": "Slurpuff",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 36
+  },
+  "686": {
+    "nat_dex": 686,
+    "name_zh": "好啦鱿",
+    "name_en": "Inkay",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 37
+  },
+  "687": {
+    "nat_dex": 687,
+    "name_zh": "乌贼王",
+    "name_en": "Malamar",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 38
+  },
+  "688": {
+    "nat_dex": 688,
+    "name_zh": "龟脚脚",
+    "name_en": "Binacle",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 39
+  },
+  "689": {
+    "nat_dex": 689,
+    "name_zh": "龟足巨铠",
+    "name_en": "Barbaracle",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 40
+  },
+  "690": {
+    "nat_dex": 690,
+    "name_zh": "垃垃藻",
+    "name_en": "Skrelp",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 41
+  },
+  "691": {
+    "nat_dex": 691,
+    "name_zh": "毒藻龙",
+    "name_en": "Dragalge",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 42
+  },
+  "692": {
+    "nat_dex": 692,
+    "name_zh": "铁臂枪虾",
+    "name_en": "Clauncher",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 43
+  },
+  "693": {
+    "nat_dex": 693,
+    "name_zh": "钢炮臂虾",
+    "name_en": "Clawitzer",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 44
+  },
+  "694": {
+    "nat_dex": 694,
+    "name_zh": "伞电蜥",
+    "name_en": "Helioptile",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 45
+  },
+  "695": {
+    "nat_dex": 695,
+    "name_zh": "光电伞蜥",
+    "name_en": "Heliolisk",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 46
+  },
+  "696": {
+    "nat_dex": 696,
+    "name_zh": "宝宝暴龙",
+    "name_en": "Tyrunt",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 47
+  },
+  "697": {
+    "nat_dex": 697,
+    "name_zh": "怪颚龙",
+    "name_en": "Tyrantrum",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 48
+  },
+  "698": {
+    "nat_dex": 698,
+    "name_zh": "冰雪龙",
+    "name_en": "Amaura",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 49
+  },
+  "699": {
+    "nat_dex": 699,
+    "name_zh": "冰雪巨龙",
+    "name_en": "Aurorus",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 50
+  },
+  "700": {
+    "nat_dex": 700,
+    "name_zh": "仙子伊布",
+    "name_en": "Sylveon",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 51
+  },
+  "701": {
+    "nat_dex": 701,
+    "name_zh": "摔角鹰人",
+    "name_en": "Hawlucha",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 52
+  },
+  "702": {
+    "nat_dex": 702,
+    "name_zh": "咚咚鼠",
+    "name_en": "Dedenne",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 53
+  },
+  "703": {
+    "nat_dex": 703,
+    "name_zh": "小碎钻",
+    "name_en": "Carbink",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 54
+  },
+  "704": {
+    "nat_dex": 704,
+    "name_zh": "黏黏宝",
+    "name_en": "Goomy",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 55
+  },
+  "705": {
+    "nat_dex": 705,
+    "name_zh": "黏美儿",
+    "name_en": "Sliggoo",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 56
+  },
+  "706": {
+    "nat_dex": 706,
+    "name_zh": "黏美龙",
+    "name_en": "Goodra",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 57
+  },
+  "707": {
+    "nat_dex": 707,
+    "name_zh": "钥圈儿",
+    "name_en": "Klefki",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 58
+  },
+  "708": {
+    "nat_dex": 708,
+    "name_zh": "小木灵",
+    "name_en": "Phantump",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 59
+  },
+  "709": {
+    "nat_dex": 709,
+    "name_zh": "朽木妖",
+    "name_en": "Trevenant",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 60
+  },
+  "710": {
+    "nat_dex": 710,
+    "name_zh": "南瓜精",
+    "name_en": "Pumpkaboo",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 61
+  },
+  "711": {
+    "nat_dex": 711,
+    "name_zh": "南瓜怪人",
+    "name_en": "Gourgeist",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 62
+  },
+  "712": {
+    "nat_dex": 712,
+    "name_zh": "冰宝",
+    "name_en": "Bergmite",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 63
+  },
+  "713": {
+    "nat_dex": 713,
+    "name_zh": "冰岩怪",
+    "name_en": "Avalugg",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 64
+  },
+  "714": {
+    "nat_dex": 714,
+    "name_zh": "嗡蝠",
+    "name_en": "Noibat",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 65
+  },
+  "715": {
+    "nat_dex": 715,
+    "name_zh": "音波龙",
+    "name_en": "Noivern",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 66
+  },
+  "716": {
+    "nat_dex": 716,
+    "name_zh": "哲尔尼亚斯",
+    "name_en": "Xerneas",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 67
+  },
+  "717": {
+    "nat_dex": 717,
+    "name_zh": "伊裴尔塔尔",
+    "name_en": "Yveltal",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 68
+  },
+  "718": {
+    "nat_dex": 718,
+    "name_zh": "基格尔德",
+    "name_en": "Zygarde",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 69
+  },
+  "719": {
+    "nat_dex": 719,
+    "name_zh": "蒂安希",
+    "name_en": "Diancie",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 70
+  },
+  "720": {
+    "nat_dex": 720,
+    "name_zh": "胡帕",
+    "name_en": "Hoopa",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 71
+  },
+  "721": {
+    "nat_dex": 721,
+    "name_zh": "波尔凯尼恩",
+    "name_en": "Volcanion",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 72
+  },
+  "722": {
+    "nat_dex": 722,
+    "name_zh": "木木枭",
+    "name_en": "Rowlet",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 1
+  },
+  "723": {
+    "nat_dex": 723,
+    "name_zh": "投羽枭",
+    "name_en": "Dartrix",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 2
+  },
+  "724": {
+    "nat_dex": 724,
+    "name_zh": "狙射树枭",
+    "name_en": "Decidueye",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 3
+  },
+  "725": {
+    "nat_dex": 725,
+    "name_zh": "火斑喵",
+    "name_en": "Litten",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 4
+  },
+  "726": {
+    "nat_dex": 726,
+    "name_zh": "炎热喵",
+    "name_en": "Torracat",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 5
+  },
+  "727": {
+    "nat_dex": 727,
+    "name_zh": "炽焰咆哮虎",
+    "name_en": "Incineroar",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 6
+  },
+  "728": {
+    "nat_dex": 728,
+    "name_zh": "球球海狮",
+    "name_en": "Popplio",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 7
+  },
+  "729": {
+    "nat_dex": 729,
+    "name_zh": "花漾海狮",
+    "name_en": "Brionne",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 8
+  },
+  "730": {
+    "nat_dex": 730,
+    "name_zh": "西狮海壬",
+    "name_en": "Primarina",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 9
+  },
+  "731": {
+    "nat_dex": 731,
+    "name_zh": "小笃儿",
+    "name_en": "Pikipek",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 10
+  },
+  "732": {
+    "nat_dex": 732,
+    "name_zh": "喇叭啄鸟",
+    "name_en": "Trumbeak",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 11
+  },
+  "733": {
+    "nat_dex": 733,
+    "name_zh": "铳嘴大鸟",
+    "name_en": "Toucannon",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 12
+  },
+  "734": {
+    "nat_dex": 734,
+    "name_zh": "猫鼬少",
+    "name_en": "Yungoos",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 13
+  },
+  "735": {
+    "nat_dex": 735,
+    "name_zh": "猫鼬探长",
+    "name_en": "Gumshoos",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 14
+  },
+  "736": {
+    "nat_dex": 736,
+    "name_zh": "强颚鸡母虫",
+    "name_en": "Grubbin",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 15
+  },
+  "737": {
+    "nat_dex": 737,
+    "name_zh": "虫电宝",
+    "name_en": "Charjabug",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 16
+  },
+  "738": {
+    "nat_dex": 738,
+    "name_zh": "锹农炮虫",
+    "name_en": "Vikavolt",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 17
+  },
+  "739": {
+    "nat_dex": 739,
+    "name_zh": "好胜蟹",
+    "name_en": "Crabrawler",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 18
+  },
+  "740": {
+    "nat_dex": 740,
+    "name_zh": "好胜毛蟹",
+    "name_en": "Crabominable",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 19
+  },
+  "741": {
+    "nat_dex": 741,
+    "name_zh": "花舞鸟",
+    "name_en": "Oricorio",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 20
+  },
+  "742": {
+    "nat_dex": 742,
+    "name_zh": "萌虻",
+    "name_en": "Cutiefly",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 21
+  },
+  "743": {
+    "nat_dex": 743,
+    "name_zh": "蝶结萌虻",
+    "name_en": "Ribombee",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 22
+  },
+  "744": {
+    "nat_dex": 744,
+    "name_zh": "岩狗狗",
+    "name_en": "Rockruff",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 23
+  },
+  "745": {
+    "nat_dex": 745,
+    "name_zh": "鬃岩狼人",
+    "name_en": "Lycanroc",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 24
+  },
+  "746": {
+    "nat_dex": 746,
+    "name_zh": "弱丁鱼",
+    "name_en": "Wishiwashi",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 25
+  },
+  "747": {
+    "nat_dex": 747,
+    "name_zh": "好坏星",
+    "name_en": "Mareanie",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 26
+  },
+  "748": {
+    "nat_dex": 748,
+    "name_zh": "超坏星",
+    "name_en": "Toxapex",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 27
+  },
+  "749": {
+    "nat_dex": 749,
+    "name_zh": "泥驴仔",
+    "name_en": "Mudbray",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 28
+  },
+  "750": {
+    "nat_dex": 750,
+    "name_zh": "重泥挽马",
+    "name_en": "Mudsdale",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 29
+  },
+  "751": {
+    "nat_dex": 751,
+    "name_zh": "滴蛛",
+    "name_en": "Dewpider",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 30
+  },
+  "752": {
+    "nat_dex": 752,
+    "name_zh": "滴蛛霸",
+    "name_en": "Araquanid",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 31
+  },
+  "753": {
+    "nat_dex": 753,
+    "name_zh": "伪螳草",
+    "name_en": "Fomantis",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 32
+  },
+  "754": {
+    "nat_dex": 754,
+    "name_zh": "兰螳花",
+    "name_en": "Lurantis",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 33
+  },
+  "755": {
+    "nat_dex": 755,
+    "name_zh": "睡睡菇",
+    "name_en": "Morelull",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 34
+  },
+  "756": {
+    "nat_dex": 756,
+    "name_zh": "灯罩夜菇",
+    "name_en": "Shiinotic",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 35
+  },
+  "757": {
+    "nat_dex": 757,
+    "name_zh": "夜盗火蜥",
+    "name_en": "Salandit",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 36
+  },
+  "758": {
+    "nat_dex": 758,
+    "name_zh": "焰后蜥",
+    "name_en": "Salazzle",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 37
+  },
+  "759": {
+    "nat_dex": 759,
+    "name_zh": "童偶熊",
+    "name_en": "Stufful",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 38
+  },
+  "760": {
+    "nat_dex": 760,
+    "name_zh": "穿着熊",
+    "name_en": "Bewear",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 39
+  },
+  "761": {
+    "nat_dex": 761,
+    "name_zh": "甜竹竹",
+    "name_en": "Bounsweet",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 40
+  },
+  "762": {
+    "nat_dex": 762,
+    "name_zh": "甜舞妮",
+    "name_en": "Steenee",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 41
+  },
+  "763": {
+    "nat_dex": 763,
+    "name_zh": "甜冷美后",
+    "name_en": "Tsareena",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 42
+  },
+  "764": {
+    "nat_dex": 764,
+    "name_zh": "花疗环环",
+    "name_en": "Comfey",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 43
+  },
+  "765": {
+    "nat_dex": 765,
+    "name_zh": "智挥猩",
+    "name_en": "Oranguru",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 44
+  },
+  "766": {
+    "nat_dex": 766,
+    "name_zh": "投掷猴",
+    "name_en": "Passimian",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 45
+  },
+  "767": {
+    "nat_dex": 767,
+    "name_zh": "胆小虫",
+    "name_en": "Wimpod",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 46
+  },
+  "768": {
+    "nat_dex": 768,
+    "name_zh": "具甲武者",
+    "name_en": "Golisopod",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 47
+  },
+  "769": {
+    "nat_dex": 769,
+    "name_zh": "沙丘娃",
+    "name_en": "Sandygast",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 48
+  },
+  "770": {
+    "nat_dex": 770,
+    "name_zh": "噬沙堡爷",
+    "name_en": "Palossand",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 49
+  },
+  "771": {
+    "nat_dex": 771,
+    "name_zh": "拳海参",
+    "name_en": "Pyukumuku",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 50
+  },
+  "772": {
+    "nat_dex": 772,
+    "name_zh": "属性：空",
+    "name_en": "Type: Null",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 51
+  },
+  "773": {
+    "nat_dex": 773,
+    "name_zh": "银伴战兽",
+    "name_en": "Silvally",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 52
+  },
+  "774": {
+    "nat_dex": 774,
+    "name_zh": "小陨星",
+    "name_en": "Minior",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 53
+  },
+  "775": {
+    "nat_dex": 775,
+    "name_zh": "树枕尾熊",
+    "name_en": "Komala",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 54
+  },
+  "776": {
+    "nat_dex": 776,
+    "name_zh": "爆焰龟兽",
+    "name_en": "Turtonator",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 55
+  },
+  "777": {
+    "nat_dex": 777,
+    "name_zh": "托戈德玛尔",
+    "name_en": "Togedemaru",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 56
+  },
+  "778": {
+    "nat_dex": 778,
+    "name_zh": "谜拟丘",
+    "name_en": "Mimikyu",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 57
+  },
+  "779": {
+    "nat_dex": 779,
+    "name_zh": "磨牙彩皮鱼",
+    "name_en": "Bruxish",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 58
+  },
+  "780": {
+    "nat_dex": 780,
+    "name_zh": "老翁龙",
+    "name_en": "Drampa",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 59
+  },
+  "781": {
+    "nat_dex": 781,
+    "name_zh": "破破舵轮",
+    "name_en": "Dhelmise",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 60
+  },
+  "782": {
+    "nat_dex": 782,
+    "name_zh": "心鳞宝",
+    "name_en": "Jangmo-o",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 61
+  },
+  "783": {
+    "nat_dex": 783,
+    "name_zh": "鳞甲龙",
+    "name_en": "Hakamo-o",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 62
+  },
+  "784": {
+    "nat_dex": 784,
+    "name_zh": "杖尾鳞甲龙",
+    "name_en": "Kommo-o",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 63
+  },
+  "785": {
+    "nat_dex": 785,
+    "name_zh": "卡璞・鸣鸣",
+    "name_en": "Tapu Koko",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 64
+  },
+  "786": {
+    "nat_dex": 786,
+    "name_zh": "卡璞・蝶蝶",
+    "name_en": "Tapu Lele",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 65
+  },
+  "787": {
+    "nat_dex": 787,
+    "name_zh": "卡璞・哞哞",
+    "name_en": "Tapu Bulu",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 66
+  },
+  "788": {
+    "nat_dex": 788,
+    "name_zh": "卡璞・鳍鳍",
+    "name_en": "Tapu Fini",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 67
+  },
+  "789": {
+    "nat_dex": 789,
+    "name_zh": "科斯莫古",
+    "name_en": "Cosmog",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 68
+  },
+  "790": {
+    "nat_dex": 790,
+    "name_zh": "科斯莫姆",
+    "name_en": "Cosmoem",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 69
+  },
+  "791": {
+    "nat_dex": 791,
+    "name_zh": "索尔迦雷欧",
+    "name_en": "Solgaleo",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 70
+  },
+  "792": {
+    "nat_dex": 792,
+    "name_zh": "露奈雅拉",
+    "name_en": "Lunala",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 71
+  },
+  "793": {
+    "nat_dex": 793,
+    "name_zh": "虚吾伊德",
+    "name_en": "Nihilego",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 72
+  },
+  "794": {
+    "nat_dex": 794,
+    "name_zh": "爆肌蚊",
+    "name_en": "Buzzwole",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 73
+  },
+  "795": {
+    "nat_dex": 795,
+    "name_zh": "费洛美螂",
+    "name_en": "Pheromosa",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 74
+  },
+  "796": {
+    "nat_dex": 796,
+    "name_zh": "电束木",
+    "name_en": "Xurkitree",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 75
+  },
+  "797": {
+    "nat_dex": 797,
+    "name_zh": "铁火辉夜",
+    "name_en": "Celesteela",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 76
+  },
+  "798": {
+    "nat_dex": 798,
+    "name_zh": "纸御剑",
+    "name_en": "Kartana",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 77
+  },
+  "799": {
+    "nat_dex": 799,
+    "name_zh": "恶食大王",
+    "name_en": "Guzzlord",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 78
+  },
+  "800": {
+    "nat_dex": 800,
+    "name_zh": "奈克洛兹玛",
+    "name_en": "Necrozma",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 79
+  },
+  "801": {
+    "nat_dex": 801,
+    "name_zh": "玛机雅娜",
+    "name_en": "Magearna",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 80
+  },
+  "802": {
+    "nat_dex": 802,
+    "name_zh": "玛夏多",
+    "name_en": "Marshadow",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 81
+  },
+  "803": {
+    "nat_dex": 803,
+    "name_zh": "毒贝比",
+    "name_en": "Poipole",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 82
+  },
+  "804": {
+    "nat_dex": 804,
+    "name_zh": "四颚针龙",
+    "name_en": "Naganadel",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 83
+  },
+  "805": {
+    "nat_dex": 805,
+    "name_zh": "垒磊石",
+    "name_en": "Stakataka",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 84
+  },
+  "806": {
+    "nat_dex": 806,
+    "name_zh": "砰头小丑",
+    "name_en": "Blacephalon",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 85
+  },
+  "807": {
+    "nat_dex": 807,
+    "name_zh": "捷拉奥拉",
+    "name_en": "Zeraora",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 86
+  },
+  "808": {
+    "nat_dex": 808,
+    "name_zh": "美录坦",
+    "name_en": "Meltan",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 87
+  },
+  "809": {
+    "nat_dex": 809,
+    "name_zh": "美录梅塔",
+    "name_en": "Melmetal",
+    "generation": "Gen 7",
+    "region": "Alola",
+    "gen_number": 88
+  },
+  "810": {
+    "nat_dex": 810,
+    "name_zh": "敲音猴",
+    "name_en": "Grookey",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 1
+  },
+  "811": {
+    "nat_dex": 811,
+    "name_zh": "啪咚猴",
+    "name_en": "Thwackey",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 2
+  },
+  "812": {
+    "nat_dex": 812,
+    "name_zh": "轰擂金刚猩",
+    "name_en": "Rillaboom",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 3
+  },
+  "813": {
+    "nat_dex": 813,
+    "name_zh": "炎兔儿",
+    "name_en": "Scorbunny",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 4
+  },
+  "814": {
+    "nat_dex": 814,
+    "name_zh": "腾蹴小将",
+    "name_en": "Raboot",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 5
+  },
+  "815": {
+    "nat_dex": 815,
+    "name_zh": "闪焰王牌",
+    "name_en": "Cinderace",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 6
+  },
+  "816": {
+    "nat_dex": 816,
+    "name_zh": "泪眼蜥",
+    "name_en": "Sobble",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 7
+  },
+  "817": {
+    "nat_dex": 817,
+    "name_zh": "变涩蜥",
+    "name_en": "Drizzile",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 8
+  },
+  "818": {
+    "nat_dex": 818,
+    "name_zh": "千面避役",
+    "name_en": "Inteleon",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 9
+  },
+  "819": {
+    "nat_dex": 819,
+    "name_zh": "贪心栗鼠",
+    "name_en": "Skwovet",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 10
+  },
+  "820": {
+    "nat_dex": 820,
+    "name_zh": "藏饱栗鼠",
+    "name_en": "Greedent",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 11
+  },
+  "821": {
+    "nat_dex": 821,
+    "name_zh": "稚山雀",
+    "name_en": "Rookidee",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 12
+  },
+  "822": {
+    "nat_dex": 822,
+    "name_zh": "蓝鸦",
+    "name_en": "Corvisquire",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 13
+  },
+  "823": {
+    "nat_dex": 823,
+    "name_zh": "钢铠鸦",
+    "name_en": "Corviknight",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 14
+  },
+  "824": {
+    "nat_dex": 824,
+    "name_zh": "索侦虫",
+    "name_en": "Blipbug",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 15
+  },
+  "825": {
+    "nat_dex": 825,
+    "name_zh": "天罩虫",
+    "name_en": "Dottler",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 16
+  },
+  "826": {
+    "nat_dex": 826,
+    "name_zh": "以欧路普",
+    "name_en": "Orbeetle",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 17
+  },
+  "827": {
+    "nat_dex": 827,
+    "name_zh": "狡小狐",
+    "name_en": "Nickit",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 18
+  },
+  "828": {
+    "nat_dex": 828,
+    "name_zh": "猾大狐",
+    "name_en": "Thievul",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 19
+  },
+  "829": {
+    "nat_dex": 829,
+    "name_zh": "幼棉棉",
+    "name_en": "Gossifleur",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 20
+  },
+  "830": {
+    "nat_dex": 830,
+    "name_zh": "白蓬蓬",
+    "name_en": "Eldegoss",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 21
+  },
+  "831": {
+    "nat_dex": 831,
+    "name_zh": "毛辫羊",
+    "name_en": "Wooloo",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 22
+  },
+  "832": {
+    "nat_dex": 832,
+    "name_zh": "毛毛角羊",
+    "name_en": "Dubwool",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 23
+  },
+  "833": {
+    "nat_dex": 833,
+    "name_zh": "咬咬龟",
+    "name_en": "Chewtle",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 24
+  },
+  "834": {
+    "nat_dex": 834,
+    "name_zh": "暴噬龟",
+    "name_en": "Drednaw",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 25
+  },
+  "835": {
+    "nat_dex": 835,
+    "name_zh": "来电汪",
+    "name_en": "Yamper",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 26
+  },
+  "836": {
+    "nat_dex": 836,
+    "name_zh": "逐电犬",
+    "name_en": "Boltund",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 27
+  },
+  "837": {
+    "nat_dex": 837,
+    "name_zh": "小炭仔",
+    "name_en": "Rolycoly",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 28
+  },
+  "838": {
+    "nat_dex": 838,
+    "name_zh": "大炭车",
+    "name_en": "Carkol",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 29
+  },
+  "839": {
+    "nat_dex": 839,
+    "name_zh": "巨炭山",
+    "name_en": "Coalossal",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 30
+  },
+  "840": {
+    "nat_dex": 840,
+    "name_zh": "啃果虫",
+    "name_en": "Applin",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 31
+  },
+  "841": {
+    "nat_dex": 841,
+    "name_zh": "苹裹龙",
+    "name_en": "Flapple",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 32
+  },
+  "842": {
+    "nat_dex": 842,
+    "name_zh": "丰蜜龙",
+    "name_en": "Appletun",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 33
+  },
+  "843": {
+    "nat_dex": 843,
+    "name_zh": "沙包蛇",
+    "name_en": "Silicobra",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 34
+  },
+  "844": {
+    "nat_dex": 844,
+    "name_zh": "沙螺蟒",
+    "name_en": "Sandaconda",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 35
+  },
+  "845": {
+    "nat_dex": 845,
+    "name_zh": "古月鸟",
+    "name_en": "Cramorant",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 36
+  },
+  "846": {
+    "nat_dex": 846,
+    "name_zh": "刺梭鱼",
+    "name_en": "Arrokuda",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 37
+  },
+  "847": {
+    "nat_dex": 847,
+    "name_zh": "戽斗尖梭",
+    "name_en": "Barraskewda",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 38
+  },
+  "848": {
+    "nat_dex": 848,
+    "name_zh": "电音婴",
+    "name_en": "Toxel",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 39
+  },
+  "849": {
+    "nat_dex": 849,
+    "name_zh": "颤弦蝾螈",
+    "name_en": "Toxtricity",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 40
+  },
+  "850": {
+    "nat_dex": 850,
+    "name_zh": "烧火蚣",
+    "name_en": "Sizzlipede",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 41
+  },
+  "851": {
+    "nat_dex": 851,
+    "name_zh": "焚焰蚣",
+    "name_en": "Centiskorch",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 42
+  },
+  "852": {
+    "nat_dex": 852,
+    "name_zh": "拳拳蛸",
+    "name_en": "Clobbopus",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 43
+  },
+  "853": {
+    "nat_dex": 853,
+    "name_zh": "八爪武师",
+    "name_en": "Grapploct",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 44
+  },
+  "854": {
+    "nat_dex": 854,
+    "name_zh": "来悲茶",
+    "name_en": "Sinistea",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 45
+  },
+  "855": {
+    "nat_dex": 855,
+    "name_zh": "怖思壶",
+    "name_en": "Polteageist",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 46
+  },
+  "856": {
+    "nat_dex": 856,
+    "name_zh": "迷布莉姆",
+    "name_en": "Hatenna",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 47
+  },
+  "857": {
+    "nat_dex": 857,
+    "name_zh": "提布莉姆",
+    "name_en": "Hattrem",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 48
+  },
+  "858": {
+    "nat_dex": 858,
+    "name_zh": "布莉姆温",
+    "name_en": "Hatterene",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 49
+  },
+  "859": {
+    "nat_dex": 859,
+    "name_zh": "捣蛋小妖",
+    "name_en": "Impidimp",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 50
+  },
+  "860": {
+    "nat_dex": 860,
+    "name_zh": "诈唬魔",
+    "name_en": "Morgrem",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 51
+  },
+  "861": {
+    "nat_dex": 861,
+    "name_zh": "长毛巨魔",
+    "name_en": "Grimmsnarl",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 52
+  },
+  "862": {
+    "nat_dex": 862,
+    "name_zh": "堵拦熊",
+    "name_en": "Obstagoon",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 53
+  },
+  "863": {
+    "nat_dex": 863,
+    "name_zh": "喵头目",
+    "name_en": "Perrserker",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 54
+  },
+  "864": {
+    "nat_dex": 864,
+    "name_zh": "魔灵珊瑚",
+    "name_en": "Cursola",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 55
+  },
+  "865": {
+    "nat_dex": 865,
+    "name_zh": "葱游兵",
+    "name_en": "Sirfetch’d",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 56
+  },
+  "866": {
+    "nat_dex": 866,
+    "name_zh": "踏冰人偶",
+    "name_en": "Mr. Rime",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 57
+  },
+  "867": {
+    "nat_dex": 867,
+    "name_zh": "迭失板",
+    "name_en": "Runerigus",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 58
+  },
+  "868": {
+    "nat_dex": 868,
+    "name_zh": "小仙奶",
+    "name_en": "Milcery",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 59
+  },
+  "869": {
+    "nat_dex": 869,
+    "name_zh": "霜奶仙",
+    "name_en": "Alcremie",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 60
+  },
+  "870": {
+    "nat_dex": 870,
+    "name_zh": "列阵兵",
+    "name_en": "Falinks",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 61
+  },
+  "871": {
+    "nat_dex": 871,
+    "name_zh": "啪嚓海胆",
+    "name_en": "Pincurchin",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 62
+  },
+  "872": {
+    "nat_dex": 872,
+    "name_zh": "雪吞虫",
+    "name_en": "Snom",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 63
+  },
+  "873": {
+    "nat_dex": 873,
+    "name_zh": "雪绒蛾",
+    "name_en": "Frosmoth",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 64
+  },
+  "874": {
+    "nat_dex": 874,
+    "name_zh": "巨石丁",
+    "name_en": "Stonjourner",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 65
+  },
+  "875": {
+    "nat_dex": 875,
+    "name_zh": "冰砌鹅",
+    "name_en": "Eiscue",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 66
+  },
+  "876": {
+    "nat_dex": 876,
+    "name_zh": "爱管侍",
+    "name_en": "Indeedee",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 67
+  },
+  "877": {
+    "nat_dex": 877,
+    "name_zh": "莫鲁贝可",
+    "name_en": "Morpeko",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 68
+  },
+  "878": {
+    "nat_dex": 878,
+    "name_zh": "铜象",
+    "name_en": "Cufant",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 69
+  },
+  "879": {
+    "nat_dex": 879,
+    "name_zh": "大王铜象",
+    "name_en": "Copperajah",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 70
+  },
+  "880": {
+    "nat_dex": 880,
+    "name_zh": "雷鸟龙",
+    "name_en": "Dracozolt",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 71
+  },
+  "881": {
+    "nat_dex": 881,
+    "name_zh": "雷鸟海兽",
+    "name_en": "Arctozolt",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 72
+  },
+  "882": {
+    "nat_dex": 882,
+    "name_zh": "鳃鱼龙",
+    "name_en": "Dracovish",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 73
+  },
+  "883": {
+    "nat_dex": 883,
+    "name_zh": "鳃鱼海兽",
+    "name_en": "Arctovish",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 74
+  },
+  "884": {
+    "nat_dex": 884,
+    "name_zh": "铝钢龙",
+    "name_en": "Duraludon",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 75
+  },
+  "885": {
+    "nat_dex": 885,
+    "name_zh": "多龙梅西亚",
+    "name_en": "Dreepy",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 76
+  },
+  "886": {
+    "nat_dex": 886,
+    "name_zh": "多龙奇",
+    "name_en": "Drakloak",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 77
+  },
+  "887": {
+    "nat_dex": 887,
+    "name_zh": "多龙巴鲁托",
+    "name_en": "Dragapult",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 78
+  },
+  "888": {
+    "nat_dex": 888,
+    "name_zh": "苍响",
+    "name_en": "Zacian",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 79
+  },
+  "889": {
+    "nat_dex": 889,
+    "name_zh": "藏玛然特",
+    "name_en": "Zamazenta",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 80
+  },
+  "890": {
+    "nat_dex": 890,
+    "name_zh": "无极汰那",
+    "name_en": "Eternatus",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 81
+  },
+  "891": {
+    "nat_dex": 891,
+    "name_zh": "熊徒弟",
+    "name_en": "Kubfu",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 82
+  },
+  "892": {
+    "nat_dex": 892,
+    "name_zh": "武道熊师",
+    "name_en": "Urshifu",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 83
+  },
+  "893": {
+    "nat_dex": 893,
+    "name_zh": "萨戮德",
+    "name_en": "Zarude",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 84
+  },
+  "894": {
+    "nat_dex": 894,
+    "name_zh": "雷吉艾勒奇",
+    "name_en": "Regieleki",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 85
+  },
+  "895": {
+    "nat_dex": 895,
+    "name_zh": "雷吉铎拉戈",
+    "name_en": "Regidrago",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 86
+  },
+  "896": {
+    "nat_dex": 896,
+    "name_zh": "雪暴马",
+    "name_en": "Glastrier",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 87
+  },
+  "897": {
+    "nat_dex": 897,
+    "name_zh": "灵幽马",
+    "name_en": "Spectrier",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 88
+  },
+  "898": {
+    "nat_dex": 898,
+    "name_zh": "蕾冠王",
+    "name_en": "Calyrex",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 89
+  },
+  "899": {
+    "nat_dex": 899,
+    "name_zh": "诡角鹿",
+    "name_en": "Wyrdeer",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 90
+  },
+  "900": {
+    "nat_dex": 900,
+    "name_zh": "劈斧螳螂",
+    "name_en": "Kleavor",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 91
+  },
+  "901": {
+    "nat_dex": 901,
+    "name_zh": "月月熊",
+    "name_en": "Ursaluna",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 92
+  },
+  "902": {
+    "nat_dex": 902,
+    "name_zh": "幽尾玄鱼",
+    "name_en": "Basculegion",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 93
+  },
+  "903": {
+    "nat_dex": 903,
+    "name_zh": "大狃拉",
+    "name_en": "Sneasler",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 94
+  },
+  "904": {
+    "nat_dex": 904,
+    "name_zh": "万针鱼",
+    "name_en": "Overqwil",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 95
+  },
+  "905": {
+    "nat_dex": 905,
+    "name_zh": "眷恋云",
+    "name_en": "Enamorus",
+    "generation": "Gen 8",
+    "region": "Galar",
+    "gen_number": 96
+  },
+  "906": {
+    "nat_dex": 906,
+    "name_zh": "新叶喵",
+    "name_en": "Sprigatito",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 1
+  },
+  "907": {
+    "nat_dex": 907,
+    "name_zh": "蒂蕾喵",
+    "name_en": "Floragato",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 2
+  },
+  "908": {
+    "nat_dex": 908,
+    "name_zh": "魔幻假面喵",
+    "name_en": "Meowscarada",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 3
+  },
+  "909": {
+    "nat_dex": 909,
+    "name_zh": "呆火鳄",
+    "name_en": "Fuecoco",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 4
+  },
+  "910": {
+    "nat_dex": 910,
+    "name_zh": "炙烫鳄",
+    "name_en": "Crocalor",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 5
+  },
+  "911": {
+    "nat_dex": 911,
+    "name_zh": "骨纹巨声鳄",
+    "name_en": "Skeledirge",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 6
+  },
+  "912": {
+    "nat_dex": 912,
+    "name_zh": "润水鸭",
+    "name_en": "Quaxly",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 7
+  },
+  "913": {
+    "nat_dex": 913,
+    "name_zh": "涌跃鸭",
+    "name_en": "Quaxwell",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 8
+  },
+  "914": {
+    "nat_dex": 914,
+    "name_zh": "狂欢浪舞鸭",
+    "name_en": "Quaquaval",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 9
+  },
+  "915": {
+    "nat_dex": 915,
+    "name_zh": "爱吃豚",
+    "name_en": "Lechonk",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 10
+  },
+  "916": {
+    "nat_dex": 916,
+    "name_zh": "飘香豚",
+    "name_en": "Oinkologne",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 11
+  },
+  "917": {
+    "nat_dex": 917,
+    "name_zh": "团珠蛛",
+    "name_en": "Tarountula",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 12
+  },
+  "918": {
+    "nat_dex": 918,
+    "name_zh": "操陷蛛",
+    "name_en": "Spidops",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 13
+  },
+  "919": {
+    "nat_dex": 919,
+    "name_zh": "豆蟋蟀",
+    "name_en": "Nymble",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 14
+  },
+  "920": {
+    "nat_dex": 920,
+    "name_zh": "烈腿蝗",
+    "name_en": "Lokix",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 15
+  },
+  "921": {
+    "nat_dex": 921,
+    "name_zh": "布拨",
+    "name_en": "Pawmi",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 16
+  },
+  "922": {
+    "nat_dex": 922,
+    "name_zh": "布土拨",
+    "name_en": "Pawmo",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 17
+  },
+  "923": {
+    "nat_dex": 923,
+    "name_zh": "巴布土拨",
+    "name_en": "Pawmot",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 18
+  },
+  "924": {
+    "nat_dex": 924,
+    "name_zh": "一对鼠",
+    "name_en": "Tandemaus",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 19
+  },
+  "925": {
+    "nat_dex": 925,
+    "name_zh": "一家鼠",
+    "name_en": "Maushold",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 20
+  },
+  "926": {
+    "nat_dex": 926,
+    "name_zh": "狗仔包",
+    "name_en": "Fidough",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 21
+  },
+  "927": {
+    "nat_dex": 927,
+    "name_zh": "麻花犬",
+    "name_en": "Dachsbun",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 22
+  },
+  "928": {
+    "nat_dex": 928,
+    "name_zh": "迷你芙",
+    "name_en": "Smoliv",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 23
+  },
+  "929": {
+    "nat_dex": 929,
+    "name_zh": "奥利纽",
+    "name_en": "Dolliv",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 24
+  },
+  "930": {
+    "nat_dex": 930,
+    "name_zh": "奥利瓦",
+    "name_en": "Arboliva",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 25
+  },
+  "931": {
+    "nat_dex": 931,
+    "name_zh": "怒鹦哥",
+    "name_en": "Squawkabilly",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 26
+  },
+  "932": {
+    "nat_dex": 932,
+    "name_zh": "盐石宝",
+    "name_en": "Nacli",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 27
+  },
+  "933": {
+    "nat_dex": 933,
+    "name_zh": "盐石垒",
+    "name_en": "Naclstack",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 28
+  },
+  "934": {
+    "nat_dex": 934,
+    "name_zh": "盐石巨灵",
+    "name_en": "Garganacl",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 29
+  },
+  "935": {
+    "nat_dex": 935,
+    "name_zh": "炭小侍",
+    "name_en": "Charcadet",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 30
+  },
+  "936": {
+    "nat_dex": 936,
+    "name_zh": "红莲铠骑",
+    "name_en": "Armarouge",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 31
+  },
+  "937": {
+    "nat_dex": 937,
+    "name_zh": "苍炎刃鬼",
+    "name_en": "Ceruledge",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 32
+  },
+  "938": {
+    "nat_dex": 938,
+    "name_zh": "光蚪仔",
+    "name_en": "Tadbulb",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 33
+  },
+  "939": {
+    "nat_dex": 939,
+    "name_zh": "电肚蛙",
+    "name_en": "Bellibolt",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 34
+  },
+  "940": {
+    "nat_dex": 940,
+    "name_zh": "电海燕",
+    "name_en": "Wattrel",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 35
+  },
+  "941": {
+    "nat_dex": 941,
+    "name_zh": "大电海燕",
+    "name_en": "Kilowattrel",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 36
+  },
+  "942": {
+    "nat_dex": 942,
+    "name_zh": "偶叫獒",
+    "name_en": "Maschiff",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 37
+  },
+  "943": {
+    "nat_dex": 943,
+    "name_zh": "獒教父",
+    "name_en": "Mabosstiff",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 38
+  },
+  "944": {
+    "nat_dex": 944,
+    "name_zh": "滋汁鼹",
+    "name_en": "Shroodle",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 39
+  },
+  "945": {
+    "nat_dex": 945,
+    "name_zh": "涂标客",
+    "name_en": "Grafaiai",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 40
+  },
+  "946": {
+    "nat_dex": 946,
+    "name_zh": "纳噬草",
+    "name_en": "Bramblin",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 41
+  },
+  "947": {
+    "nat_dex": 947,
+    "name_zh": "怖纳噬草",
+    "name_en": "Brambleghast",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 42
+  },
+  "948": {
+    "nat_dex": 948,
+    "name_zh": "原野水母",
+    "name_en": "Toedscool",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 43
+  },
+  "949": {
+    "nat_dex": 949,
+    "name_zh": "陆地水母",
+    "name_en": "Toedscruel",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 44
+  },
+  "950": {
+    "nat_dex": 950,
+    "name_zh": "毛崖蟹",
+    "name_en": "Klawf",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 45
+  },
+  "951": {
+    "nat_dex": 951,
+    "name_zh": "热辣娃",
+    "name_en": "Capsakid",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 46
+  },
+  "952": {
+    "nat_dex": 952,
+    "name_zh": "狠辣椒",
+    "name_en": "Scovillain",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 47
+  },
+  "953": {
+    "nat_dex": 953,
+    "name_zh": "虫滚泥",
+    "name_en": "Rellor",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 48
+  },
+  "954": {
+    "nat_dex": 954,
+    "name_zh": "虫甲圣",
+    "name_en": "Rabsca",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 49
+  },
+  "955": {
+    "nat_dex": 955,
+    "name_zh": "飘飘雏",
+    "name_en": "Flittle",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 50
+  },
+  "956": {
+    "nat_dex": 956,
+    "name_zh": "超能艳鸵",
+    "name_en": "Espathra",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 51
+  },
+  "957": {
+    "nat_dex": 957,
+    "name_zh": "小锻匠",
+    "name_en": "Tinkatink",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 52
+  },
+  "958": {
+    "nat_dex": 958,
+    "name_zh": "巧锻匠",
+    "name_en": "Tinkatuff",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 53
+  },
+  "959": {
+    "nat_dex": 959,
+    "name_zh": "巨锻匠",
+    "name_en": "Tinkaton",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 54
+  },
+  "960": {
+    "nat_dex": 960,
+    "name_zh": "海地鼠",
+    "name_en": "Wiglett",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 55
+  },
+  "961": {
+    "nat_dex": 961,
+    "name_zh": "三海地鼠",
+    "name_en": "Wugtrio",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 56
+  },
+  "962": {
+    "nat_dex": 962,
+    "name_zh": "下石鸟",
+    "name_en": "Bombirdier",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 57
+  },
+  "963": {
+    "nat_dex": 963,
+    "name_zh": "波普海豚",
+    "name_en": "Finizen",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 58
+  },
+  "964": {
+    "nat_dex": 964,
+    "name_zh": "海豚侠",
+    "name_en": "Palafin",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 59
+  },
+  "965": {
+    "nat_dex": 965,
+    "name_zh": "噗隆隆",
+    "name_en": "Varoom",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 60
+  },
+  "966": {
+    "nat_dex": 966,
+    "name_zh": "普隆隆姆",
+    "name_en": "Revavroom",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 61
+  },
+  "967": {
+    "nat_dex": 967,
+    "name_zh": "摩托蜥",
+    "name_en": "Cyclizar",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 62
+  },
+  "968": {
+    "nat_dex": 968,
+    "name_zh": "拖拖蚓",
+    "name_en": "Orthworm",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 63
+  },
+  "969": {
+    "nat_dex": 969,
+    "name_zh": "晶光芽",
+    "name_en": "Glimmet",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 64
+  },
+  "970": {
+    "nat_dex": 970,
+    "name_zh": "晶光花",
+    "name_en": "Glimmora",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 65
+  },
+  "971": {
+    "nat_dex": 971,
+    "name_zh": "墓仔狗",
+    "name_en": "Greavard",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 66
+  },
+  "972": {
+    "nat_dex": 972,
+    "name_zh": "墓扬犬",
+    "name_en": "Houndstone",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 67
+  },
+  "973": {
+    "nat_dex": 973,
+    "name_zh": "纏红鹤",
+    "name_en": "Flamigo",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 68
+  },
+  "974": {
+    "nat_dex": 974,
+    "name_zh": "走鲸",
+    "name_en": "Cetoddle",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 69
+  },
+  "975": {
+    "nat_dex": 975,
+    "name_zh": "浩大鲸",
+    "name_en": "Cetitan",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 70
+  },
+  "976": {
+    "nat_dex": 976,
+    "name_zh": "轻身鳕",
+    "name_en": "Veluza",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 71
+  },
+  "977": {
+    "nat_dex": 977,
+    "name_zh": "吃吼霸",
+    "name_en": "Dondozo",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 72
+  },
+  "978": {
+    "nat_dex": 978,
+    "name_zh": "米立龙",
+    "name_en": "Tatsugiri",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 73
+  },
+  "979": {
+    "nat_dex": 979,
+    "name_zh": "弃世猴",
+    "name_en": "Annihilape",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 74
+  },
+  "980": {
+    "nat_dex": 980,
+    "name_zh": "土王",
+    "name_en": "Clodsire",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 75
+  },
+  "981": {
+    "nat_dex": 981,
+    "name_zh": "奇麒麟",
+    "name_en": "Farigiraf",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 76
+  },
+  "982": {
+    "nat_dex": 982,
+    "name_zh": "土龙节节",
+    "name_en": "Dudunsparce",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 77
+  },
+  "983": {
+    "nat_dex": 983,
+    "name_zh": "仆刀将军",
+    "name_en": "Kingambit",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 78
+  },
+  "984": {
+    "nat_dex": 984,
+    "name_zh": "雄伟牙",
+    "name_en": "Great Tusk",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 79
+  },
+  "985": {
+    "nat_dex": 985,
+    "name_zh": "吼叫尾",
+    "name_en": "Scream Tail",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 80
+  },
+  "986": {
+    "nat_dex": 986,
+    "name_zh": "猛恶菇",
+    "name_en": "Brute Bonnet",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 81
+  },
+  "987": {
+    "nat_dex": 987,
+    "name_zh": "振翼发",
+    "name_en": "Flutter Mane",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 82
+  },
+  "988": {
+    "nat_dex": 988,
+    "name_zh": "爬地翅",
+    "name_en": "Slither Wing",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 83
+  },
+  "989": {
+    "nat_dex": 989,
+    "name_zh": "沙铁皮",
+    "name_en": "Sandy Shocks",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 84
+  },
+  "990": {
+    "nat_dex": 990,
+    "name_zh": "铁轍迹",
+    "name_en": "Iron Treads",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 85
+  },
+  "991": {
+    "nat_dex": 991,
+    "name_zh": "铁包袱",
+    "name_en": "Iron Bundle",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 86
+  },
+  "992": {
+    "nat_dex": 992,
+    "name_zh": "铁臂膀",
+    "name_en": "Iron Hands",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 87
+  },
+  "993": {
+    "nat_dex": 993,
+    "name_zh": "铁脖颈",
+    "name_en": "Iron Jugulis",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 88
+  },
+  "994": {
+    "nat_dex": 994,
+    "name_zh": "铁毒蛾",
+    "name_en": "Iron Moth",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 89
+  },
+  "995": {
+    "nat_dex": 995,
+    "name_zh": "铁荆棘",
+    "name_en": "Iron Thorns",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 90
+  },
+  "996": {
+    "nat_dex": 996,
+    "name_zh": "凉脊龙",
+    "name_en": "Frigibax",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 91
+  },
+  "997": {
+    "nat_dex": 997,
+    "name_zh": "冻脊龙",
+    "name_en": "Arctibax",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 92
+  },
+  "998": {
+    "nat_dex": 998,
+    "name_zh": "戟脊龙",
+    "name_en": "Baxcalibur",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 93
+  },
+  "999": {
+    "nat_dex": 999,
+    "name_zh": "索财灵",
+    "name_en": "Gimmighoul",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 94
+  },
+  "1000": {
+    "nat_dex": 1000,
+    "name_zh": "赛富豪",
+    "name_en": "Gholdengo",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 95
+  },
+  "1001": {
+    "nat_dex": 1001,
+    "name_zh": "古简蜗",
+    "name_en": "Wo-Chien",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 96
+  },
+  "1002": {
+    "nat_dex": 1002,
+    "name_zh": "古剑豹",
+    "name_en": "Chien-Pao",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 97
+  },
+  "1003": {
+    "nat_dex": 1003,
+    "name_zh": "古鼎鹿",
+    "name_en": "Ting-Lu",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 98
+  },
+  "1004": {
+    "nat_dex": 1004,
+    "name_zh": "古玉鱼",
+    "name_en": "Chi-Yu",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 99
+  },
+  "1005": {
+    "nat_dex": 1005,
+    "name_zh": "轰鸣月",
+    "name_en": "Roaring Moon",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 100
+  },
+  "1006": {
+    "nat_dex": 1006,
+    "name_zh": "铁武者",
+    "name_en": "Iron Valiant",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 101
+  },
+  "1007": {
+    "nat_dex": 1007,
+    "name_zh": "故勒顿",
+    "name_en": "Koraidon",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 102
+  },
+  "1008": {
+    "nat_dex": 1008,
+    "name_zh": "密勒顿",
+    "name_en": "Miraidon",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 103
+  },
+  "1009": {
+    "nat_dex": 1009,
+    "name_zh": "波荡水",
+    "name_en": "Walking Wake",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 104
+  },
+  "1010": {
+    "nat_dex": 1010,
+    "name_zh": "铁斑叶",
+    "name_en": "Iron Leaves",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 105
+  },
+  "1011": {
+    "nat_dex": 1011,
+    "name_zh": "裹蜜虫",
+    "name_en": "Dipplin",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 106
+  },
+  "1012": {
+    "nat_dex": 1012,
+    "name_zh": "斯魔茶",
+    "name_en": "Poltchageist",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 107
+  },
+  "1013": {
+    "nat_dex": 1013,
+    "name_zh": "来悲粗茶",
+    "name_en": "Sinistcha",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 108
+  },
+  "1014": {
+    "nat_dex": 1014,
+    "name_zh": "够赞狗",
+    "name_en": "Okidogi",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 109
+  },
+  "1015": {
+    "nat_dex": 1015,
+    "name_zh": "愿增猿",
+    "name_en": "Munkidori",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 110
+  },
+  "1016": {
+    "nat_dex": 1016,
+    "name_zh": "吉雉鸡",
+    "name_en": "Fezandipiti",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 111
+  },
+  "1017": {
+    "nat_dex": 1017,
+    "name_zh": "厄诡椪",
+    "name_en": "Ogerpon",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 112
+  },
+  "1018": {
+    "nat_dex": 1018,
+    "name_zh": "铝钢桥龙",
+    "name_en": "Archaludon",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 113
+  },
+  "1019": {
+    "nat_dex": 1019,
+    "name_zh": "蜜集大蛇",
+    "name_en": "Hydrapple",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 114
+  },
+  "1020": {
+    "nat_dex": 1020,
+    "name_zh": "破空焰",
+    "name_en": "Gouging Fire",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 115
+  },
+  "1021": {
+    "nat_dex": 1021,
+    "name_zh": "猛雷鼓",
+    "name_en": "Raging Bolt",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 116
+  },
+  "1022": {
+    "nat_dex": 1022,
+    "name_zh": "鐵磐岩",
+    "name_en": "Iron Boulder",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 117
+  },
+  "1023": {
+    "nat_dex": 1023,
+    "name_zh": "鐵頭殼",
+    "name_en": "Iron Crown",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 118
+  },
+  "1024": {
+    "nat_dex": 1024,
+    "name_zh": "太乐巴戈斯",
+    "name_en": "Terapagos",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 119
+  },
+  "1025": {
+    "nat_dex": 1025,
+    "name_zh": "桃歹郎",
+    "name_en": "Pecharunt",
+    "generation": "Gen 9",
+    "region": "Paldea",
+    "gen_number": 120
+  }
+}

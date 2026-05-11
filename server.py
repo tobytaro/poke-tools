@@ -3,11 +3,32 @@
 import json
 import os
 import sys
-import requests
 from http.server import HTTPServer, SimpleHTTPRequestHandler
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 COLLECTION_PATH = os.path.join(BASE_DIR, "pokemon_collection.json")
+POKEMON_DB_PATH = os.path.join(BASE_DIR, "pokemon_all.json")
+
+# Load full Pokemon database (all 1025)
+_pokemon_db = None
+
+def load_pokemon_db():
+    global _pokemon_db
+    if _pokemon_db is None:
+        if os.path.exists(POKEMON_DB_PATH):
+            with open(POKEMON_DB_PATH, "r") as f:
+                _pokemon_db = json.load(f)
+        else:
+            _pokemon_db = {}
+    return _pokemon_db
+
+def get_pokemon_name(nat_dex):
+    """Get pokemon names from local DB."""
+    db = load_pokemon_db()
+    entry = db.get(str(nat_dex))
+    if entry:
+        return entry.get("name_zh", ""), entry.get("name_en", "")
+    return f"宝可梦#{nat_dex}", f"Pokemon#{nat_dex}"
 
 GENS = [
     (1, 151, "Gen 1", "Kanto"),
@@ -25,7 +46,6 @@ def load_collection():
     if os.path.exists(COLLECTION_PATH):
         with open(COLLECTION_PATH, "r") as f:
             data = json.load(f)
-        # Support both old (list) and new (dict with "cards" key) formats
         if isinstance(data, dict):
             return data.get("cards", [])
         return data
@@ -52,48 +72,17 @@ class Handler(SimpleHTTPRequestHandler):
         elif self.path.startswith("/api/batch-names"):
             from urllib.parse import urlparse, parse_qs
             qs = parse_qs(urlparse(self.path).query)
-            ids = [int(x) for x in qs.get("ids", [])[0].split(",")]
+            ids_str = qs.get("ids", [""])[0]
+            ids = [int(x) for x in ids_str.split(",") if x.strip().isdigit()]
             results = []
             for nat_dex in ids:
-                try:
-                    resp = requests.get(
-                        f"https://pokeapi.co/api/v2/pokemon-species/{nat_dex}/",
-                        headers={"Accept-Language": "zh-CN"},
-                        timeout=10
-                    )
-                    species = resp.json()
-                    name_zh = name_en = species["name"]
-                    for n in species.get("names", []):
-                        lang = n["language"]["name"]
-                        if lang == "zh-hans":
-                            name_zh = n["name"]
-                        if lang == "en":
-                            name_en = n["name"]
-                    results.append({"nat_dex": nat_dex, "name_zh": name_zh, "name_en": name_en})
-                    import time; time.sleep(0.15)
-                except:
-                    results.append({"nat_dex": nat_dex, "name_zh": f"宝可梦#{nat_dex}", "name_en": f"Pokemon#{nat_dex}"})
+                name_zh, name_en = get_pokemon_name(nat_dex)
+                results.append({"nat_dex": nat_dex, "name_zh": name_zh, "name_en": name_en})
             self.send_json(results)
         elif self.path.startswith("/api/name/"):
             nat_dex = int(self.path.split("/")[3])
-            try:
-                resp = requests.get(
-                    f"https://pokeapi.co/api/v2/pokemon-species/{nat_dex}/",
-                    headers={"Accept-Language": "zh-CN"},
-                    timeout=10
-                )
-                species = resp.json()
-                name_zh = species["name"]
-                name_en = species["name"]
-                for n in species.get("names", []):
-                    lang = n["language"]["name"]
-                    if lang == "zh-hans":
-                        name_zh = n["name"]
-                    if lang == "en":
-                        name_en = n["name"]
-                self.send_json({"name_zh": name_zh, "name_en": name_en})
-            except Exception as e:
-                self.send_json({"error": str(e)}, 500)
+            name_zh, name_en = get_pokemon_name(nat_dex)
+            self.send_json({"name_zh": name_zh, "name_en": name_en})
         else:
             super().do_GET()
 
@@ -114,24 +103,7 @@ class Handler(SimpleHTTPRequestHandler):
                 self.send_json({"error": "Invalid dex number"}, 400)
                 return
 
-            try:
-                resp = requests.get(
-                    f"https://pokeapi.co/api/v2/pokemon-species/{nat_dex}/",
-                    headers={"Accept-Language": "zh-CN"},
-                    timeout=10
-                )
-                species = resp.json()
-                name_zh = species["name"]
-                name_en = species["name"]
-                for n in species.get("names", []):
-                    lang = n["language"]["name"]
-                    if lang == "zh-hans":
-                        name_zh = n["name"]
-                    if lang == "en":
-                        name_en = n["name"]
-            except:
-                name_zh = f"宝可梦#{nat_dex}"
-                name_en = f"Pokemon#{nat_dex}"
+            name_zh, name_en = get_pokemon_name(nat_dex)
 
             entry = {
                 "nat_dex": nat_dex,
@@ -165,9 +137,11 @@ class Handler(SimpleHTTPRequestHandler):
         self.end_headers()
 
     def log_message(self, format, *args):
-        pass  # Suppress logs
+        pass
 
 if __name__ == "__main__":
+    load_pokemon_db()
+    print(f"Pokemon DB loaded: {len(_pokemon_db)} entries")
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8081
     server = HTTPServer(("0.0.0.0", port), Handler)
     print(f"Server running on port {port}")
