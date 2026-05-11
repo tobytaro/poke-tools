@@ -22,13 +22,17 @@ def load_pokemon_db():
             _pokemon_db = {}
     return _pokemon_db
 
-def get_pokemon_name(nat_dex):
-    """Get pokemon names from local DB."""
+def get_pokemon_info(nat_dex):
+    """Get pokemon info from local DB."""
     db = load_pokemon_db()
     entry = db.get(str(nat_dex))
     if entry:
-        return entry.get("name_zh", ""), entry.get("name_en", "")
-    return f"宝可梦#{nat_dex}", f"Pokemon#{nat_dex}"
+        return {
+            "name_zh": entry.get("name_zh", ""),
+            "name_en": entry.get("name_en", ""),
+            "image": entry.get("image", ""),
+        }
+    return {"name_zh": f"宝可梦#{nat_dex}", "name_en": f"Pokemon#{nat_dex}", "image": ""}
 
 GENS = [
     (1, 151, "Gen 1", "Kanto"),
@@ -76,13 +80,13 @@ class Handler(SimpleHTTPRequestHandler):
             ids = [int(x) for x in ids_str.split(",") if x.strip().isdigit()]
             results = []
             for nat_dex in ids:
-                name_zh, name_en = get_pokemon_name(nat_dex)
-                results.append({"nat_dex": nat_dex, "name_zh": name_zh, "name_en": name_en})
+                info = get_pokemon_info(nat_dex)
+                results.append({"nat_dex": nat_dex, **info})
             self.send_json(results)
         elif self.path.startswith("/api/name/"):
             nat_dex = int(self.path.split("/")[3])
-            name_zh, name_en = get_pokemon_name(nat_dex)
-            self.send_json({"name_zh": name_zh, "name_en": name_en})
+            info = get_pokemon_info(nat_dex)
+            self.send_json(info)
         else:
             super().do_GET()
 
@@ -103,12 +107,12 @@ class Handler(SimpleHTTPRequestHandler):
                 self.send_json({"error": "Invalid dex number"}, 400)
                 return
 
-            name_zh, name_en = get_pokemon_name(nat_dex)
+            info = get_pokemon_info(nat_dex)
 
             entry = {
                 "nat_dex": nat_dex,
-                "name_zh": name_zh,
-                "name_en": name_en,
+                "name_zh": info["name_zh"],
+                "name_en": info["name_en"],
                 "generation": info["name"],
                 "region": info["region"],
                 "gen_number": info["gen_number"],
