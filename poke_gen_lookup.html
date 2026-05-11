@@ -770,9 +770,33 @@ function setMode(mode) {
   document.getElementById('table-card').classList.toggle('show', mode === 'table');
   document.getElementById('collection-card').classList.toggle('show', mode === 'collection');
 
-  if (mode === 'collection') {
+  if (mode === 'table') {
+    renderTable();
+  } else if (mode === 'collection') {
     loadCollection();
   }
+}
+
+function renderTable() {
+  let html = '';
+  let total = 0;
+  for (const g of GENS) {
+    const count = g.end - g.start + 1;
+    const collected = collectionData.filter(c => c.nat_dex >= g.start && c.nat_dex <= g.end).length;
+    total += count;
+    html += `<tr>
+      <td><span class="gen-dot" style="background:${g.color}"></span>${g.name}</td>
+      <td>${g.region}</td>
+      <td style="font-family:monospace">#${pad(g.start)} — #${String(g.end).padStart(4,'0')}</td>
+      <td>${count} (已收${collected})</td>
+    </tr>`;
+  }
+  html += `<tr class="total-row">
+    <td colspan="3">合计</td>
+    <td>${total}</td>
+  </tr>`;
+  document.getElementById('table-body').innerHTML = html;
+  document.getElementById('results').innerHTML = '';
 }
 
 function toggleTable() {
@@ -784,25 +808,7 @@ function toggleTable() {
   });
 
   if (isVisible) {
-    let html = '';
-    let total = 0;
-    for (const g of GENS) {
-      const count = g.end - g.start + 1;
-      const collected = collectionData.filter(c => c.nat_dex >= g.start && c.nat_dex <= g.end).length;
-      total += count;
-      html += `<tr class="clickable" onclick="quickLookup(${g.start})">
-        <td><span class="gen-dot" style="background:${g.color}"></span>${g.name}</td>
-        <td>${g.region}</td>
-        <td style="font-family:monospace">#${pad(g.start)} — #${String(g.end).padStart(4,'0')}</td>
-        <td>${count} (已收${collected})</td>
-      </tr>`;
-    }
-    html += `<tr class="total-row">
-      <td colspan="3">合计</td>
-      <td>${total}</td>
-    </tr>`;
-    document.getElementById('table-body').innerHTML = html;
-    document.getElementById('results').innerHTML = '';
+    renderTable();
   }
 }
 
