@@ -561,6 +561,18 @@ const GENS = [
 
 let collectionData = [];
 let collectedSet = new Set();
+let pokedexMap = {};
+
+// Load pokedex data on startup
+async function loadPokedex() {
+  try {
+    const resp = await fetch('/api/pokedex');
+    const data = await resp.json();
+    for (const p of data) pokedexMap[p.nat_dex] = p;
+  } catch(e) {
+    console.error('Failed to load pokedex:', e);
+  }
+}
 
 // Load collection on startup
 async function loadCollection() {
@@ -826,11 +838,15 @@ function renderUncollectedGrid(genFilter) {
     const gen = GENS.find(g => id >= g.start && id <= g.end);
     const color = gen ? gen.color : 'var(--poke-light)';
     const imgUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${id}.png`;
+    const poke = pokedexMap[id] || {};
+    const nameZh = poke.name_zh || `宝可梦 #${id}`;
+    const nameEn = poke.name_en || `Pokemon #${id}`;
     html += `
       <div class="collection-item" onclick="quickLookup(${id})">
-        <img class="poke-sprite" src="${imgUrl}" alt="#${id}" loading="lazy">
+        <img class="poke-sprite" src="${imgUrl}" alt="${nameEn}" loading="lazy">
         <span class="dex-num">#${String(id).padStart(3,'0')}</span>
-        <span class="name-zh">宝可梦 #${id}</span>
+        <span class="name-zh">${nameZh}</span>
+        <span class="name-en">${nameEn}</span>
         <span class="gen-tag" style="background:${color}; color: var(--poke-dark)">${gen?.name || ''}</span>
       </div>`;
   }
@@ -903,7 +919,8 @@ quickLookup = function(n) {
   lookupSingle();
 };
 
-// Load collection on page load
+// Load data on page load
+loadPokedex();
 loadCollection();
 </script>
 </body>

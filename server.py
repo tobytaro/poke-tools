@@ -73,6 +73,12 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path == "/api/collection":
             data = load_collection()
             self.send_json(data)
+        elif self.path == "/api/pokedex":
+            db = load_pokemon_db()
+            results = []
+            for k, v in db.items():
+                results.append({"nat_dex": int(k), "name_zh": v["name_zh"], "name_en": v["name_en"], "image": v.get("image", "")})
+            self.send_json(results)
         elif self.path.startswith("/api/batch-names"):
             from urllib.parse import urlparse, parse_qs
             qs = parse_qs(urlparse(self.path).query)
