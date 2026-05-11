@@ -611,7 +611,8 @@ function clearInput() {
   toggleClearBtn();
 }
 
-function renderResult(info, nameZh, nameEn, isCollected, imageUrl) {
+function renderResult(info, nameZh, nameEn, isCollected, imageUrl, natDex) {
+  const dexId = natDex || info.start;
   const statusBadge = isCollected
     ? '<span class="meta-badge badge-collected">✓ 已收藏</span>'
     : '<span class="meta-badge badge-not-collected">✗ 未收藏</span>';
@@ -628,7 +629,7 @@ function renderResult(info, nameZh, nameEn, isCollected, imageUrl) {
 
   const addBtn = isCollected
     ? ''
-    : `<button class="btn btn-add" id="add-btn-${info.start}" onclick="addToCollection(${info.start})">+ 加入收藏</button>`;
+    : `<button class="btn btn-add" id="add-btn-${dexId}" onclick="addToCollection(${dexId})">+ 加入收藏</button>`;
 
   return `
     <div class="result-card" style="border-left-color: ${info.color}">
@@ -641,7 +642,7 @@ function renderResult(info, nameZh, nameEn, isCollected, imageUrl) {
         <div class="region">${info.region}</div>
         ${names}
         <div class="meta-row">
-          <span class="meta-badge">全国 #${info.start}</span>
+          <span class="meta-badge">全国 #${dexId}</span>
           <span class="meta-badge">世代第 ${info.genNumber} 位</span>
           ${statusBadge}
         </div>
@@ -675,15 +676,15 @@ async function lookupSingle() {
 
   if (isCollected) {
     const entry = collectionData.find(c => c.nat_dex === n);
-    results.innerHTML = renderResult(info, entry?.name_zh, entry?.name_en, true, imgUrl);
+    results.innerHTML = renderResult(info, entry?.name_zh, entry?.name_en, true, imgUrl, n);
   } else {
     // Fetch name from API
     try {
       const resp = await fetch(`/api/name/${n}`);
       const data = await resp.json();
-      results.innerHTML = renderResult(info, data.name_zh, data.name_en, false, data.image || imgUrl);
+      results.innerHTML = renderResult(info, data.name_zh, data.name_en, false, data.image || imgUrl, n);
     } catch(e) {
-      results.innerHTML = renderResult(info, '', '', false, imgUrl);
+      results.innerHTML = renderResult(info, '', '', false, imgUrl, n);
     }
   }
 
@@ -719,7 +720,7 @@ async function addToCollection(natDex) {
       const info = lookup(natDex);
       const results = document.getElementById('results');
       const imgUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${natDex}.png`;
-      results.innerHTML = renderResult(info, data.entry.name_zh, data.entry.name_en, true, imgUrl);
+      results.innerHTML = renderResult(info, data.entry.name_zh, data.entry.name_en, true, imgUrl, natDex);
 
       // Refresh collection grid if visible
       renderCollectionFilter();
@@ -754,7 +755,7 @@ function lookupBatch() {
       const isCollected = collectedSet.has(n);
       const entry = collectionData.find(c => c.nat_dex === n);
       const imgUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${n}.png`;
-      html += renderResult(info, entry?.name_zh || '', entry?.name_en || '', isCollected, imgUrl);
+      html += renderResult(info, entry?.name_zh || '', entry?.name_en || '', isCollected, imgUrl, n);
     } else {
       html += renderError(n, '无效或超出范围');
     }
