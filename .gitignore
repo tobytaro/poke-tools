@@ -4,3 +4,5 @@ __pycache__/
 *.log
 .DS_Store
 .env
+recent_additions.json
+pokemon_collection.json
