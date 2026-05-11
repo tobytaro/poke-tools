@@ -469,6 +469,13 @@
     font-weight: 600;
   }
 
+  .collection-item .time-tag {
+    font-size: 9px;
+    color: rgba(255,255,255,0.3);
+    margin-left: 6px;
+    white-space: nowrap;
+  }
+
   .loading {
     text-align: center;
     padding: 20px;
@@ -497,6 +504,7 @@
       <button class="mode-btn" onclick="setMode('batch')">批量查询</button>
       <button class="mode-btn" onclick="setMode('table')">待收藏列表</button>
       <button class="mode-btn" onclick="setMode('collection')">收藏列表</button>
+      <button class="mode-btn" onclick="setMode('recent')">近期新增</button>
     </div>
 
     <div id="single-mode">
@@ -544,6 +552,16 @@
       <div class="loading">加载中...</div>
     </div>
   </div>
+
+  <div class="table-card" id="recent-card">
+    <h3>
+      <span>近期新增</span>
+      <span class="collection-stats" id="recent-stats"></span>
+    </h3>
+    <div class="collection-grid" id="recent-grid">
+      <div class="loading">加载中...</div>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -584,6 +602,16 @@ async function loadCollection() {
     renderCollectionGrid();
   } catch(e) {
     console.error('Failed to load collection:', e);
+  }
+}
+
+async function loadRecent() {
+  try {
+    const resp = await fetch('/api/recent');
+    const data = await resp.json();
+    renderRecentGrid(data);
+  } catch(e) {
+    console.error('Failed to load recent:', e);
   }
 }
 
@@ -725,6 +753,7 @@ async function addToCollection(natDex) {
       // Refresh collection grid if visible
       renderCollectionFilter();
       renderCollectionGrid();
+      loadRecent();
     } else {
       if (btn) {
         btn.textContent = '已存在';
@@ -771,7 +800,7 @@ function quickLookup(n) {
 }
 
 function setMode(mode) {
-  const idx = {single: 0, batch: 1, table: 2, collection: 3}[mode] ?? 0;
+  const idx = {single: 0, batch: 1, table: 2, collection: 3, recent: 4}[mode] ?? 0;
 
   document.querySelectorAll('.mode-btn').forEach((b, i) => {
     b.classList.toggle('active', i === idx);
@@ -781,11 +810,14 @@ function setMode(mode) {
   document.getElementById('batch-mode').classList.toggle('show', mode === 'batch');
   document.getElementById('table-card').classList.toggle('show', mode === 'table');
   document.getElementById('collection-card').classList.toggle('show', mode === 'collection');
+  document.getElementById('recent-card').classList.toggle('show', mode === 'recent');
 
   if (mode === 'table') {
     renderTable();
   } else if (mode === 'collection') {
     loadCollection();
+  } else if (mode === 'recent') {
+    loadRecent();
   }
 }
 
@@ -911,6 +943,45 @@ function renderCollectionGrid(genFilter) {
       </div>`;
   }
   grid.innerHTML = html;
+}
+
+function renderRecentGrid(data) {
+  const grid = document.getElementById('recent-grid');
+  const stats = document.getElementById('recent-stats');
+
+  stats.textContent = `共 ${data.length} 只`;
+
+  if (!data.length) {
+    grid.innerHTML = '<div class="loading">暂无新增记录</div>';
+    return;
+  }
+
+  let html = '';
+  for (const c of data) {
+    const gen = GENS.find(g => c.nat_dex >= g.start && c.nat_dex <= g.end);
+    const color = gen ? gen.color : 'var(--poke-light)';
+    const imgUrl = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/${c.nat_dex}.png`;
+    const timeAgo = formatTimeAgo(c.timestamp);
+    html += `
+      <div class="collection-item" onclick="quickLookup(${c.nat_dex})">
+        <img class="poke-sprite" src="${imgUrl}" alt="${c.name_en || c.name_zh}" loading="lazy">
+        <span class="dex-num">#${String(c.nat_dex).padStart(3,'0')}</span>
+        <span class="name-zh">${c.name_zh}</span>
+        <span class="name-en">${c.name_en || ''}</span>
+        <span class="gen-tag" style="background:${color}; color: var(--poke-dark)">${c.generation || ''}</span>
+        <span class="time-tag">${timeAgo}</span>
+      </div>`;
+  }
+  grid.innerHTML = html;
+}
+
+function formatTimeAgo(ts) {
+  if (!ts) return '';
+  const diff = Date.now() / 1000 - ts;
+  if (diff < 60) return '刚刚';
+  if (diff < 3600) return `${Math.floor(diff / 60)}分钟前`;
+  if (diff < 86400) return `${Math.floor(diff / 3600)}小时前`;
+  return `${Math.floor(diff / 86400)}天前`;
 }
 
 // Override quickLookup to also switch to single mode

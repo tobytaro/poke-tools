@@ -1,5 +1,14 @@
 [
   {
+    "nat_dex": 1,
+    "name_zh": "妙蛙种子",
+    "name_en": "Bulbasaur",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 1,
+    "note": "test"
+  },
+  {
     "nat_dex": 2,
     "name_zh": "妙蛙草",
     "name_en": "Ivysaur",
@@ -7,6 +16,15 @@
     "region": "Kanto",
     "gen_number": 2,
     "note": "Page 1"
+  },
+  {
+    "nat_dex": 3,
+    "name_zh": "妙蛙花",
+    "name_en": "Venusaur",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 3,
+    "note": "Web添加"
   },
   {
     "nat_dex": 4,
@@ -142,6 +160,15 @@
     "region": "Kanto",
     "gen_number": 40,
     "note": "Page 2"
+  },
+  {
+    "nat_dex": 43,
+    "name_zh": "走路草",
+    "name_en": "Oddish",
+    "generation": "Gen 1",
+    "region": "Kanto",
+    "gen_number": 43,
+    "note": "Web添加"
   },
   {
     "nat_dex": 44,
@@ -900,6 +927,15 @@
     "note": "Page 12"
   },
   {
+    "nat_dex": 262,
+    "name_zh": "大狼犬",
+    "name_en": "Mightyena",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 11,
+    "note": "Web添加"
+  },
+  {
     "nat_dex": 264,
     "name_zh": "直冲熊",
     "name_en": "Linoone",
@@ -1195,6 +1231,15 @@
     "region": "Hoenn",
     "gen_number": 103,
     "note": "Page 9"
+  },
+  {
+    "nat_dex": 361,
+    "name_zh": "雪童子",
+    "name_en": "Snorunt",
+    "generation": "Gen 3",
+    "region": "Hoenn",
+    "gen_number": 110,
+    "note": "Web添加"
   },
   {
     "nat_dex": 374,
@@ -2068,6 +2113,15 @@
     "region": "Kalos",
     "gen_number": 51,
     "note": "Page 11"
+  },
+  {
+    "nat_dex": 701,
+    "name_zh": "摔角鹰人",
+    "name_en": "Hawlucha",
+    "generation": "Gen 6",
+    "region": "Kalos",
+    "gen_number": 52,
+    "note": "Web添加"
   },
   {
     "nat_dex": 702,

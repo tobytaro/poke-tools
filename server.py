@@ -8,9 +8,14 @@ from http.server import HTTPServer, SimpleHTTPRequestHandler
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 COLLECTION_PATH = os.path.join(BASE_DIR, "pokemon_collection.json")
 POKEMON_DB_PATH = os.path.join(BASE_DIR, "pokemon_all.json")
+RECENT_PATH = os.path.join(BASE_DIR, "recent_additions.json")
+MAX_RECENT = 50
 
 # Load full Pokemon database (all 1025)
 _pokemon_db = None
+
+# Recent additions list (in-memory, persisted to file)
+_recent_additions = []
 
 def load_pokemon_db():
     global _pokemon_db
@@ -59,6 +64,17 @@ def save_collection(data):
     with open(COLLECTION_PATH, "w") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
 
+def load_recent():
+    global _recent_additions
+    if os.path.exists(RECENT_PATH):
+        with open(RECENT_PATH, "r") as f:
+            _recent_additions = json.load(f)
+    return _recent_additions
+
+def save_recent():
+    with open(RECENT_PATH, "w") as f:
+        json.dump(_recent_additions, f, indent=2, ensure_ascii=False)
+
 def get_gen_info(n):
     for start, end, name, region in GENS:
         if start <= n <= end:
@@ -73,6 +89,8 @@ class Handler(SimpleHTTPRequestHandler):
         if self.path == "/api/collection":
             data = load_collection()
             self.send_json(data)
+        elif self.path == "/api/recent":
+            self.send_json(load_recent())
         elif self.path == "/api/pokedex":
             db = load_pokemon_db()
             results = []
@@ -97,6 +115,7 @@ class Handler(SimpleHTTPRequestHandler):
             super().do_GET()
 
     def do_POST(self):
+        global _recent_additions
         if self.path == "/api/add":
             length = int(self.headers.get("Content-Length", 0))
             body = json.loads(self.rfile.read(length))
@@ -127,6 +146,22 @@ class Handler(SimpleHTTPRequestHandler):
             collection.append(entry)
             collection.sort(key=lambda x: x["nat_dex"])
             save_collection(collection)
+
+            # Track recent additions
+            import time
+            _recent_additions.insert(0, {
+                "nat_dex": nat_dex,
+                "name_zh": poke_info["name_zh"],
+                "name_en": poke_info["name_en"],
+                "generation": gen_info["name"],
+                "region": gen_info["region"],
+                "gen_number": gen_info["gen_number"],
+                "note": body.get("note", "Web添加"),
+                "timestamp": time.time(),
+            })
+            _recent_additions = _recent_additions[:MAX_RECENT]
+            save_recent()
+
             self.send_json({"status": "ok", "entry": entry})
         else:
             self.send_json({"error": "Not found"}, 404)
@@ -151,7 +186,8 @@ class Handler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     load_pokemon_db()
-    print(f"Pokemon DB loaded: {len(_pokemon_db)} entries")
+    load_recent()
+    print(f"Pokemon DB loaded: {len(_pokemon_db)} entries, recent: {len(_recent_additions)}")
     port = int(sys.argv[1]) if len(sys.argv) > 1 else 8081
     server = HTTPServer(("0.0.0.0", port), Handler)
     print(f"Server running on port {port}")
