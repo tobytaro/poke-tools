@@ -6,3 +6,11 @@ __pycache__/
 .env
 recent_additions.json
 pokemon_collection.json
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*service*account*.json
+logs/
+
